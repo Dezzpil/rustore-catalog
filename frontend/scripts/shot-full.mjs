@@ -1,0 +1,13 @@
+import { mkdirSync } from "node:fs";
+import puppeteer from "puppeteer-core";
+const [url, out, w = "900", h = "800"] = process.argv.slice(2);
+mkdirSync(out.slice(0, out.lastIndexOf("/")), { recursive: true });
+const b = await puppeteer.launch({ executablePath: "/snap/bin/chromium", args: ["--no-sandbox", "--disable-gpu", "--hide-scrollbars"] });
+const p = await b.newPage();
+await p.setViewport({ width: +w, height: +h, deviceScaleFactor: 1 });
+await p.goto(url, { waitUntil: "domcontentloaded" });
+await p.waitForSelector(".metrics .metric-value, .list-head", { timeout: 20000 });
+await new Promise((r) => setTimeout(r, 1500));
+await p.screenshot({ path: out, fullPage: true });
+await b.close();
+console.log(out);

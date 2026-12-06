@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T14:59:35Z",
+  "title": "Design System: RuStore Catalog — монитор обхода",
+  "sourceOfTruth": "DESIGN.md (frontmatter) + frontend/src/styles.css :root",
+  "extensions": {
+    "colorMeta": {
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Сигнальный синий",
+        "canonical": "oklch(63.2% 0.194 255)",
+        "tonalRamp": [
+          "#00006a",
+          "#001c8c",
+          "#0041af",
+          "#0063d3",
+          "#1985f8",
+          "#44a7ff",
+          "#68caff",
+          "#8beeff"
+        ]
+      },
+      "state-live": {
+        "role": "secondary",
+        "displayName": "Живой зелёный",
+        "canonical": "oklch(73.7% 0.160 161)",
+        "tonalRamp": [
+          "#002600",
+          "#00440f",
+          "#00622c",
+          "#008249",
+          "#00a367",
+          "#0dc586",
+          "#4ee8a7",
+          "#77ffc9"
+        ]
+      },
+      "state-pause": {
+        "role": "secondary",
+        "displayName": "Янтарь паузы",
+        "canonical": "oklch(76.5% 0.140 73)",
+        "tonalRamp": [
+          "#370000",
+          "#561a00",
+          "#763800",
+          "#975700",
+          "#b97700",
+          "#dc982e",
+          "#ffb956",
+          "#ffdc7a"
+        ]
+      },
+      "state-fail": {
+        "role": "secondary",
+        "displayName": "Красный провал",
+        "canonical": "oklch(64.5% 0.211 23)",
+        "tonalRamp": [
+          "#530000",
+          "#790000",
+          "#9f0000",
+          "#c50026",
+          "#eb3c46",
+          "#ff6265",
+          "#ff8685",
+          "#ffaaa7"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Графит",
+        "canonical": "oklch(21.1% 0.010 248)",
+        "tonalRamp": [
+          "#0d1013",
+          "#15191d",
+          "#171a1f",
+          "#1d242c",
+          "#232b33",
+          "#2a333c",
+          "#313e47",
+          "#8c95a1"
+        ]
+      },
+      "graphite-panel": {
+        "role": "neutral",
+        "displayName": "Панельный графит",
+        "canonical": "oklch(21.7% 0.011 261)",
+        "tonalRamp": [
+          "#0d1013",
+          "#15191d",
+          "#171a1f",
+          "#1d242c",
+          "#232b33",
+          "#2a333c",
+          "#313e47",
+          "#8c95a1"
+        ]
+      },
+      "graphite-raised": {
+        "role": "neutral",
+        "displayName": "Приподнятый графит",
+        "canonical": "oklch(25.7% 0.018 252)",
+        "tonalRamp": [
+          "#10171e",
+          "#171d24",
+          "#1d242c",
+          "#232b34",
+          "#2a333c",
+          "#3a4550",
+          "#5b6875",
+          "#8c95a1"
+        ]
+      },
+      "steel-hairline": {
+        "role": "neutral",
+        "displayName": "Стальная линия",
+        "canonical": "oklch(28.5% 0.019 248)",
+        "tonalRamp": [
+          "#0f171e",
+          "#171d24",
+          "#1d242c",
+          "#232b33",
+          "#2a333c",
+          "#313e47",
+          "#57646f",
+          "#8c95a1"
+        ]
+      },
+      "steel-queued": {
+        "role": "neutral",
+        "displayName": "Сталь ожидания",
+        "canonical": "oklch(31.6% 0.020 248)",
+        "tonalRamp": [
+          "#15191d",
+          "#1d242c",
+          "#232b33",
+          "#2a333c",
+          "#37414d",
+          "#4c5a68",
+          "#6b7480",
+          "#8c95a1"
+        ]
+      },
+      "steel-border": {
+        "role": "neutral",
+        "displayName": "Стальная рамка",
+        "canonical": "oklch(35.6% 0.023 238)",
+        "tonalRamp": [
+          "#1d242c",
+          "#232b33",
+          "#2a333c",
+          "#313e47",
+          "#43525e",
+          "#5c6b78",
+          "#7a8794",
+          "#8c95a1"
+        ]
+      },
+      "smoke": {
+        "role": "neutral",
+        "displayName": "Дым",
+        "canonical": "oklch(66.6% 0.021 256)",
+        "tonalRamp": [
+          "#2a333c",
+          "#3d4854",
+          "#545f6c",
+          "#6b7480",
+          "#8c95a1",
+          "#a8b0ba",
+          "#c6ccd4",
+          "#f0f5f6"
+        ]
+      },
+      "cold-white": {
+        "role": "neutral",
+        "displayName": "Холодный белый",
+        "canonical": "oklch(96.7% 0.005 211)",
+        "tonalRamp": [
+          "#2a333c",
+          "#4d5964",
+          "#767f8b",
+          "#98a1ac",
+          "#c0c8d0",
+          "#dfe6ea",
+          "#f0f5f6",
+          "#ffffff"
+        ]
+      },
+      "pill-done": {
+        "role": "status",
+        "displayName": "Сливки-статус: готово",
+        "canonical": "oklch(61.7% 0.134 160)",
+        "tonalRamp": [
+          "#002400",
+          "#004113",
+          "#005f2f",
+          "#007e4c",
+          "#1e9f6a",
+          "#4bc189",
+          "#71e3aa",
+          "#95ffcc"
+        ]
+      },
+      "pill-running": {
+        "role": "status",
+        "displayName": "Сливки-статус: в работе",
+        "canonical": "oklch(84.8% 0.157 86)",
+        "tonalRamp": [
+          "#330100",
+          "#512000",
+          "#703e00",
+          "#905d00",
+          "#b17d00",
+          "#d39e00",
+          "#f7c034",
+          "#ffe35f"
+        ]
+      },
+      "pill-failed": {
+        "role": "status",
+        "displayName": "Сливки-статус: провал",
+        "canonical": "oklch(64.1% 0.221 23)",
+        "tonalRamp": [
+          "#560000",
+          "#7c0000",
+          "#a20000",
+          "#c80022",
+          "#ef3342",
+          "#ff5c62",
+          "#ff8183",
+          "#ffa6a4"
+        ]
+      },
+      "pill-blocked-ink": {
+        "role": "status",
+        "displayName": "Чернила контурной блокировки",
+        "canonical": "#ff7b83",
+        "purpose": "Текст пилюли blocked на пустой заливке: обычный --red на контуре нечитаем, а рамка остаётся --red."
+      }
+    },
+    "typographyMeta": {
+      "metric": {
+        "displayName": "Метрика",
+        "purpose": "Число в карточке метрики; единица — тот же кегль, начертание 500. Глобально включены tnum и cv05."
+      },
+      "headline": {
+        "displayName": "Заголовок панели",
+        "purpose": "Названия секций монитора, В ВЕРХНЕМ РЕГИСТРЕ."
+      },
+      "title": {
+        "displayName": "Навигация",
+        "purpose": "Вкладки, живая пилюля SSE."
+      },
+      "body": {
+        "displayName": "Рабочий текст",
+        "purpose": "Базовый 14 px / 1.35: таблицы, поля, описания."
+      },
+      "label": {
+        "displayName": "Подпись метрики",
+        "purpose": "11 px / 0.08em В ВЕРХНЕМ РЕГИСТРЕ — единственный кегль-подпись."
+      },
+      "mono": {
+        "displayName": "Машинная строка",
+        "purpose": "Пакет, ключ задачи, статус-пилюля, текст ошибки."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-edge",
+        "value": "-18px 0 40px rgba(0, 0, 0, 0.45)",
+        "purpose": "Единственная тень в системе: боковая шторка карточки лежит поверх списка."
+      }
+    ],
+    "motion": [
+      {
+        "name": "feed-in",
+        "value": "feed-in 0.28s ease-out both (opacity 0→1, translateY(-4px)→0)",
+        "purpose": "Вход новой строки ленты событий; ключ строки kind|key|status|updated_at, поэтому дёргается только реально новая запись."
+      },
+      {
+        "name": "breathe",
+        "value": "breathe 2.4s ease-in-out infinite (opacity → 0.35)",
+        "purpose": "Точка живой пилюли SSE: вид, что поток открыт."
+      },
+      {
+        "name": "pulse",
+        "value": "pulse 1.2s ease-in-out infinite (opacity → 0.25)",
+        "purpose": "Янтарная точка паузы (WAF/backoff) в заголовке ленты."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px",
+        "purpose": "Единственный отклик на клавиатурный фокус; сдвигов и роста нет."
+      },
+      {
+        "name": "no-transition",
+        "value": "transition-duration: 0.001s !important под prefers-reduced-motion: reduce",
+        "purpose": "Весь authored-движок гасится одной охраной."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "comp",
+        "value": "1536px"
+      },
+      {
+        "name": "lg",
+        "value": "1280px — монитор в одну колонку, второстепенные колонки таблиц скрыты"
+      },
+      {
+        "name": "md",
+        "value": "1180px — узкий ряд жанра, без спарклайна"
+      },
+      {
+        "name": "sm",
+        "value": "1000px — ещё колонки скрыты, метрики 24 px, CSV в шапке убран"
+      },
+      {
+        "name": "xs",
+        "value": "900px — KPI по 2 в ряд, шторка 22/16/40 px; плитки остаются 4 в ряд"
+      }
+    ],
+    "geometry": {
+      "topBar": "64px",
+      "monitorGrid": "minmax(0,59.5fr) minmax(0,40.5fr) / auto 348px 199px minmax(200px,1fr), gap 15px",
+      "genreRow": "minmax(0,191px) minmax(0,275px) 110px 90px 60px minmax(0,1fr)",
+      "tasksColgroup": "8.98% 25.92% 14.35% 11.09% 14.29% 25.37% (table-layout: fixed)",
+      "stackedBar": "16px высота, max-width 229px",
+      "feedPitch": "26px",
+      "pillInk": "22px",
+      "iconRadius": "26px→7, 36px→9, 56px→12, 74px→17 (заглушка .noicon повторяет радиус занимаемой иконки)",
+      "tiles": "repeat(4, 1fr), gap 10px — на всех ширинах, включая ≤1280 и ≤900",
+      "rateContract": "avg15 по ETA_WINDOW_MIN=15 закрытым минутам; delta = avg15 − avg15_prev; шум max(2, 10 %) → ±0; stall 120 s",
+      "analysisGrid": "minmax(0,68fr) minmax(0,32fr) / metrics·drafts·queue+devices·results, gap 15px; ≤1280 — одна колонка; с непрочитанными разборами добавляется область news между metrics и drafts (.analysis.has-news)",
+      "analysisColgroup": "черновик 30/10/26/8/10/16 %, очередь 19/9/14/12/15/17/14 %, результаты 19/27/18/10/11/15 % (table-layout: fixed)",
+      "analysisTickSec": "5 с — собственный поток разбора (задача идёт 5–25 мин); в снимок шапки попадает только бейдж",
+      "newsRow": "minmax(0,1fr) auto auto auto, gap 12px, отбивка 8px 0, волосяная граница сверху кроме первой",
+      "drawerStack": "backdrop 15 → drawer 20 → shot-viewer 30; карточка игры ложится поверх шторки разбора, Escape закрывает только верхнюю",
+      "shotViewer": "position: fixed, inset 0, поля 24px, зазор 12px; img max-height calc(100vh − 110px), радиус 10px, граница 1px --hairline; полоса под кадром 12px --muted"
+    },
+    "deviations": [
+      "Один шрифт (Inter) вместо пары «гротеск + техно-антиква»: комп обещал второй начертательный слой, интернеты в рантайме запрещены, а Cyrillic-вес у альтернатив не было.",
+      "Комп .impeccable/mocks/comp-queue-first.webp намеренно нарисован на плохом прогоне: 12 ошибок, смешанные статусы в колонке пилюль, другие игры в плитках. Живой прогон зелёный и почти целиком done, поэтому hero-гейт стабильно даёт 79–80 % (drift): tasks-panel «contradicted 46 %» — это состав статусов в колонке, card-tiles «drift 60 %» — другие иконки и имена. Черепица пилюль, плитки и заголовков совпадает.",
+      "Счётчики fetcher.stats (запросы, челленджи, паузы) в базу не пишутся, поэтому в UI их нет; вместо них — простой в секундах.",
+      "Комп рисует серые чернила ленты темнее порога (#3e4750 на панели = 2,4:1) и синим числом рейтинг в плитке. Не воспроизводим осознанно: первый пункт ломает «Правило читаемого серого», второй — «Правило одного голоса» (синий = состояние, а не данные). Это единственные два места, где сборка расходится с одобренным компом по решению, а не по недосмотру.",
+      "PRODUCT.md:37-38 пересмотрены этой работой: схема больше не ограничена одним 001_init.sql — добавлена 002_analysis.sql (очередь разбора, результаты, улики, таксономия, устройства), а UI из наблюдателя стал редактором очереди разбора (утвердить, отклонить, поставить, отменить, повторить, пауза). Краулером по-прежнему управляют только из CLI и docker compose, поэтому дефолт serve --host сменён на 127.0.0.1."
+    ]
+  },
+  "components": [
+    {
+      "name": "Панель монитора",
+      "kind": "card",
+      "refersTo": "surface-panel",
+      "description": "Базовый контейнер любой секции пульта: жанры, лента, задачи.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Очередь задач</h2><div class=\"ds-panel-body\">42 918 задач · 0 ошибок</div></section>",
+      "css": ".ds-panel{background:var(--panel,#171a1f);border:1px solid var(--hairline,#232b33);border-radius:8px;padding:10px 16px 14px;min-width:0;display:flex;flex-direction:column;color:var(--text,#f0f5f6);font:400 14px/1.35 \"Inter\",system-ui,sans-serif}.ds-panel-title{margin:0 0 14px;font-size:18px;font-weight:600;letter-spacing:.01em;text-transform:uppercase}.ds-panel-body{color:var(--muted,#8c95a1)}"
+    },
+    {
+      "name": "Карточка метрики",
+      "kind": "card",
+      "refersTo": "surface-panel",
+      "description": "Число с единицей и делтой; alarm-вариант красит значение.",
+      "html": "<div class=\"ds-metric\"><span class=\"ds-metric-label\">Темп очереди</span><span class=\"ds-metric-value\">38<span class=\"ds-metric-unit\">задач/мин</span><span class=\"ds-delta up\">+6</span></span></div>",
+      "css": ".ds-metric{background:var(--panel,#171a1f);border:1px solid var(--hairline,#232b33);border-radius:8px;padding:10px 16px 14px;min-width:0;display:flex;flex-direction:column;gap:6px;font-family:\"Inter\",system-ui,sans-serif}.ds-metric-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#8c95a1)}.ds-metric-value{display:flex;align-items:baseline;gap:7px;font-size:29px;font-weight:600;letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:var(--text,#f0f5f6)}.ds-metric-unit{font-size:29px;font-weight:500}.ds-delta{font-size:21px;font-weight:600;color:var(--muted,#8c95a1)}.ds-delta.up{color:var(--green,#17c889)}.ds-delta.down{color:var(--red,#f3444c)}.ds-metric.alarm .ds-metric-value{color:var(--red,#f3444c)}"
+    },
+    {
+      "name": "Статусная пилюля",
+      "kind": "chip",
+      "refersTo": "pill-status",
+      "description": "crawl_tasks.status как штамп: моноширинный текст на цветной заливке, почти чёрный знак.",
+      "html": "<span class=\"ds-pill ds-pill--done\">done</span> <span class=\"ds-pill ds-pill--running\">running</span> <span class=\"ds-pill ds-pill--failed\">failed</span> <span class=\"ds-pill ds-pill--pending\">pending</span> <span class=\"ds-pill ds-pill--gone\">gone</span>",
+      "css": ".ds-pill{display:inline-block;padding:2px 16px;border-radius:8px;font:400 13px/18px ui-monospace,\"SF Mono\",\"Cascadia Mono\",\"PT Mono\",monospace;color:#0d1113}.ds-pill--done{background:#1a9d68}.ds-pill--running{background:#fbc43a}.ds-pill--failed{background:#f63b48;color:#1b0d10}.ds-pill--pending{background:#2a333c;color:#aab4bf}.ds-pill--gone{background:#8b95a1;color:#101315}"
+    },
+    {
+      "name": "Стековая полоса прогресса",
+      "kind": "custom",
+      "refersTo": "surface-panel",
+      "description": "Один жанр = одна полоса: сделано / работает / ждёт / упало / ушло. Остаток — сегмент, а не пустой фон.",
+      "html": "<div class=\"ds-stacked\"><i class=\"seg done\" style=\"flex:42\"></i><i class=\"seg running\" style=\"flex:6\"></i><i class=\"seg failed\" style=\"flex:2\"></i><i class=\"seg pending\" style=\"flex:18\"></i><i class=\"seg empty\"></i></div>",
+      "css": ".ds-stacked{display:flex;width:100%;max-width:229px;height:16px;border-radius:8px;overflow:hidden;background:var(--hairline,#232b33)}.ds-stacked .seg{display:block;height:100%}.ds-stacked .seg.done{background:var(--green,#17c889)}.ds-stacked .seg.running{background:var(--blue,#1e88fb)}.ds-stacked .seg.pending{background:#2a333c}.ds-stacked .seg.failed{background:var(--red,#f3444c)}.ds-stacked .seg.gone{background:var(--slate,#6b7480)}.ds-stacked .seg.empty{flex:1}"
+    },
+    {
+      "name": "Вкладка раздела",
+      "kind": "nav",
+      "refersTo": "tab-nav",
+      "description": "Пять вкладок каталога в шапке 64 px; активная — белый текст 700 и синяя линия 4 px.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-tab\">Монитор</a><a class=\"ds-tab active\">Игры</a><a class=\"ds-tab\">Жанры</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:42px;height:64px;background:var(--panel,#171a1f);border-bottom:1px solid var(--hairline,#232b33);padding:0 16px;font-family:\"Inter\",system-ui,sans-serif}.ds-tab{display:inline-flex;align-items:center;height:100%;font-size:16px;color:var(--muted,#8c95a1);text-decoration:none;border-bottom:4px solid transparent}.ds-tab:hover{color:var(--text,#f0f5f6)}.ds-tab.active{color:var(--text,#f0f5f6);font-weight:700;border-bottom-color:var(--blue,#1e88fb)}.ds-tab:focus-visible{outline:2px solid var(--blue,#1e88fb);outline-offset:2px;border-radius:4px}"
+    },
+    {
+      "name": "Кнопка фильтра",
+      "kind": "button",
+      "refersTo": "button-filter",
+      "description": "Единственная кнопка системы: выглядит как часть стола, откликается только рамкой.",
+      "html": "<button class=\"ds-btn\">Выгрузить CSV</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;background:var(--panel-2,#1d242c);border:1px solid var(--border,#313e47);border-radius:8px;font:400 14px/1.35 \"Inter\",system-ui,sans-serif;color:var(--text,#f0f5f6);cursor:pointer;white-space:nowrap}.ds-btn:hover{border-color:var(--slate,#6b7480)}.ds-btn:focus-visible{outline:2px solid var(--blue,#1e88fb);outline-offset:2px;border-radius:4px}"
+    },
+    {
+      "name": "Поиск и селект",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Поля фильтров: поиск шире, число узкое; фокус — кольцо, а не смена подложки.",
+      "html": "<input class=\"ds-input ds-input--search\" type=\"search\" placeholder=\"Название или пакет\"><select class=\"ds-input ds-input--select\"><option>Все жанры</option></select>",
+      "css": ".ds-input{font:400 14px/1.35 \"Inter\",system-ui,sans-serif;color:var(--text,#f0f5f6);background:var(--panel-2,#1d242c);border:1px solid var(--border,#313e47);border-radius:8px;padding:6px 11px}.ds-input--search{min-width:210px}.ds-input--number{width:88px}.ds-input:hover{border-color:var(--slate,#6b7480)}.ds-input:focus-visible{outline:2px solid var(--blue,#1e88fb);outline-offset:2px;border-radius:4px}"
+    },
+    {
+      "name": "Живая пилюля SSE",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "Статус сборки в шапке: состояние про краулер, а не только про транспорт. Порядок проверок: соединение → прогон не running → простой ≥120 с → SSE жив → опрос 5 с.",
+      "html": "<span class=\"ds-live ok\"><i class=\"ds-dot\"></i>SSE · 1,5 с</span> <span class=\"ds-live warn\"><i class=\"ds-dot\"></i>сбор остановлен</span> <span class=\"ds-live warn\"><i class=\"ds-dot\"></i>простой 4 мин</span> <span class=\"ds-live wait\"><i class=\"ds-dot\"></i>соединение</span>",
+      "css": ".ds-live{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font:500 17px/1.2 \"Inter\",system-ui,sans-serif;color:var(--muted,#8c95a1)}.ds-live .ds-dot{width:10px;height:10px;border-radius:50%;background:var(--slate,#6b7480)}.ds-live.ok{color:var(--green,#17c889)}.ds-live.ok .ds-dot{background:var(--green,#17c889);animation:ds-breathe 2.4s ease-in-out infinite}.ds-live.warn{color:var(--amber,#e8a33d)}.ds-live.warn .ds-dot{background:var(--amber,#e8a33d)}.ds-live.wait{color:var(--muted,#8c95a1)}.ds-live.wait .ds-dot{background:#9aa5b1}.ds-live.bad{color:var(--red,#f3444c)}.ds-live.bad .ds-dot{background:var(--red,#f3444c)}@keyframes ds-breathe{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.ds-live.ok .ds-dot{animation:none}}"
+    },
+    {
+      "name": "Плитка свежей карточки",
+      "kind": "card",
+      "refersTo": "surface-panel",
+      "description": "Игра вошла в базу: иконка, имя в две строки, жанр и рейтинг.",
+      "html": "<a class=\"ds-tile\"><img src=\"https://assets.rustore.ru/icon.png\" alt=\"\"><span class=\"ds-tile-met\"><span class=\"ds-tile-name\">Три в ряд: Остров</span><span class=\"ds-tile-meta\">головоломки · 4.6</span></span></a>",
+      "css": ".ds-tile{display:flex;flex-direction:column;gap:9px;min-width:0;text-decoration:none;color:var(--text,#f0f5f6);font-family:\"Inter\",system-ui,sans-serif}.ds-tile img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:var(--panel-2,#1d242c)}.ds-tile-met{display:flex;flex-direction:column}.ds-tile-name{font-size:15px;line-height:1.15;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ds-tile-meta{font-size:13px;line-height:1.3;color:var(--muted,#8c95a1)}.ds-tile:focus-visible{outline:2px solid var(--blue,#1e88fb);outline-offset:2px;border-radius:4px}"
+    },
+    {
+      "name": "Чип тематики",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "seoTags — дым на тёмном; жанр (cat) единственная полупрозрачная синяя подложка в таблицах.",
+      "html": "<span class=\"ds-chip\">приключения</span><span class=\"ds-chip cat\">головоломки</span><span class=\"ds-chip more\">+3</span>",
+      "css": ".ds-chip{display:inline-block;margin:0 4px 4px 0;padding:1px 9px;border-radius:9px;background:#222b34;border:1px solid var(--hairline,#232b33);font:400 12px/1.35 \"Inter\",system-ui,sans-serif;color:var(--muted,#8c95a1);white-space:nowrap}.ds-chip.cat{background:rgba(30,136,251,.16);border-color:transparent;color:#7fbcff}.ds-chip.more{background:none;border-color:transparent}"
+    },
+    {
+      "name": "Чип ошибки",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "правый край заголовка панели «Задачи»: kind × счётчик плюс выборка ошибки; не более двух чипов, полное имя и время — в title.",
+      "html": "<span class=\"ds-err\"><b class=\"ds-err-k\">WAFBlockedError</b><span>×1</span><span class=\"ds-err-s\">429 challenge loop, pause 300s</span></span>",
+      "css": ".ds-err{display:inline-flex;align-items:baseline;gap:6px;min-width:0;font:500 12px/1.35 \"Inter\",system-ui,sans-serif;color:#ff7b83;background:rgba(243,68,76,.14);border-radius:8px;padding:2px 9px}.ds-err-k{font-family:ui-monospace,\"SF Mono\",\"Cascadia Mono\",\"PT Mono\",monospace;font-weight:400}.ds-err-s{color:#ff9ba1;font-family:ui-monospace,monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:380px}"
+    },
+    {
+      "name": "Пилюля блокировки",
+      "kind": "chip",
+      "refersTo": "pill-blocked",
+      "description": "Внешний запрет, который снимает человек: контур --red без заливки. Заливающий красный (failed) остаётся нашей ошибкой; skipped и cancelled идут как gone.",
+      "html": "<span class=\"ds-pill ds-pill--blocked\">blocked</span> <span class=\"ds-pill ds-pill--skipped\">skipped</span> <span class=\"ds-pill ds-pill--cancelled\">cancelled</span>",
+      "css": ".ds-pill--blocked{background:none;border:1px solid var(--red,#f3444c);color:var(--pill-blocked-ink,#ff7b83);padding:1px 15px}.ds-pill--skipped,.ds-pill--cancelled{background:#8b95a1;color:#101315}"
+    },
+    {
+      "name": "Чип новых разборов",
+      "kind": "chip",
+      "refersTo": "news-chip",
+      "description": "Та же кнопка, что и CSV в шапке, но с синей кромкой: «новое» помечается рамкой, а не новым цветом. Ведёт на «Разбор».",
+      "html": "<a class=\"ds-news-chip\" href=\"#/analysis\">Новые разборы · 3</a>",
+      "css": ".ds-news-chip{display:inline-flex;align-items:center;white-space:nowrap;padding:6px 13px;background:var(--panel-2,#1d242c);border:1px solid var(--blue,#1e88fb);border-radius:8px;font-size:14px;color:var(--text,#f0f5f6);text-decoration:none}.ds-news-chip:hover{border-color:var(--slate,#6b7480)}"
+    },
+    {
+      "name": "Строка новых разборов",
+      "kind": "row",
+      "refersTo": "news-row",
+      "description": "Кнопка без рамки и фона: кликается вся строка. Имя, моноширинный пакет, пилюля статуса результата, время «N назад»; открывает шторку и снимает непрочитанное.",
+      "html": "<li><button class=\"ds-news-row\"><span>Тетрис: Блоки</span><span class=\"ds-news-pkg\">com.example.tetris</span><span class=\"ds-pill ds-pill--pending\">partial</span><span class=\"ds-news-when\">12 мин назад</span></button></li>",
+      "css": ".ds-news-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center;gap:12px;width:100%;padding:8px 0;border:0;border-top:1px solid var(--hairline,#232b33);background:none;font:inherit;color:var(--text,#f0f5f6);text-align:left;cursor:pointer}.ds-news-row:first-child{padding-top:0;border-top:0}.ds-news-pkg{color:var(--muted,#8c95a1);font-family:ui-monospace,\"SF Mono\",\"Cascadia Mono\",\"PT Mono\",monospace}.ds-news-when{color:var(--muted,#8c95a1);font-size:12px;white-space:nowrap}"
+    },
+    {
+      "name": "Строка устройства",
+      "kind": "row",
+      "refersTo": "device-row",
+      "description": "Серийный номер и статус моноширинно, метаданные на всю ширину; неизвестное поле — «—», а не ноль.",
+      "html": "<li class=\"ds-device\"><span class=\"ds-dev-serial\">emulator-5554</span><span class=\"ds-dev-status\">busy</span><span class=\"ds-dev-meta\">avd · 14 · 1080x2400 · заряд 82 %</span><span class=\"ds-dev-meta\">задача № 12 · Wi-Fi · 3 мин назад</span></li>",
+      "css": ".ds-device{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-top:1px solid var(--hairline,#232b33)}.ds-device:first-child{padding-top:0;border-top:0}.ds-dev-serial{color:var(--text,#f0f5f6);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:ui-monospace,\"SF Mono\",\"Cascadia Mono\",\"PT Mono\",monospace}.ds-dev-status{color:var(--muted,#8c95a1);font-family:ui-monospace,monospace}.ds-dev-meta{grid-column:1/-1;color:var(--muted,#8c95a1);font-size:12px}"
+    },
+    {
+      "name": "Просмотр кадра",
+      "kind": "overlay",
+      "refersTo": "shot-viewer",
+      "description": "Стол во весь экран поверх шторки: кадр по центру с теми же 10 px, под ним полоса шага. Скрим — та же плёнка, что у .backdrop, но плотнее. Стрелки листают, Escape закрывает просмотр и только потом шторку.",
+      "html": "<div class=\"ds-shot-viewer\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Просмотр кадра\"><img src=\"/api/analysis/results/13/evidence/F-003\" alt=\"\"><div class=\"ds-shot-bar\"><button class=\"ds-btn\" aria-label=\"Предыдущий кадр\">‹</button><span class=\"ds-shot-id\">F-003</span><span>1 / 7</span><span class=\"ds-shot-cap\">меню игры</span><button class=\"ds-btn\" aria-label=\"Следующий кадр\">›</button></div></div>",
+      "css": ".ds-shot-viewer{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;background:rgba(6,9,12,.9)}.ds-shot-viewer img{max-width:100%;max-height:calc(100vh - 110px);border-radius:10px;border:1px solid var(--hairline,#232b33)}.ds-shot-bar{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted,#8c95a1)}.ds-shot-id{font-family:ui-monospace,\"SF Mono\",\"Cascadia Mono\",\"PT Mono\",monospace}.ds-shot-cap{color:var(--text,#f0f5f6)}"
+    },
+    {
+      "name": "Ссылка в строке таблицы",
+      "kind": "button",
+      "refersTo": "row-link",
+      "description": "Кнопка без рамки и фона внутри строки результатов: тот же синий, подчёркивание только на ховере. Перехватывает клик строки и открывает карточку игры, а не разбор.",
+      "html": "<button class=\"ds-row-link\">карточка игры</button>",
+      "css": ".ds-row-link{font:inherit;color:var(--blue,#1e88fb);background:none;border:0;padding:0;cursor:pointer}.ds-row-link:hover{text-decoration:underline}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Диспетчерская в ночную смену",
+    "overview": "Экран открыт параллельно с терминалом и редактором, читается боковым зрением, а не всматриванием. Поэтому система плоская, почти монохромная и целиком собрана из чисел: единственный яркий цвет — сигнальный синий, и тот занят под состояние «работает» и под активную вкладку. Всё остальное — семь оттенков графита, которые различаются только светлотой: панель отделена от фона не тенью и не рамкой «для красоты», а тем, что она чуть светлее стола. Плотность выше обычной веб-нормы: 14 px базового текста, 29 px цифр, межстрочный 1.35, зазоры 8–16 px. Экран не рассказывает историю и ничего не продаёт — он отвечает на четыре вопроса владельца («сбор идёт?», «где провал и сколько осталось?», «данных хватает?», «что за ошибка?») до того, как рука дошла до мыши.\n\nТекст интерфейса полностью русский, включая единицы измерения («задач/мин», «с», «игр»). Латиница встречается ровно там, где это данные из источника: имена пакетов, статусы задач, значения в монорегистре.",
+    "keyCharacteristics": [
+      "Число важнее слова: состояние выражается метрикой с единицей, а не прилагательным.",
+      "Одна синяя нота на весь экран; зелёный/янтарь/красный — только статус, никогда украшение.",
+      "Поверхности различаются светлотой, а не глубиной: ровно одна тень во всей системе.",
+      "Табличные цифры во всех местах, где число меняется на глазах.",
+      "Моноширинный шрифт = чужая строка (пакет, ключ задачи, текст ошибки), Inter = наша.",
+      "Компактный рабочий стол: 64 px шапка, 15 px зазор сетки, панели без полей-подушек."
+    ],
+    "rules": [
+      {
+        "name": "Правило одного голоса",
+        "body": "Синяя нота считается не по местам, а по семействам: активная вкладка, сегмент running, спарклайн жанра, точка события и ссылки — одно семейство «работает», и оно занимает одну синюю поверхность. Всего синих поверхностей не более трёх; четвёртая означает, что одна из предыдущих ошиблась статусом.",
+        "section": "colors"
+      },
+      {
+        "name": "Правило читаемого серого",
+        "body": "Второстепенный текст не ниже 4,5:1 к своему слою. На панели #171a1f базовый --muted #8c95a1 (5,75:1), самый тёмный разрешённый #7c8794 (4,78:1); --slate #6b7480 даёт 3,68:1 и годится только для заполнений и границ. Статусные цвета порог проходят: зелёный 8,02, янтарь 8,09, синий 4,96, красный 4,77. Текст поверх красного чипа светлее фона: #ff7b83 (6,05:1) и #ff9ba1 (7,52:1).",
+        "section": "colors"
+      },
+      {
+        "name": "Правило статусной честности",
+        "body": "Зелёный, янтарь и красный не используются для графика и украшения. Зелёный — состояние «успех»: сегмент done, точка живой связи и любые положительные метрики (скачивания за месяц/неделю, собранные карточки). Красный — только провал или спад. Янтарь — предупреждение без поломки. Цвет, который нельзя объяснить одним из этих трёх состояний, — дефект.",
+        "section": "colors"
+      },
+      {
+        "name": "Правило блокировки",
+        "body": "У красного два лица, и различаются они заливкой. Контурный красный (blocked) — внешний запрет, который снимает человек: регион, обязательный вход, несовместимое устройство, обнаруженный мультиплеер. Заливающий красный (failed) — наша собственная ошибка, её чинит код. skipped и cancelled идут как gone (--slate): работа не наша. Слово в пилюле не переводится — это машинный статус.",
+        "section": "colors"
+      },
+      {
+        "name": "Правило честного темпа",
+        "body": "Главная метрика — среднее по закрытым минутам (avg15), а не значение последней минутки: иначе число пилообразно врёт на каждом тике. Дельта сравнивает два равных окна (15 мин против предыдущих 15) и считается шумом в max(2, 10 %), шум показывается как ±0 и не красится. «Остаток» показывает —, когда прогон не running или очередь стоит ≥120 с: экстраполяция мёртвого ряда — обещание, которое сборка не выполнит.",
+        "section": "components"
+      },
+      {
+        "name": "Правило неподвижной колонки",
+        "body": "Любое число, которое обновляется в реальном времени, обязано быть табличным; если колонка дёргается при смене значения — это дефект вёрстки.",
+        "section": "typography"
+      },
+      {
+        "name": "Правило чужой строки",
+        "body": "Всё, что пришло из RuStore или из очереди (пакет, ключ, текст ошибки), набрано моноширинным. Русский интерфейс — Inter.",
+        "section": "typography"
+      },
+      {
+        "name": "Правило плоского покоя",
+        "body": "Панели, кнопки, пилюли и плитки не отбрасывают теней. Тень появляется ровно один раз — у наложенной шторки.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do отвечать на вопрос числом с единицей («38 задач/мин», «простой 4 с»), а не оценкой.",
+      "Do держать tnum на всех меняющихся числах и моноширинный шрифт на пакетных строках и ошибках.",
+      "Do различать слои светлотой: --bg → --panel → --panel-2 → --border; граница 1 px --hairline обязательна, если слои соприкасаются.",
+      "Do объявлять колонки как minmax(0, N) и ставить min-width: 0 детям flex/grid.",
+      "Do прятать второстепенные колонки таблиц (.col-narrow ниже 1280 px, .col-narrow-2 ниже 1000 px) вместо сжатия текста.",
+      "Do оставлять позитивные метрики зелёными, а сбой — красным с тем же числом, что и в норме.",
+      "Do показывать — вместо числа там, где иначе получилась бы экстраполяция стоящего ряда, и объяснять причину в title («Остаток», «Темп» жанра, скорость сбора).",
+      "Do держать пороги состояния в одном месте: 120 с простоя и 15-минутное окно средние общие у пилюли, «Остатка» и дельты.",
+      "Do держать плитки свежих карточек четырьмя в ряд на всех ширинах: ряд .cards фиксирован в 199 px, дробление сетки обрезает четвёртую плитку за панелью.",
+      "Do держать карточку игры и разбор в одной стопке шторок: карточка ложится поверх разбора, Escape закрывает только верхнюю, а ссылка в строке открывает карточку, не уводя в разбор.",
+      "Do показывать кадр на весь экран, не покидая разбора: просмотр — отдельный слой над шторкой, а не новая страница."
+    ],
+    "donts": [
+      "Don't называть сбор живым потому, что транспорт работает: зелёная пилюля означает и SSE, и краулер в статусе running, и отсутствие простоя.",
+      "Don't вводить новый акцентный цвет или градиент: синяя нота одна, статусные три.",
+      "Don't вешать тень на панель, кнопку или пилюлю — тень есть только у шторки.",
+      "Don't подключать иконочные библиотеки и эмодзи в интерфейсе.",
+      "Don't переводить статусы очереди (done, running, failed, gone) — это значения из БД.",
+      "Don't двигать интерфейс ради движения: единственный авторский переход — вход новой строки ленты.",
+      "Don't показывать то, чего в базе нет: счётчики fetcher.stats в UI не попадают.",
+      "Don't вкладывать просмотр кадра внутрь шторки: у неё overflow-y: auto, и вложенный position: fixed обрежется по её границе.",
+      "Don't заводить под ссылку в строке отдельный цвет: .row-link берёт тот же синий и отличается только подчёркиванием на ховере."
+    ]
+  }
+}

@@ -5,7 +5,8 @@ services:
       POSTGRES_USER: rustore
       POSTGRES_PASSWORD: rustore
       POSTGRES_DB: rustore
-    ports: ["5432:5432"]
+    # На этой машине 5432 занят чужим postgres, поэтому каталог живёт на 5433
+    ports: ["5433:5432"]
     volumes: [pgdata:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U rustore"]
@@ -16,7 +17,10 @@ services:
     build: .
     environment:
       DATABASE_URL: postgresql://rustore:rustore@db:5432/rustore
+      ANALYSIS_SESSION_DIR: /app/var/analysis
     ports: ["8000:8000"]
+    # Кадры разбора лежат на хосте (их пишет воркер с adb), API только отдаёт их
+    volumes: ["./var/analysis:/app/var/analysis:ro"]
     depends_on:
       db: { condition: service_healthy }
 

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- СИНТЕТИЧЕСКИЙ ДАМП. Снят не с устройства: собран вручную по известной форме
+     согласительного диалога RuStore. Реальные тексты кнопок и иерархию узлов владелец
+     обязан перепроверить на живом клиенте и заменить фикстуру настоящим `uiautomator dump`. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="ru.vk.store:id/dialog" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[140,900][940,1500]">
+      <node index="0" text="Условия использования" resource-id="ru.vk.store:id/dialog_title" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[180,940][900,1010]" />
+      <node index="1" text="Игра скачивается через RuStore" resource-id="ru.vk.store:id/dialog_body" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[180,1030][900,1200]" />
+      <node index="2" text="Отмена" resource-id="ru.vk.store:id/btn_cancel" class="android.widget.Button" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[180,1300][520,1420]" />
+      <node index="3" text="Принять" resource-id="ru.vk.store:id/btn_accept" class="android.widget.Button" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[560,1300][900,1420]" />
+    </node>
+  </node>
+</hierarchy>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- СИНТЕТИЧЕСКИЙ ДАМП. Снят не с устройства: собран вручную по смыслу отказа по региону.
+     Реальную формулировку RuStore владелец обязан снять на живом клиенте и заменить
+     фикстуру настоящим `uiautomator dump`. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="ru.vk.store:id/content" class="android.widget.ScrollView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="true" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,96][1080,2400]">
+      <node index="0" text="Тетрис" resource-id="ru.vk.store:id/app_name" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[280,320][900,404]" />
+      <node index="1" text="Приложение недоступно в вашем регионе" resource-id="ru.vk.store:id/message" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,560][1032,640]" />
+      <node index="2" text="Попробуйте другую игру" resource-id="ru.vk.store:id/hint" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,660][700,716]" />
+    </node>
+  </node>
+</hierarchy>

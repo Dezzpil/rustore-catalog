@@ -1,18 +1,52 @@
 import csv
 import io
+import logging
+import os
+import time
 from pathlib import Path
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi import Depends, FastAPI, HTTPException, Query
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
+from psycopg.errors import UndefinedTable
+from pydantic import BaseModel, ConfigDict, Field
 
-from . import db
+from . import db, live
+from .analysis import gate
+from .api_analysis import router as analysis_router
 from .crawler import progress
+from .origin import same_origin
+from .sse import sse_frame
 
 WEB_DIR = Path(__file__).parent / "web"
+DIST_DIR = WEB_DIR / "dist"
+DIST_INDEX = DIST_DIR / "index.html"
+
+# Как часто монитор отдаёт новый кадр. Соединение с базой открывается на тик и закрывается.
+LIVE_TICK = float(os.environ.get("LIVE_TICK", "1.5"))
+
+# Прогон обхода без движения задач дольше этого считается зависшим и доступен к закрытию из интерфейса.
+STUCK_MINUTES = 10
+
+log = logging.getLogger(__name__)
 
 app = FastAPI(title="RuStore Games Catalog", version="0.1.0")
+
+
+@app.exception_handler(UndefinedTable)
+def _schema_not_applied(_request, exc: UndefinedTable):
+    """Таблицы нет — значит миграция не применена: объясняем это, а не отдаём 500."""
+    log.warning("схема не применена: %s", exc)
+    return JSONResponse(
+        status_code=503,
+        content={
+            "detail": {
+                "code": "schema_missing",
+                "message": "Схема БД не применена: выполните `python -m rustore_catalog migrate`.",
+            }
+        },
+    )
 
 SORTS = {
     "monthly": "g.monthly_downloads",
@@ -38,7 +72,8 @@ LIST_COLUMNS = """
 """
 
 
-def _filters(q, category, tag, min_downloads, min_rating, min_votes, free):
+def _filters(q, category, tag, min_downloads, min_rating, min_votes, free,
+             single_player=None, mp_signal=None, untagged=None):
     where, params = [], {}
     if q:
         where.append("(g.name ILIKE %(q)s OR g.short_description ILIKE %(q)s OR g.package_name ILIKE %(q)s"
@@ -63,6 +98,24 @@ def _filters(q, category, tag, min_downloads, min_rating, min_votes, free):
         params["minv"] = min_votes
     if free is not None:
         where.append("coalesce(g.price,0) = 0" if free else "g.price > 0")
+    # Гейт мультиплеера в фильтре каталога: списки тегов берём из analysis.gate,
+    # чтобы «без тега можно» и «наблюдался мультиплеер» были аудируемы в одном месте.
+    if single_player:
+        where.append(gate.sql_not_multiplayer(params))
+    if mp_signal == "hard":
+        where.append("EXISTS (SELECT 1 FROM game_tags gt WHERE gt.package_name=g.package_name"
+                     " AND gt.tag_id = ANY(%(mp_hard)s))")
+        params["mp_hard"] = list(gate.MP_HARD)
+    elif mp_signal == "soft":
+        where.append("EXISTS (SELECT 1 FROM game_tags gt WHERE gt.package_name=g.package_name"
+                     " AND gt.tag_id = ANY(%(mp_soft)s))")
+        params["mp_soft"] = list(gate.MP_SOFT)
+    elif mp_signal == "observed":
+        where.append("EXISTS (SELECT 1 FROM analysis_results ar WHERE ar.package_name=g.package_name"
+                     " AND ar.is_multiplayer_observed)")
+    if untagged is not None:
+        where.append(("NOT EXISTS" if untagged else "EXISTS")
+                     + " (SELECT 1 FROM game_tags gt WHERE gt.package_name=g.package_name)")
     return ("WHERE " + " AND ".join(where)) if where else "", params
 
 
@@ -94,6 +147,10 @@ def list_games(
     min_rating: float | None = None,
     min_votes: int | None = None,
     free: bool | None = None,
+    single_player: bool | None = Query(None, description="только игры без признаков мультиплеера"),
+    mp_signal: Literal["hard", "soft", "observed"] | None = Query(
+        None, description="признак мультиплеера: жёсткий тег, мягкий тег или наблюдение агента"),
+    untagged: bool | None = Query(None, description="игры без тегов вообще"),
     sort: SortKey = "monthly",
     order: Literal["asc", "desc"] = "desc",
     limit: int = Query(50, ge=1, le=1000),
@@ -101,7 +158,8 @@ def list_games(
 ):
     total, rows = _query_games(sort, order, limit, offset, q=q, category=category, tag=tag,
                                min_downloads=min_downloads, min_rating=min_rating,
-                               min_votes=min_votes, free=free)
+                               min_votes=min_votes, free=free, single_player=single_player,
+                               mp_signal=mp_signal, untagged=untagged)
     return {"total": total, "limit": limit, "offset": offset, "items": rows}
 
 
@@ -114,12 +172,16 @@ def export_games(
     min_rating: float | None = None,
     min_votes: int | None = None,
     free: bool | None = None,
+    single_player: bool | None = None,
+    mp_signal: Literal["hard", "soft", "observed"] | None = None,
+    untagged: bool | None = None,
     sort: SortKey = "monthly",
     order: Literal["asc", "desc"] = "desc",
 ):
     _, rows = _query_games(sort, order, 100000, 0, q=q, category=category, tag=tag,
                            min_downloads=min_downloads, min_rating=min_rating,
-                           min_votes=min_votes, free=free)
+                           min_votes=min_votes, free=free, single_player=single_player,
+                           mp_signal=mp_signal, untagged=untagged)
     buf = io.StringIO()
     fields = ["package_name", "name", "url", "main_category", "categories", "tags", "rating_avg",
               "rating_votes", "downloads_text", "downloads_bucket", "weekly_downloads", "monthly_downloads",
@@ -219,10 +281,82 @@ def stats():
 @app.get("/api/runs")
 def runs():
     with db.connection() as conn:
-        rows = conn.execute("SELECT * FROM crawl_runs ORDER BY id DESC LIMIT 50").fetchall()
+        rows = conn.execute(
+            """SELECT r.*,
+                      (SELECT max(t.updated_at) FROM crawl_tasks t WHERE t.run_id = r.id) AS last_task_at,
+                      (SELECT count(*) FROM crawl_tasks t WHERE t.run_id = r.id AND status = 'running') AS running_tasks
+               FROM crawl_runs r ORDER BY r.id DESC LIMIT 50"""
+        ).fetchall()
         for r in rows:
             r["progress"] = progress(conn, r["id"])
         return rows
+
+
+class FinishInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    reason: str = Field(min_length=1, max_length=500)
+
+
+@app.post("/api/runs/{run_id}:finish", dependencies=[Depends(same_origin)])
+def finish_run(run_id: int, payload: FinishInput):
+    """Закрыть зависший прогон обхода так же, как это делает сам краулер при остановке.
+
+    Задачи в статусе `running` возвращаются в ожидание, поэтому прогон остаётся
+    возобновляемым через `resume`. Причина закрытия сохраняется в прогоне.
+    """
+    with db.connection() as conn:
+        run = conn.execute("SELECT * FROM crawl_runs WHERE id = %s FOR UPDATE", (run_id,)).fetchone()
+        if run is None:
+            raise HTTPException(404, "Прогон не найден")
+        if run["status"] != "running":
+            raise HTTPException(409, f"Закрыть можно только прогон в статусе running; сейчас {run['status']}")
+        stale = conn.execute(
+            """SELECT COALESCE(max(updated_at) < now() - make_interval(mins => %(minutes)s), true) AS stale
+               FROM crawl_tasks WHERE run_id = %(run)s""",
+            {"minutes": STUCK_MINUTES, "run": run_id},
+        ).fetchone()["stale"]
+        if not stale:
+            raise HTTPException(
+                409,
+                f"Задачи прогона обновлялись менее {STUCK_MINUTES} минут назад: возможно, обход ещё работает",
+            )
+        conn.execute(
+            "UPDATE crawl_tasks SET status = 'pending', updated_at = now() WHERE run_id = %s AND status = 'running'",
+            (run_id,),
+        )
+        return conn.execute(
+            "UPDATE crawl_runs SET status = 'stopped', stop_reason = %s WHERE id = %s RETURNING *",
+            (payload.reason, run_id),
+        ).fetchone()
+
+
+@app.get("/api/live")
+def live_snapshot(run_id: int | None = Query(None, description="запуск, по умолчанию последний запущенный")):
+    return live.build_snapshot(run_id)
+
+
+@app.get("/api/live/stream")
+def live_stream(run_id: int | None = Query(None), tick: float = Query(LIVE_TICK, ge=0.2, le=60)):
+    def frames():
+        try:
+            yield sse_frame("snapshot", live.build_snapshot(run_id))
+        except Exception as exc:
+            log.warning("live first frame failed: %s", exc)
+            yield sse_frame("error", {"error": f"{type(exc).__name__}: {exc}"})
+        while True:
+            time.sleep(tick)
+            try:
+                yield sse_frame("snapshot", live.build_snapshot(run_id))
+            except Exception as exc:  # кадр не должен рвать соединение
+                log.warning("live frame failed: %s", exc)
+                yield sse_frame("error", {"error": f"{type(exc).__name__}: {exc}"})
+
+    return StreamingResponse(
+        frames(),
+        media_type="text/event-stream",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no", "Connection": "keep-alive"},
+    )
 
 
 @app.get("/api/health")
@@ -232,9 +366,37 @@ def health():
     return {"ok": True}
 
 
-app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
+# Раздел разбора подключается ДО catch-all `spa()`: маршруты сопоставляются в порядке
+# регистрации, и `/{full_path:path}` иначе проглотил бы весь `/api/analysis`.
+app.include_router(analysis_router)
+
+
+if (DIST_DIR / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=DIST_DIR / "assets"), name="app-assets")
+
+
+def _frontend_missing() -> JSONResponse:
+    return JSONResponse(
+        {"detail": "фронтенд не собран: npm ci && npm run build в frontend/, затем перезапустить serve"},
+        status_code=503,
+    )
 
 
 @app.get("/", include_in_schema=False)
 def index():
-    return FileResponse(WEB_DIR / "index.html")
+    if not DIST_INDEX.is_file():
+        return _frontend_missing()
+    return FileResponse(DIST_INDEX)
+
+
+@app.get("/{full_path:path}", include_in_schema=False)
+def spa(full_path: str):
+    """Отдай собранный файл, иначе — точку входа SPA. /api здесь быть не может."""
+    if full_path.startswith("api/"):
+        raise HTTPException(404, "not found")
+    if not DIST_INDEX.is_file():
+        return _frontend_missing()
+    candidate = (DIST_DIR / full_path).resolve()
+    if candidate.is_file() and candidate.is_relative_to(DIST_DIR.resolve()):
+        return FileResponse(candidate)
+    return FileResponse(DIST_INDEX)

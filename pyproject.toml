@@ -8,10 +8,21 @@ dependencies = [
     "uvicorn[standard]>=0.30,<0.36",
     "httpx>=0.27,<0.29",
     "psycopg[binary]>=3.2,<3.3",
+    "pydantic>=2.9,<3",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+analysis = [
+    "pandas>=2.2.3,<3",
+    "numpy>=1.26,<3",
+    # Зрительный канал разбора читает пиксели кадров (`analysis/vision.py`).
+    "pillow>=10,<14",
+    "matplotlib>=3.10,<4",
+    "ipykernel>=6.29,<8",
+    "jupyterlab>=4.2,<5",
+    "nbconvert>=7.16,<8",
+]
 
 [build-system]
 requires = ["setuptools>=68"]
@@ -21,4 +32,4 @@ build-backend = "setuptools.build_meta"
 include = ["rustore_catalog*"]
 
 [tool.setuptools.package-data]
-rustore_catalog = ["migrations/*.sql", "web/*"]
+rustore_catalog = ["migrations/*.sql", "agents/*.md", "web/dist/*", "web/dist/assets/*"]

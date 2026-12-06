@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- СИНТЕТИЧЕСКИЙ ДАМП. Снят не с устройства: собран вручную по смыслу экрана профиля.
+     Никаких настоящих данных владельца здесь нет — телефон и почта вымышленные.
+     Реальную форму экрана владелец обязан перепроверить на живом клиенте. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="ru.vk.store:id/profile" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,96][1080,1200]">
+      <node index="0" text="Аккаунт" resource-id="ru.vk.store:id/profile_title" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,140][400,212]" />
+      <node index="1" text="+7 (999) 123-45-67" resource-id="ru.vk.store:id/profile_phone" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,240][600,312]" />
+      <node index="2" text="ivan.petrov@example.com" resource-id="ru.vk.store:id/profile_email" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,330][800,402]" />
+      <node index="3" text="" resource-id="ru.vk.store:id/profile_password" class="android.widget.EditText" package="ru.vk.store" content-desc="Пароль" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="false" password="true" selected="false" visible-to-user="true" bounds="[48,430][1032,550]" />
+      <node index="4" text="Кошелёк" resource-id="ru.vk.store:id/wallet" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,600][400,672]" />
+      <node index="5" text="Покупки" resource-id="ru.vk.store:id/purchases" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,700][400,772]" />
+    </node>
+  </node>
+</hierarchy>

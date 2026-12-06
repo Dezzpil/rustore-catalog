@@ -4,3 +4,20 @@ __pycache__/
 .pytest_cache/
 *.dump
 .env
+
+frontend/node_modules/
+rustore_catalog/web/dist/
+.impeccable/build/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/live/
+
+vibe_images/
+build/
+
+analysis/.ipynb_checkpoints/
+analysis/out/
+
+# Кадры, дампы и транскрипты разбора игр: личные данные владельца не коммитим
+var/analysis/
+var/*.log

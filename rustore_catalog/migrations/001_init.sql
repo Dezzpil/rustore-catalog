@@ -69,7 +69,7 @@ CREATE TABLE IF NOT EXISTS crawl_runs (
     id                 SERIAL PRIMARY KEY,
     started_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
     finished_at        TIMESTAMPTZ,
-    status             TEXT NOT NULL DEFAULT 'running',   -- running | finished | failed
+    status             TEXT NOT NULL DEFAULT 'running',   -- running | stopped | finished | failed
     max_pages          INTEGER,                           -- лимит страниц на жанр, 0 = все
     params             JSONB NOT NULL DEFAULT '{}'
 );

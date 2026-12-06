@@ -140,6 +140,7 @@ class Crawler:
             self.conn.execute(
                 "UPDATE crawl_tasks SET status='pending' WHERE run_id=%s AND status='running'", (self.run_id,)
             )
+            self.conn.execute("UPDATE crawl_runs SET status='stopped' WHERE id=%s", (self.run_id,))
             self.conn.commit()
             log.info("stopped; resume with: python -m rustore_catalog resume %s", self.run_id)
         else:
@@ -289,7 +290,7 @@ def resume_run(run_id: int | None = None):
     with db.connection() as conn:
         if run_id is None:
             row = conn.execute(
-                "SELECT id FROM crawl_runs WHERE status='running' ORDER BY id DESC LIMIT 1"
+                "SELECT id FROM crawl_runs WHERE status IN ('running', 'stopped') ORDER BY id DESC LIMIT 1"
             ).fetchone()
             if not row:
                 raise SystemExit("no unfinished runs")

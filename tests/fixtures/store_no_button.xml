@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- СИНТЕТИЧЕСКИЙ ДАМП. Снят не с устройства: собран вручную как страница игры без кнопки
+     установки. Реальную форму такой страницы владелец обязан перепроверить на живом клиенте. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="ru.vk.store:id/content" class="android.widget.ScrollView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="true" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[0,96][1080,2400]">
+      <node index="0" text="Тетрис" resource-id="ru.vk.store:id/app_name" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[280,320][900,404]" />
+      <node index="1" text="Головоломки" resource-id="ru.vk.store:id/app_category" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[280,412][700,468]" />
+      <node index="2" text="Складывай фигуры и убирай линии" resource-id="ru.vk.store:id/app_description" class="android.widget.TextView" package="ru.vk.store" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" visible-to-user="true" bounds="[48,560][1032,700]" />
+    </node>
+  </node>
+</hierarchy>
