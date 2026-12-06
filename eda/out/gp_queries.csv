@@ -1,0 +1,37 @@
+package_name,query_ordinal,query_kind,query,lang,country,n_hits,search_pages,proxy_alias,timeout_seconds
+com.seclife.rustore.connect.wow.wordscapes.trip,1,mechanic_tags,logic brain memory puzzle логические задачи развитие памяти Кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.seclife.rustore.connect.wow.wordscapes.trip,2,title_keywords,слова,ru,ru,20,1,eda-local-http-proxy,30
+com.seclife.rustore.connect.wow.wordscapes.trip,3,canonical_mechanic,logic brain memory puzzle,ru,ru,20,1,eda-local-http-proxy,30
+com.warrior.screw.rustore,1,mechanic_tags,puzzle puzzle,ru,ru,20,1,eda-local-http-proxy,30
+com.warrior.screw.rustore,2,title_keywords,мастер сборки пределе,ru,ru,20,1,eda-local-http-proxy,30
+com.warrior.screw.rustore,3,canonical_mechanic,puzzle,ru,ru,20,1,eda-local-http-proxy,30
+com.su.game.puzzle.out.go.arrows,1,mechanic_tags,arrows puzzle escape стрелки побег головоломка Поиск выхода,ru,ru,20,1,eda-local-http-proxy,30
+com.su.game.puzzle.out.go.arrows,2,title_keywords,стрелки идут slide arrows go,ru,ru,20,1,eda-local-http-proxy,30
+com.su.game.puzzle.out.go.arrows,3,canonical_mechanic,arrows puzzle escape,ru,ru,20,1,eda-local-http-proxy,30
+ru.overmobile.tower,1,mechanic_tags,idle tower builder экономическая стратегия небоскреб Экономическая стратегия,ru,ru,20,1,eda-local-http-proxy,30
+ru.overmobile.tower,2,title_keywords,небоскреб мечты новые вершины,ru,ru,20,1,eda-local-http-proxy,30
+ru.overmobile.tower,3,canonical_mechanic,idle tower builder,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Match3FunnyAnimals,1,mechanic_tags,tile match 3 поиск пар три в ряд Квесты-головоломки,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Match3FunnyAnimals,2,title_keywords,три ряд,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Match3FunnyAnimals,3,canonical_mechanic,tile match 3,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Threeinarow,1,mechanic_tags,tile match 3 совпадение плиток три в ряд Квесты-головоломки,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Threeinarow,2,title_keywords,три ряд,ru,ru,20,1,eda-local-http-proxy,30
+ru.PixelQuest.Threeinarow,3,canonical_mechanic,tile match 3,ru,ru,20,1,eda-local-http-proxy,30
+com.fgcos.scanwords,1,mechanic_tags,word connect crossword кроссворды слова Кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.fgcos.scanwords,2,title_keywords,сканворды скандинавские кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.fgcos.scanwords,3,canonical_mechanic,word connect crossword,ru,ru,20,1,eda-local-http-proxy,30
+com.deerslab.dinoTREX,1,mechanic_tags,dinosaur runner динозавр раннер Платформеры,ru,ru,20,1,eda-local-http-proxy,30
+com.deerslab.dinoTREX,2,title_keywords,dino trex,ru,ru,20,1,eda-local-http-proxy,30
+com.deerslab.dinoTREX,3,canonical_mechanic,dinosaur runner,ru,ru,20,1,eda-local-http-proxy,30
+com.appspot.orium_blog.crossword,1,mechanic_tags,word connect crossword кроссворды слова Кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.appspot.orium_blog.crossword,2,title_keywords,кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.appspot.orium_blog.crossword,3,canonical_mechanic,word connect crossword,ru,ru,20,1,eda-local-http-proxy,30
+com.tomato.scanword.collection,1,mechanic_tags,word connect crossword кроссворды слова Кроссворды,ru,ru,20,1,eda-local-http-proxy,30
+com.tomato.scanword.collection,2,title_keywords,ежедневные сканворды,ru,ru,20,1,eda-local-http-proxy,30
+com.tomato.scanword.collection,3,canonical_mechanic,word connect crossword,ru,ru,20,1,eda-local-http-proxy,30
+com.ruGame.match,1,mechanic_tags,Совмещение предметов Совмещение предметов Совмещение предметов,ru,ru,20,1,eda-local-http-proxy,30
+com.ruGame.match,2,title_keywords,три ряд с драгоценными камнями,ru,ru,20,1,eda-local-http-proxy,30
+com.ruGame.match,3,canonical_mechanic,Совмещение предметов,ru,ru,20,1,eda-local-http-proxy,30
+com.puzzle.watersort,1,mechanic_tags,puzzle puzzle,ru,ru,20,1,eda-local-http-proxy,30
+com.puzzle.watersort,2,title_keywords,сортировка воды головоломки,ru,ru,20,1,eda-local-http-proxy,30
+com.puzzle.watersort,3,canonical_mechanic,puzzle,ru,ru,20,1,eda-local-http-proxy,30

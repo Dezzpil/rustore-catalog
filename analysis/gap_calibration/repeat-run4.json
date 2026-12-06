@@ -1,0 +1,29 @@
+{
+  "run_id": 4,
+  "candidates": 25,
+  "network": "клиент RuStore не передан",
+  "links_changed": false,
+  "states_changed": false,
+  "link_rows": [
+    100,
+    100
+  ],
+  "link_updated_at_moved": 100,
+  "journals_changed": [],
+  "observations": [
+    {
+      "total": 955,
+      "last": "2026-12-06 01:10:52.259422+00:00"
+    },
+    {
+      "total": 955,
+      "last": "2026-12-06 01:10:52.259422+00:00"
+    }
+  ],
+  "observations_same": true,
+  "absence_states_changed": false,
+  "decisions": [
+    0,
+    0
+  ]
+}

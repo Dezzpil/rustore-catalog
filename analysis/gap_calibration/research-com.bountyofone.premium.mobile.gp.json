@@ -1,0 +1,3464 @@
+{
+  "gp": {
+    "app_id": "com.bountyofone.premium.mobile.gp",
+    "title": "Bounty of One: Premium",
+    "developer": "Erabit Studios",
+    "genre": "Экшен",
+    "installs_text": "100 000+",
+    "summary": "Выживай на Диком Западе: Roguelite экшен в Пулевом Раю Ждет!"
+  },
+  "queries": [
+    "Bounty of One: Premium",
+    "Bounty of One",
+    "Erabit Studios",
+    "Erabit"
+  ],
+  "hits": [
+    {
+      "package_name": "com.Bravestars.Stick.Fight.ShadowOfDeath2",
+      "app_name": "Shadow Of Death 2: Premium",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 17,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.6087,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.Bravestars.Stick.Fight.ShadowOfDeath2",
+        "appName": "Shadow Of Death 2: Premium",
+        "companyName": "SingApp",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Игры экшен-приключения с ниндзя и сюжетные рпг. Увлекательная офлайн игры.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 50574,
+          "companyName": "Brave HK Limited",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.herocraft.game.antraidgame",
+      "app_name": "Ant Raid Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 149,
+      "rating_avg": 4.5,
+      "rating_votes": 4,
+      "price": 6500,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.5946,
+      "developer_similarity": 0.3478,
+      "local": null,
+      "card": {
+        "packageName": "com.herocraft.game.antraidgame",
+        "appName": "Ant Raid Premium",
+        "companyName": "HeroCraft",
+        "categories": [
+          "strategy"
+        ],
+        "shortDescription": "Защити свой муравейник!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.anndconsulting.bitcoinclickerdeluxe",
+      "app_name": "Bitcoin Mining Game Premium",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.75,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.5833,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.anndconsulting.bitcoinclickerdeluxe",
+        "appName": "Bitcoin Mining Game Premium",
+        "companyName": "Aptoide",
+        "categories": [
+          "casual"
+        ],
+        "shortDescription": "Bitcoin Mining Game Premium",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 3979,
+          "companyName": "ANND Consulting Games",
+          "source": "Aptoide",
+          "appCoins": true,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.herocraft.game.full.civiballs",
+      "app_name": "Too Many Balls! Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 32,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 6500,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.5581,
+      "developer_similarity": 0.3478,
+      "local": null,
+      "card": {
+        "packageName": "com.herocraft.game.full.civiballs",
+        "appName": "Too Many Balls! Premium",
+        "companyName": "HeroCraft",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Неординарные головоломки!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.example.lox",
+      "app_name": "Mahjong Premium",
+      "company_name": "Павлов Илья ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 37,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.5556,
+      "developer_similarity": 0.08,
+      "local": null,
+      "card": {
+        "packageName": "com.example.lox",
+        "appName": "Mahjong Premium",
+        "companyName": "Павлов Илья ",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Премиум маджонг пасьянс: 500 уровней, восточный стиль и приятная музыка!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.grupoalamar.cityofpoker",
+      "app_name": "City of Poker",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 686,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.5294,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.grupoalamar.cityofpoker",
+        "appName": "City of Poker",
+        "companyName": "Aptoide",
+        "categories": [
+          "boardAndCard"
+        ],
+        "shortDescription": "Покер — это карточная игра",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 30936,
+          "companyName": "GrupoAlamar",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.genius.schoolpandemic",
+      "app_name": "University of the Dead",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 333,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.5116,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.genius.schoolpandemic",
+        "appName": "University of the Dead",
+        "companyName": "SingApp",
+        "categories": [
+          "rolePlaying"
+        ],
+        "shortDescription": "Хочешь стать свидетелем зомби-апокалипсиса?",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 54500,
+          "companyName": "Genius Inc",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.limebolt.idlepirate",
+      "app_name": "Bounty Bash",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.limebolt.idlepirate",
+        "appName": "Bounty Bash",
+        "companyName": "GoodApp",
+        "categories": [
+          "rolePlaying"
+        ],
+        "shortDescription": "Плыви в эту уникальную пиратскую ролевую игру!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 75959,
+          "companyName": "Limebolt",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.postphysical.idle.bounty.rpg.battle",
+      "app_name": "Idle Bounty",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.17,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.postphysical.idle.bounty.rpg.battle",
+        "appName": "Idle Bounty",
+        "companyName": "GoodApp",
+        "categories": [
+          "rolePlaying"
+        ],
+        "shortDescription": "РПГ с автобоями и элементами кликера.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 82225,
+          "companyName": "Post Physical",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.herocraft.game.premium.zigzagged",
+      "app_name": "ZigZagged Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 39,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.3478,
+      "local": null,
+      "card": {
+        "packageName": "com.herocraft.game.premium.zigzagged",
+        "appName": "ZigZagged Premium",
+        "companyName": "HeroCraft",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Соберите как можно больше милых героев!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.devilime.extractionpoint.premiumedition",
+      "app_name": "Extraction Point Premium",
+      "company_name": "Devilime Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 6,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 4900,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4889,
+      "developer_similarity": 0.6207,
+      "local": null
+    },
+    {
+      "package_name": "ru.skanersoft.bunker21",
+      "app_name": "Бункер 21 PREMIUM",
+      "company_name": "UnixGames",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.53,
+      "rating_votes": 46,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4737,
+      "developer_similarity": 0.1739,
+      "local": {
+        "package_name": "ru.skanersoft.bunker21",
+        "name": "Бункер 21 PREMIUM",
+        "company_name": "UnixGames",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.herocraft.game.premium.tempest",
+      "app_name": "Tempest: Pirate RPG Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 561,
+      "rating_avg": 2.78,
+      "rating_votes": 22,
+      "price": 59900,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4681,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.dekovir.amazingbreaker",
+      "app_name": "Amazing Breaker Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 46,
+      "rating_avg": 3,
+      "rating_votes": 1,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4545,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.zombiebomby.game.premium",
+      "app_name": "Зомби-Бомби! Premium",
+      "company_name": "КЛОПС энд ГНОМС",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 1,
+      "price": 14900,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.45,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.bounty.snake.puzzle",
+      "app_name": "Bounty",
+      "company_name": "Осипова Мария ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 191,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 3,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.4444,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.OfflineGamingHub.BattleOfBulletWarAction",
+      "app_name": "Battle Of Bullet: Offline Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.29,
+      "rating_votes": 15,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.44,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.genius.demonmaid",
+      "app_name": "Lullaby of Demonia: Otome Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.25,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.44,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.herocraft.game.farmfrenzy",
+      "app_name": "Весёлая Ферма Premium",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 489,
+      "rating_avg": 1.79,
+      "rating_votes": 14,
+      "price": 24900,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4286,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.GSi.OneOnOne",
+      "app_name": "One on one: Siege of castles",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 195,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.4167,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.GameStudio1453.BmwCarSimulatorGame2022",
+      "app_name": "GTA 5 Mobile : Premium Edition",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.24,
+      "rating_votes": 144,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.4082,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.minigamelab.bouncedefense",
+      "app_name": "Bounce Defense",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.example.RustandFire",
+      "app_name": "Rust & Fire",
+      "company_name": "Whimsy Pocket ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 35,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.1481,
+      "local": null
+    },
+    {
+      "package_name": "com.TIMGZ.BOBRP",
+      "app_name": "5 ночей с Бобром v.2.0 (Premium)",
+      "company_name": "TIM GZ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.77,
+      "rating_votes": 209,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.3922,
+      "developer_similarity": 0.2,
+      "local": null
+    },
+    {
+      "package_name": "com.mustapureincc.plentyoffish",
+      "app_name": "Plenty of fish : Games",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 11,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3902,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "clash.war.dictators.io.rst",
+      "app_name": "Country Balls: World Battle",
+      "company_name": "ParrotPlay",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 947,
+      "rating_avg": 4.17,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.383,
+      "developer_similarity": 0.1667,
+      "local": null
+    },
+    {
+      "package_name": "com.saidotlah.guideprisonempiretycoontips",
+      "app_name": "Prison Empire Tycoon – TIPS & TRICKS 2020",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.56,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3793,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.OnePiece.Puzzless",
+      "app_name": "One Piece Puzzles",
+      "company_name": "ZAPZONE APPS",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 39,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3684,
+      "developer_similarity": 0.2308,
+      "local": null
+    },
+    {
+      "package_name": "com.BlazingPlanetStudio.ChoiceofLifeSamosbor",
+      "app_name": "Choice of Life: Samosbor",
+      "company_name": "Blazing Planet Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 384,
+      "rating_avg": 4.85,
+      "rating_votes": 18,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.3636,
+      "developer_similarity": 0.5143,
+      "local": null
+    },
+    {
+      "package_name": "com.androtiyas.bownrd",
+      "app_name": "Bown Revolution 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 48,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.359,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.dorotheebrondes.bounceandcollect",
+      "app_name": "Bounce and collect",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.359,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.skill.onecallarmy",
+      "app_name": "One Call Army",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 45,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3529,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.nexis.fm",
+      "app_name": "Angry Birds Epic: Allegory Of Cave(Project Closed)",
+      "company_name": "FilledVoid Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.45,
+      "rating_votes": 298,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.3478,
+      "developer_similarity": 0.5806,
+      "local": {
+        "package_name": "com.nexis.fm",
+        "name": "Angry Birds Epic: Allegory Of Cave(Project Closed)",
+        "company_name": "FilledVoid Studio",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "bel.argun.candycoloration",
+      "app_name": "Puzzle of Life",
+      "company_name": "ArgunTeam",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 134,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3429,
+      "developer_similarity": 0.1739,
+      "local": null
+    },
+    {
+      "package_name": "com.ddreamgames.hoosegow.boss",
+      "app_name": "Hoosegow: Prison Boss",
+      "company_name": "D. DREAM GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.59,
+      "rating_votes": 175,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3415,
+      "developer_similarity": 0.2963,
+      "local": {
+        "package_name": "com.ddreamgames.hoosegow.boss",
+        "name": "Hoosegow: Prison Boss",
+        "company_name": "D. DREAM GAMES",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "creon.games.rebel.runner",
+      "app_name": "Rebel Run: Meta Mania",
+      "company_name": "ООО Креон Геймс",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 85,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3415,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "net.playtouch.metalgunsfurybeu",
+      "app_name": "Metal Guns Fury : beat em up",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 981,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3404,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.battleofpiratecard.gp",
+      "app_name": "One Piece | Ван Пис Война Пиратов",
+      "company_name": "Mfun Holding",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.5,
+      "rating_votes": 76,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.2308,
+      "local": {
+        "package_name": "com.battleofpiratecard.gp",
+        "name": "One Piece | Ван Пис Война Пиратов",
+        "company_name": "Mfun Holding",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.breyman.kunckleanimatronicbattle2",
+      "app_name": "One night of Street Joy Battle Animatronic Fighter",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.onetower.defense.idle",
+      "app_name": "One Tower Idle Defense",
+      "company_name": "GANESH MUZIK CENTRE",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 51,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1212,
+      "local": null
+    },
+    {
+      "package_name": "com.crackedwarriors.western.cowboy.horse.riding.sim",
+      "app_name": "Western Cowboy Horse Riding Sim:Bounty Hunter",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 381,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.rc13.craft.world.block.build.simulator",
+      "app_name": "One Block World",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.64,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.FinalFightOne",
+      "app_name": "Final Fight One | Уличные бои (денди/GameBoy)",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 44,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0625,
+      "local": null
+    },
+    {
+      "package_name": "org.godotengine.bouncer2",
+      "app_name": "Bouncer 2",
+      "company_name": "Маклыгин Николай Анатольевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 107,
+      "rating_avg": 5,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0476,
+      "local": null
+    },
+    {
+      "package_name": "com.imaginationgames.oneshotokay",
+      "app_name": "One Shot! Okay?",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 269,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.herocraft.game.premium.defensezone1",
+      "app_name": "Defense Zone HD",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 317,
+      "rating_avg": 4.14,
+      "rating_votes": 7,
+      "price": 19900,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.GalacticSlice.OneBitAdventure",
+      "app_name": "OneBit Adventure",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3243,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.train.king.tycoon.transport.simulator",
+      "app_name": "Train King Tycoon",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.91,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3158,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.modulardreams.bubblewars",
+      "app_name": "Bubble Wars",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3125,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.honeybadger.prison.idle.tycoon",
+      "app_name": "Mini Prison",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.6,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3125,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.lovely.screw.match",
+      "app_name": "Lovely Screw - Puzzle Game",
+      "company_name": "Delta Wing",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 2.88,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.3111,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.jds.batim",
+      "app_name": "Bendy and the Ink Machine: Бенди",
+      "company_name": "Joey Drew Studios",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.81,
+      "rating_votes": 25,
+      "price": 19900,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.6452,
+      "local": null
+    },
+    {
+      "package_name": "com.gameduell.mobile.belote",
+      "app_name": "Belote.com – Belote & Coinche",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 213,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.3043,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.chestgirl6vip",
+      "app_name": "Open Case 18+",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 2,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 12900,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.303,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.example.buyandbattle",
+      "app_name": "BuyAndBattle",
+      "company_name": "Умаров Александр ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 20,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.303,
+      "developer_similarity": 0.0667,
+      "local": null
+    },
+    {
+      "package_name": "com.Dreambyte.Badoom",
+      "app_name": "Badoom",
+      "company_name": "Роман Штефан Леонидович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 120,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2963,
+      "developer_similarity": 0.0541,
+      "local": null
+    },
+    {
+      "package_name": "com.supersonic.hedgehog.game",
+      "app_name": "Super Sonic Hedgehog",
+      "company_name": "Sprunki Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.7,
+      "rating_votes": 190,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.2927,
+      "developer_similarity": 0.6429,
+      "local": {
+        "package_name": "com.supersonic.hedgehog.game",
+        "name": "Super Sonic Hedgehog",
+        "company_name": "Sprunki Studio",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "air.com.lunime.gachastudio",
+      "app_name": "Gacha Studio (Anime Dress Up)",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.46,
+      "rating_votes": 16,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.2917,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.fx.GartenOfBanbanObby",
+      "app_name": "Garten of Banban Obby",
+      "company_name": "fefeworld",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "com.homagames.studio.ammo.fever",
+      "app_name": "Ammo Fever: Tower Gun Defense",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.bowling.club",
+      "app_name": "Bowling Club: Реальный 3D PvP",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.barry.prison.escape.jailbreak.game",
+      "app_name": "Barry Prison Escape JailBreak",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.21,
+      "rating_votes": 76,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.28,
+      "developer_similarity": 0.0952,
+      "local": {
+        "package_name": "com.barry.prison.escape.jailbreak.game",
+        "name": "Barry Prison Escape JailBreak",
+        "company_name": "SingApp",
+        "main_category": "adventure",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      }
+    },
+    {
+      "package_name": "com.lagotgames.bulletsandballs",
+      "app_name": "Guns and Bounce",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 326,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2778,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.ragim.poprygunchiki",
+      "app_name": "Boinglets",
+      "company_name": "Мусакаев Рагим ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2667,
+      "developer_similarity": 0.0714,
+      "local": null
+    },
+    {
+      "package_name": "com.clarusvictoria.fa",
+      "app_name": "Flint Age",
+      "company_name": "ИП Васильев Михаил Алексеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 181,
+      "rating_avg": 4.31,
+      "rating_votes": 15,
+      "price": 14900,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.2667,
+      "developer_similarity": 0.0465,
+      "local": null
+    },
+    {
+      "package_name": "com.gsn.android.tripeaks",
+      "app_name": "Solitaire",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 676,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2667,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.boostgame.tileskingdom",
+      "app_name": "Super Puzzle Tiles",
+      "company_name": "Octopus Interactive Technology",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.64,
+      "rating_votes": 17,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2564,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.starstable.ssom",
+      "app_name": "Star Stable Online",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.77,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2564,
+      "developer_similarity": 0.0952,
+      "local": {
+        "package_name": "com.starstable.ssom",
+        "name": "Star Stable Online",
+        "company_name": "GoodApp",
+        "main_category": "adventure",
+        "is_aggregator": true,
+        "aggregator_source": "внешнего источника"
+      }
+    },
+    {
+      "package_name": "com.rommgame.prisonescapeobby.parkourrun",
+      "app_name": "Barry Prison Escape JailBreak Mode ",
+      "company_name": "Belhachmi Abdallah ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2545,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.narcade.farm_bubbles_bubble_shooter",
+      "app_name": "Farm Bubbles - Bubble Shooter",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 416,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.25,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "org.pandcorps.botsnbolts",
+      "app_name": "Bots 'n Bolts",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 158,
+      "rating_avg": 4.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2424,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.Seeplay.BanaToon",
+      "app_name": "BANATOON: Treasure hunt!",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 220,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.2326,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.Rebonk",
+      "app_name": "REBONK",
+      "company_name": "Jisus Sorils ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.2222,
+      "developer_similarity": 0.3846,
+      "local": null
+    },
+    {
+      "package_name": "io.craftlab.worlds",
+      "app_name": "Robux Studio Lite Build – Craftblox",
+      "company_name": "Мобильные технологии",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.93,
+      "rating_votes": 86,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.2222,
+      "developer_similarity": 0.0588,
+      "local": null
+    },
+    {
+      "package_name": "com.RealChampGames.RealCookingRestaurantChef",
+      "app_name": "Idle SuperHero Run Battle",
+      "company_name": "Dutta Kaushik ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 819,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2174,
+      "developer_similarity": 0.1481,
+      "local": null
+    },
+    {
+      "package_name": "com.goodgamestudios.bitlife.go.life.simulation",
+      "app_name": "Bitlife GO! - Симулятор жизни",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 629,
+      "rating_avg": 1,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2128,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.gamee.kingdoms.survivor.io.rustore",
+      "app_name": "Survivor Kingdoms",
+      "company_name": "GAMEE STUDIO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.32,
+      "rating_votes": 41,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.2105,
+      "developer_similarity": 0.6154,
+      "local": null
+    },
+    {
+      "package_name": "com.sid.one60",
+      "app_name": "OneMaster - Game booster tools",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 606,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.2041,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.ndemiccreations.rebelinc",
+      "app_name": "Rebel Inc.",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.86,
+      "rating_votes": 54,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.2,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "org.akk0rdsdk.PirateBomb",
+      "app_name": "Pirate Bomb",
+      "company_name": "AKStudio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 558,
+      "rating_avg": 4.62,
+      "rating_votes": 23,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1875,
+      "developer_similarity": 0.6364,
+      "local": null
+    },
+    {
+      "package_name": "com.pabloleban.IdleSlayer",
+      "app_name": "Idle Slayer",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.38,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.1875,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.idle.cinema.city",
+      "app_name": "Cinema City",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.2,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1875,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.NikitaRysinStudio.SpiritEcho",
+      "app_name": "Эхо Духов - карточная RPG",
+      "company_name": "Nikita Rysin Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "card",
+          "name": "Карточные"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.9,
+      "rating_votes": 1090,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.5455,
+      "local": null
+    },
+    {
+      "package_name": "com.MirroxStudio.freddy.fnaf.games",
+      "app_name": "Freddy Studio",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.61,
+      "rating_votes": 70,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1765,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.RusaldoApps.assasinqueenprime",
+      "app_name": "Королева ассасинов: Премиум (Action & RPG) (РПГ)",
+      "company_name": "RusaldoApss",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 408,
+      "rating_avg": 4.2,
+      "rating_votes": 30,
+      "price": 19900,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1613,
+      "developer_similarity": 0.32,
+      "local": null
+    },
+    {
+      "package_name": "com.kwalee.makeoverstudio",
+      "app_name": "Makeover Studio 3D",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1538,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.hunterhamster.snailbob.premium",
+      "app_name": "Улитка Боб 1: Премиум",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 243,
+      "rating_avg": 4.87,
+      "rating_votes": 7,
+      "price": 9900,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1463,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.vividgames.right.swipes.hot.dates",
+      "app_name": "Eroblast",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.46,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1379,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.budgestudios.HelloKittyLunchBox",
+      "app_name": "Lunchbox",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.1379,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.ryadvip",
+      "app_name": "Match Girls - Три в ряд Полная Версия 18+",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 34,
+      "rating_avg": 4.22,
+      "rating_votes": 3,
+      "price": 12900,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1356,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.example.arfantsprem2",
+      "app_name": "Фанты для пар: Премиум 18 +",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 59,
+      "rating_avg": 4.59,
+      "rating_votes": 3,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1333,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.example.vseartprem",
+      "app_name": "Секс игры для пар: премиум",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 260,
+      "rating_avg": 4.45,
+      "rating_votes": 15,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1304,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.example.pazlepro1",
+      "app_name": "АНИМЕ СЕКСИ ПАЗЛЫ: ПРЕМИУМ",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 276,
+      "rating_avg": 3.9,
+      "rating_votes": 5,
+      "price": 14900,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1304,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.sortfunprojectedishen.catch1buck",
+      "app_name": "catch1buck",
+      "company_name": "Сорт Фонд",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 18,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.129,
+      "developer_similarity": 0.087,
+      "local": null
+    },
+    {
+      "package_name": "com.nomonkeys.ballblast",
+      "app_name": "Ball Blast",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.93,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.129,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.example.fantsprem",
+      "app_name": "Секс фанты для пар: премиум",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 610,
+      "rating_avg": 4.21,
+      "rating_votes": 3,
+      "price": 9900,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1277,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "ru.incpotgames.koteat",
+      "app_name": "Кот-обжора: Сьешь и вырасти",
+      "company_name": "Incpot Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 26,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.1277,
+      "developer_similarity": 0.3077,
+      "local": null
+    },
+    {
+      "package_name": "ru.z9games.riotblock",
+      "app_name": "Бунт. Блок «Ч»",
+      "company_name": "3/9 GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 197,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.125,
+      "developer_similarity": 0.1739,
+      "local": null
+    },
+    {
+      "package_name": "ru.gameforgestudio.dustsignal",
+      "app_name": "Dust Signal",
+      "company_name": "Game Forge Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 505,
+      "rating_avg": 4.44,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.125,
+      "developer_similarity": 0.5806,
+      "local": null
+    },
+    {
+      "package_name": "ru.amacode.boomarena",
+      "app_name": "Бум-Арена: бомбы, боссы и боты",
+      "company_name": "Ибрагимов Арсен ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 46,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1224,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.DepGet.ObbyFighting",
+      "app_name": "Обби: Файтинг для 1,2 игроков",
+      "company_name": "DepGet",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 158,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1224,
+      "developer_similarity": 0.2,
+      "local": null
+    },
+    {
+      "package_name": "com.example.SupklerPRO",
+      "app_name": "Видео кликер для взрослых 18+",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.43,
+      "rating_votes": 327,
+      "price": 14900,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1224,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.ryadvip1",
+      "app_name": "Love Match 18+ Коллекция Девушек Полная Версия",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 24,
+      "rating_avg": 1.35,
+      "rating_votes": 3,
+      "price": 12900,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1212,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.example.Krokodi",
+      "app_name": "Крокодил Для компании: премиум",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "card",
+          "name": "Карточные"
+        },
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 10,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 5900,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.12,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.ninepixel.whitehorseprincessandroid",
+      "app_name": "Одень принцессу на белом коне",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.12,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.appon.bountyhunter",
+      "app_name": "Охотник за головами-Мисс Джейн",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 160,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.1176,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.game5vip",
+      "app_name": "Коллекция Игр 18+ Полная Версия",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 11,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1176,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.example.premfANKick1",
+      "app_name": "Фэнтази кликер: Эротика Премиум",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 33,
+      "rating_avg": 4.22,
+      "rating_votes": 6,
+      "price": 5900,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1176,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.chestvip",
+      "app_name": "Сокровища и Красотки 18+ Премиум",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 13,
+      "rating_avg": 4,
+      "rating_votes": 2,
+      "price": 12900,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1154,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.mnpzapewetkon.ru.rustore",
+      "app_name": "Мир за решёткой",
+      "company_name": "NetLeap Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 500000,
+      "rating_avg": 4.18,
+      "rating_votes": 2416,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.1111,
+      "developer_similarity": 0.3448,
+      "local": null
+    },
+    {
+      "package_name": "dev.armbat",
+      "app_name": "Armbat: эмулятор старых Android игр",
+      "company_name": "Дуброва Дима ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 145,
+      "rating_avg": 4.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Erabit"
+      ],
+      "name_similarity": 0.1091,
+      "developer_similarity": 0.0769,
+      "local": null
+    },
+    {
+      "package_name": "com.example.arfantsprem",
+      "app_name": "Правда или действие для пар: Премиум",
+      "company_name": "Взрослые игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 63,
+      "rating_avg": 4.6,
+      "rating_votes": 9,
+      "price": 9900,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1071,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.example.mabel.call",
+      "app_name": "Раздень Аниме! Премиум-Кликер Часть 1",
+      "company_name": "GhostDev Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.17,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.2857,
+      "local": null
+    },
+    {
+      "package_name": "com.noolioo.pirategirls",
+      "app_name": "Доля девушек-пиратов",
+      "company_name": "Как-Его Ну-Этот ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 84,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.monolith_game_studio.ascent_to_monolith",
+      "app_name": "Восхождение к Монолиту",
+      "company_name": "Антипов Алексей ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 24,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "ru.appscraft.prison",
+      "app_name": "Тюряга, симулятор тюрьмы",
+      "company_name": "Appscraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.7,
+      "rating_votes": 35,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "com.fx.supercutebrawl",
+      "app_name": "Супер бунт ",
+      "company_name": "fefeworld",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 6,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0645,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "ru.desitech.odenbomzha",
+      "app_name": "Одень бомжа",
+      "company_name": "DesiTech",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 12,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0625,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.AlekseyN.Bandit",
+      "app_name": "Однорукий бандит",
+      "company_name": "Фамилия Алексей ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.companyname.one_armed_banditrstr",
+      "app_name": "Однорукий бандит",
+      "company_name": "Воробьев Дмитрий Михайлович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        }
+      ],
+      "downloads": 361,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.0488,
+      "local": null
+    },
+    {
+      "package_name": "com.hc.citofgangster.ganstercity",
+      "app_name": "Город гангстеров",
+      "company_name": "ABD Co.",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 13,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.btlvip",
+      "app_name": "1vs1 Против Девушки - Игра Для Взрослых 18+ FULL",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 2,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Bounty of One: Premium"
+      ],
+      "name_similarity": 0.0303,
+      "developer_similarity": 0.1111,
+      "local": null
+    },
+    {
+      "package_name": "com.underdogstudio.bonkarena",
+      "app_name": "БОНК!",
+      "company_name": "Корсаков Кирилл ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 5,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.example.orbit",
+      "app_name": "ЛирбиТу",
+      "company_name": "Prokuratov",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 13,
+      "rating_avg": 5,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Erabit Studios"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "host.capitalquiz.arondit",
+      "app_name": "Арондит",
+      "company_name": "Журавлев Алексей Сергеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 45,
+      "rating_avg": 4.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Erabit"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.05,
+      "local": null
+    }
+  ]
+}

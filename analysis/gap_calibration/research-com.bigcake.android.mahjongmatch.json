@@ -1,0 +1,4178 @@
+{
+  "gp": {
+    "app_id": "com.bigcake.android.mahjongmatch",
+    "title": "Ежедневный Маджонг Матч",
+    "developer": "Big Cake",
+    "genre": "Настольные",
+    "installs_text": "10 000 000+",
+    "summary": "Расслабляющий маджонг «найди пару» — играйте офлайн без интернета!"
+  },
+  "queries": [
+    "Ежедневный Маджонг Матч",
+    "Big Cake",
+    "Маджонг Матч"
+  ],
+  "hits": [
+    {
+      "package_name": "com.zen.mahjong.solitaire.match.daily.puzzle",
+      "app_name": "Ежедневный дзен-маджонг",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.57,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.7826,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "com.zen.mahjong.solitaire.match.daily.puzzle",
+        "appName": "Ежедневный дзен-маджонг",
+        "companyName": "GoodApp",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Убирай пары и играй в бесконечный пазл!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 78043,
+          "companyName": "Mindful Daily Puzzles",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.hdgame.mahjong.master",
+      "app_name": "Mahjong Мастер: Ежедневный матч",
+      "company_name": "HDGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.75,
+      "rating_votes": 24,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.6667,
+      "developer_similarity": 0.4286,
+      "local": null,
+      "card": {
+        "packageName": "com.hdgame.mahjong.master",
+        "appName": "Mahjong Мастер: Ежедневный матч",
+        "companyName": "HDGame",
+        "categories": [
+          "puzzle",
+          "casual"
+        ],
+        "shortDescription": "Классический маджонг: находи пары и проходи тысячи уровней!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.joyhive.game.board.fun.solitaire.mahjong.rustore",
+      "app_name": "Пасьянс Маджонг - плитки матч головоломка",
+      "company_name": "JoyHive Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.76,
+      "rating_votes": 4321,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 3,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.6667,
+      "developer_similarity": 0.381,
+      "local": {
+        "package_name": "com.joyhive.game.board.fun.solitaire.mahjong.rustore",
+        "name": "Пасьянс Маджонг - плитки матч головоломка",
+        "company_name": "JoyHive Games",
+        "main_category": "board",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.joyhive.game.board.fun.solitaire.mahjong.rustore",
+        "appName": "Пасьянс Маджонг - плитки матч головоломка",
+        "companyName": "JoyHive Games",
+        "categories": [
+          "board",
+          "puzzle"
+        ],
+        "shortDescription": "Захватывающая и расслабляющая классическая игра-головоломка Шанхайский маджонг",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "slide.match.mahjong.tile.connect.pair.puzzle.games",
+      "app_name": "Маджонг Матч: Совпадения",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.6667,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "slide.match.mahjong.tile.connect.pair.puzzle.games",
+        "appName": "Маджонг Матч: Совпадения",
+        "companyName": "GoodApp",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Маджонг для старших: игра в совпадение плиток.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 79902,
+          "companyName": "Guru Puzzle Game",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.quietgadfsnnmrden.mahdwerjong",
+      "app_name": "Пасьянс Маджонг — плитки матч головоломка",
+      "company_name": "Кочнев Андрей ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 105,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.6667,
+      "developer_similarity": 0.0952,
+      "local": null,
+      "card": {
+        "packageName": "com.quietgadfsnnmrden.mahdwerjong",
+        "appName": "Пасьянс Маджонг — плитки матч головоломка",
+        "companyName": "Кочнев Андрей ",
+        "categories": [
+          "boardAndCard",
+          "puzzle"
+        ],
+        "shortDescription": "Пасьянс Маджонг — плитки матч головоломка",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.g4rt.mahjongvillage.rs",
+      "app_name": "Деревня Маджонг",
+      "company_name": "ООО \"Геймфорт\"",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.52,
+      "rating_votes": 28,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.6316,
+      "developer_similarity": 0.1,
+      "local": null,
+      "card": {
+        "packageName": "com.g4rt.mahjongvillage.rs",
+        "appName": "Деревня Маджонг",
+        "companyName": "ООО \"Геймфорт\"",
+        "categories": [
+          "puzzle",
+          "casual"
+        ],
+        "shortDescription": "Маджонг с большими фишками, множеством фигур и огромным живописным миром игры!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.mobistudiox.mahjong",
+      "app_name": "Маджонг Мастер",
+      "company_name": "Mobistudiox",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.86,
+      "rating_votes": 111,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.5946,
+      "developer_similarity": 0.2105,
+      "local": {
+        "package_name": "com.mobistudiox.mahjong",
+        "name": "Маджонг Мастер",
+        "company_name": "Mobistudiox",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.mobistudiox.mahjong",
+        "appName": "Маджонг Мастер",
+        "companyName": "Mobistudiox",
+        "categories": [
+          "puzzle",
+          "boardAndCard"
+        ],
+        "shortDescription": "Маджонг Мастер: классическая головоломка для отдыха. Найди все пары плиток!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.ipashka.garden.mahjong",
+      "app_name": "Садовый маджонг: три в ряд",
+      "company_name": "Ткачёв Павел ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 687,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5833,
+      "developer_similarity": 0.1,
+      "local": null,
+      "card": {
+        "packageName": "com.ipashka.garden.mahjong",
+        "appName": "Садовый маджонг: три в ряд",
+        "companyName": "Ткачёв Павел ",
+        "categories": [
+          "puzzle",
+          "casual"
+        ],
+        "shortDescription": "Уютная головоломка-маджонг с фишками — собирайте пары и отдыхайте бесплатно.",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.CotiredStudio.CandyMahjongMatch3",
+      "app_name": "Маджонг: Сладости",
+      "company_name": "GameProject",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.76,
+      "rating_votes": 30,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5128,
+      "developer_similarity": 0.2105,
+      "local": null,
+      "card": {
+        "packageName": "com.CotiredStudio.CandyMahjongMatch3",
+        "appName": "Маджонг: Сладости",
+        "companyName": "GameProject",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Пазлы и головоломка матч-3 с монетами. Три в ряд. Играй офлайн без интернета!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.CotiredStudio.JewelCoinPuzzleMatch3",
+      "app_name": "Маджонг: Драгоценности",
+      "company_name": "GameProject",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.91,
+      "rating_votes": 117,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2105,
+      "local": null,
+      "card": {
+        "packageName": "com.CotiredStudio.JewelCoinPuzzleMatch3",
+        "appName": "Маджонг: Драгоценности",
+        "companyName": "GameProject",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Пазлы и головоломка матч-3 с монетами. Три в ряд. Играй офлайн без интернета!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.CotiredStudio.FruitMahjongTiles",
+      "app_name": "Маджонг: Фрукты",
+      "company_name": "GameProject",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.97,
+      "rating_votes": 57,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2105,
+      "local": null,
+      "card": {
+        "packageName": "com.CotiredStudio.FruitMahjongTiles",
+        "appName": "Маджонг: Фрукты",
+        "companyName": "GameProject",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Пазлы и головоломка матч-3 с монетами. Три в ряд. Играй офлайн без интернета!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.g4rt.mahjong3.rs",
+      "app_name": "Маджонг 3",
+      "company_name": "ООО \"Геймфорт\"",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.01,
+      "rating_votes": 61,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.1,
+      "local": {
+        "package_name": "com.g4rt.mahjong3.rs",
+        "name": "Маджонг 3",
+        "company_name": "ООО \"Геймфорт\"",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.g4rt.mahjong3.rs",
+        "appName": "Маджонг 3",
+        "companyName": "ООО \"Геймфорт\"",
+        "categories": [
+          "puzzle",
+          "casual"
+        ],
+        "shortDescription": "Маджонг пасьянс \"найди-пару\" на русском, 4 режима игры, большой выбор раскладок!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "qinz.mahjong.hd.free.game",
+      "app_name": "Mahjong: Маджонг",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.92,
+      "rating_votes": 26,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "qinz.mahjong.hd.free.game",
+        "appName": "Mahjong: Маджонг",
+        "companyName": "GoodApp",
+        "categories": [
+          "boardAndCard",
+          "puzzle"
+        ],
+        "shortDescription": "Кунгфу Маджонг — игра в маджонг на фишках.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 76803,
+          "companyName": "kungfu mahjong® solitaire shooter",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.mahjong.solitaire.ru",
+      "app_name": "Пасьянс «Маджонг»",
+      "company_name": "Shenzhen Chiying Network Technology Co., Ltd",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.43,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.16,
+      "local": null,
+      "card": {
+        "packageName": "com.mahjong.solitaire.ru",
+        "appName": "Пасьянс «Маджонг»",
+        "companyName": "Shenzhen Chiying Network Technology Co., Ltd",
+        "categories": [
+          "puzzle",
+          "casual"
+        ],
+        "shortDescription": "Изысканные узоры, классический геймплей, умные подсказки!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.mahjong.solitaire.tile.pair.match",
+      "app_name": "Пасьянс Маджонг",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.75,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "com.mahjong.solitaire.tile.pair.match",
+        "appName": "Пасьянс Маджонг",
+        "companyName": "GoodApp",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Расслабляющая головоломка для пожилых.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 62934,
+          "companyName": "Higgs Studio",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.ruGame.majiang",
+      "app_name": "Маджонг Чудеса",
+      "company_name": "Minerva",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.6,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2667,
+      "local": {
+        "package_name": "com.ruGame.majiang",
+        "name": "Маджонг Чудеса",
+        "company_name": "Minerva",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.ruGame.majiang",
+        "appName": "Маджонг Чудеса",
+        "companyName": "Minerva",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Бесплатная игра без интернета и рекламы!головоломка,Вита Маджонг,Маджонг,Mahjong",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.javalearning.mahjongconnnect",
+      "app_name": "Маджонг Коннект",
+      "company_name": "Абрамов Максим ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 470,
+      "rating_avg": 1.47,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0909,
+      "local": null,
+      "card": {
+        "packageName": "com.javalearning.mahjongconnnect",
+        "appName": "Маджонг Коннект",
+        "companyName": "Абрамов Максим ",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Одна из классических версий Mahjong Connect.",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.gamovation.triplemahjong",
+      "app_name": "Маджонг Тройной",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.17,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "com.gamovation.triplemahjong",
+        "appName": "Маджонг Тройной",
+        "companyName": "GoodApp",
+        "categories": [
+          "boardAndCard",
+          "puzzle"
+        ],
+        "shortDescription": "Игра маджонг: ищи пары.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 71437,
+          "companyName": "GamoVation",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.codeafm.pandamahjong",
+      "app_name": "Панда Маджонг пасьянс",
+      "company_name": "CODEAFM",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.88,
+      "rating_votes": 339,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2667,
+      "local": null,
+      "card": {
+        "packageName": "com.codeafm.pandamahjong",
+        "appName": "Панда Маджонг пасьянс",
+        "companyName": "CODEAFM",
+        "categories": [
+          "board"
+        ],
+        "shortDescription": "Классический маджонг пасьянс с пандой, 1000 уровней и три режима сложности",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.onecwireless.mahjong2.free",
+      "app_name": "Маджонг II",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 558,
+      "rating_avg": 3,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.4,
+      "local": null,
+      "card": {
+        "packageName": "com.onecwireless.mahjong2.free",
+        "appName": "Маджонг II",
+        "companyName": "SingApp",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Новые уровни в продолжении нашей популярной игры.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 55827,
+          "companyName": "Mahjong Brain Puzzles",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "ru.mahjong.game",
+      "app_name": "Маджонг Головоломка",
+      "company_name": "Груцков Евгений Викторович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.17,
+      "rating_votes": 46,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0588,
+      "local": null,
+      "card": {
+        "packageName": "ru.mahjong.game",
+        "appName": "Маджонг Головоломка",
+        "companyName": "Груцков Евгений Викторович",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Играйте в настольную головоломку №1 бесплатно в Маджонг!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.pomigames.matchamahjong",
+      "app_name": "Маджонг Матча: пасьянс офлайн",
+      "company_name": "Монгуш Полина ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 115,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 7,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4706,
+      "developer_similarity": 0.0952,
+      "local": null
+    },
+    {
+      "package_name": "com.humblelogicgames.mahjong",
+      "app_name": "Пасьянс Маджонг Классический",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.64,
+      "rating_votes": 240,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4706,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.vida.mahjong.russia",
+      "app_name": "Маджонг",
+      "company_name": "Qaq Ocean ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.28,
+      "rating_votes": 111,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.3529,
+      "local": {
+        "package_name": "com.vida.mahjong.russia",
+        "name": "Маджонг",
+        "company_name": "Qaq Ocean ",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.g4rt.mahjong.rs",
+      "app_name": "Маджонг",
+      "company_name": "ООО \"Геймфорт\"",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.35,
+      "rating_votes": 94,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.1,
+      "local": {
+        "package_name": "com.g4rt.mahjong.rs",
+        "name": "Маджонг",
+        "company_name": "ООО \"Геймфорт\"",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "ru.madjongggg.gooo",
+      "app_name": "Маджонг",
+      "company_name": "Development Games ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.99,
+      "rating_votes": 80,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.24,
+      "local": {
+        "package_name": "ru.madjongggg.gooo",
+        "name": "Маджонг",
+        "company_name": "Development Games ",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.rugame.mahjongs",
+      "app_name": "Маджонг",
+      "company_name": "Doo Aoo ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.63,
+      "rating_votes": 42,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.2667,
+      "local": {
+        "package_name": "com.rugame.mahjongs",
+        "name": "Маджонг",
+        "company_name": "Doo Aoo ",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "ru.mhdev.madjong",
+      "app_name": "Маджонг",
+      "company_name": "Кодолова Педагог Вокал Ольга Кода ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.84,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.0488,
+      "local": {
+        "package_name": "ru.mhdev.madjong",
+        "name": "Маджонг",
+        "company_name": "Кодолова Педагог Вокал Ольга Кода ",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.sgame.mahjong",
+      "app_name": "Маджонг",
+      "company_name": "Super Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.63,
+      "rating_votes": 31,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.3158,
+      "local": {
+        "package_name": "com.sgame.mahjong",
+        "name": "Маджонг",
+        "company_name": "Super Games",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.yygame.mahjongs",
+      "app_name": "Маджонг",
+      "company_name": "Moon Cat",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.47,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.375,
+      "local": {
+        "package_name": "com.yygame.mahjongs",
+        "name": "Маджонг",
+        "company_name": "Moon Cat",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.example.majong",
+      "app_name": "Маджонг",
+      "company_name": "PIXELIUS",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 862,
+      "rating_avg": 4.78,
+      "rating_votes": 15,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.free.freemahjong.classic",
+      "app_name": "Маджонг",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 897,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.sungame.mahjong",
+      "app_name": "Вита Маджонг ( Mahjong)",
+      "company_name": "Thirty-seven Hong Kong Co., Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.53,
+      "rating_votes": 18,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4651,
+      "developer_similarity": 0.2439,
+      "local": {
+        "package_name": "com.sungame.mahjong",
+        "name": "Вита Маджонг ( Mahjong)",
+        "company_name": "Thirty-seven Hong Kong Co., Limited",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.calm.mahjong.tile.puzzle",
+      "app_name": "Спокойный маджонг: головоломка «Собери пары»",
+      "company_name": "Vasundhara Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.84,
+      "rating_votes": 72,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4375,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.skygame.mahjong",
+      "app_name": "Маджонг: Классика плиток",
+      "company_name": "YIYOU",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4348,
+      "developer_similarity": 0.1538,
+      "local": {
+        "package_name": "com.skygame.mahjong",
+        "name": "Маджонг: Классика плиток",
+        "company_name": "YIYOU",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.ruGame.Mahjong",
+      "app_name": "Mahjong :Пасьянс Маджонг игра",
+      "company_name": "Minerva",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.73,
+      "rating_votes": 14,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4314,
+      "developer_similarity": 0.2667,
+      "local": {
+        "package_name": "com.ruGame.Mahjong",
+        "name": "Mahjong :Пасьянс Маджонг игра",
+        "company_name": "Minerva",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.majiang.club.rustore",
+      "app_name": "Маджонг Клуб - головоломка",
+      "company_name": "Shenzhen Chiying Network Technology Co., Ltd",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.41,
+      "rating_votes": 44,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4255,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjongrus.bezinterneta",
+      "app_name": "Маджонг без интернета",
+      "company_name": "Приложения для вас",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.59,
+      "rating_votes": 117,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4091,
+      "developer_similarity": 0.0769,
+      "local": {
+        "package_name": "com.mahjongrus.bezinterneta",
+        "name": "Маджонг без интернета",
+        "company_name": "Приложения для вас",
+        "main_category": "board",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.puzzle.mahjong",
+      "app_name": "Mahjong: Маджонг Пасьянс 3D",
+      "company_name": "Aimi(Hong Kong) International Trade Co., Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.33,
+      "rating_votes": 20,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.4082,
+      "developer_similarity": 0.1887,
+      "local": {
+        "package_name": "com.puzzle.mahjong",
+        "name": "Mahjong: Маджонг Пасьянс 3D",
+        "company_name": "Aimi(Hong Kong) International Trade Co., Limited",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.FeniksDev.RussianMahjong",
+      "app_name": "Русский Маджонг: Классический пасьянс",
+      "company_name": "FeniksDev",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.24,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.4068,
+      "developer_similarity": 0.3529,
+      "local": null
+    },
+    {
+      "package_name": "dev.vivamahjong.bootstrap",
+      "app_name": "Mahjong viva: маджонг пасьянс",
+      "company_name": "SilverArc Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 764,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.3922,
+      "developer_similarity": 0.1667,
+      "local": null
+    },
+    {
+      "package_name": "com.hdgame.mahjong.tungtile",
+      "app_name": "Mahjong Маджонга: Тунг Плитка",
+      "company_name": "HDGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3922,
+      "developer_similarity": 0.4286,
+      "local": null
+    },
+    {
+      "package_name": "com.aleksandrburdz.mahjongwood",
+      "app_name": "Маджонг: Mahjong Wood",
+      "company_name": "Burdz interactive",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.9,
+      "rating_votes": 259,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3721,
+      "developer_similarity": 0.32,
+      "local": {
+        "package_name": "com.aleksandrburdz.mahjongwood",
+        "name": "Маджонг: Mahjong Wood",
+        "company_name": "Burdz interactive",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "ru.kusgames.mahjong",
+      "app_name": "Маджонг без рекламы и интернета",
+      "company_name": "Кусь Геймс",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.3704,
+      "developer_similarity": 0.1111,
+      "local": {
+        "package_name": "ru.kusgames.mahjong",
+        "name": "Маджонг без рекламы и интернета",
+        "company_name": "Кусь Геймс",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.forsbit.mahjong",
+      "app_name": "Маджонг – головоломка для внимания и памяти",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.3438,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.aistudio.mahjongzen.xkgqwb",
+      "app_name": "Маджонг Дзен: Деревянные Плитки",
+      "company_name": "Gfff Tyy ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 448,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3396,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "ru.kirillprikota.mahjonglegends",
+      "app_name": "Mahjong Legends - классический маджонг",
+      "company_name": "Прикота Кирилл ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 153,
+      "rating_avg": 5,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.339,
+      "developer_similarity": 0.0909,
+      "local": null
+    },
+    {
+      "package_name": "com.borofpani.mahjongmatch",
+      "app_name": "Маджонг: Тройное Сопоставление Плиток",
+      "company_name": "Softograph Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 638,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.339,
+      "developer_similarity": 0.1538,
+      "local": null
+    },
+    {
+      "package_name": "com.seclife.rustore.solitaire.vita.mahjong",
+      "app_name": "Маджонг солитёр: Vita плитки головоломка",
+      "company_name": "Seclife Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.64,
+      "rating_votes": 663,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.381,
+      "local": {
+        "package_name": "com.seclife.rustore.solitaire.vita.mahjong",
+        "name": "Маджонг солитёр: Vita плитки головоломка",
+        "company_name": "Seclife Games",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.strict.mkenin.mahjong.connect.match",
+      "app_name": "Пасьянс Маджонг: соединяй плитки без интернета",
+      "company_name": "Strict Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.8,
+      "rating_votes": 203,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.4,
+      "local": {
+        "package_name": "com.strict.mkenin.mahjong.connect.match",
+        "name": "Пасьянс Маджонг: соединяй плитки без интернета",
+        "company_name": "Strict Games",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "ru.nyanko.mahjong.fish",
+      "app_name": "Mahjong Fish - Маджонг на русском языке",
+      "company_name": "Хорошие Игры ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.88,
+      "rating_votes": 309,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1,
+      "local": {
+        "package_name": "ru.nyanko.mahjong.fish",
+        "name": "Mahjong Fish - Маджонг на русском языке",
+        "company_name": "Хорошие Игры ",
+        "main_category": "boardandcard",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.quietgarden.mahjong",
+      "app_name": "Маджонг Пасьянс Классический Маджонг без интернета",
+      "company_name": "Fengg Fewg ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 10,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.radbrothers.mahjong.unlimited.classic.game.kids.adults.free",
+      "app_name": "Mahjong Solitaire Маджонг Классический Пасьянс 3D",
+      "company_name": "RAD BROTHERS",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.51,
+      "rating_votes": 3237,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.2,
+      "local": {
+        "package_name": "com.radbrothers.mahjong.unlimited.classic.game.kids.adults.free",
+        "name": "Mahjong Solitaire Маджонг Классический Пасьянс 3D",
+        "company_name": "RAD BROTHERS",
+        "main_category": "boardandcard",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.zibox.moroccantile",
+      "app_name": "Moroccan Tile: Match 3 Puzzle, Маджонг плитки",
+      "company_name": "Zibox",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 561,
+      "rating_avg": 3.69,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1538,
+      "local": null
+    },
+    {
+      "package_name": "com.match3.cakemaker",
+      "app_name": "Cake Match 3",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 717,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.1143,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.boviosoft.cakematch",
+      "app_name": "Cake Match 3",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 524,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.1143,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.bringmecakesPLD",
+      "app_name": "Bring me Cakes",
+      "company_name": "ООО Торнадо Менеджмент",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 28,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 18900,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.1081,
+      "developer_similarity": 0.0667,
+      "local": null
+    },
+    {
+      "package_name": "com.portbliss.icycake",
+      "app_name": "Icing On The Cake",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.1,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.match.puzzle.tile.game",
+      "app_name": "Mahjong Match Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 968,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "mahjong.match.pair.solitaire.puzzle",
+      "app_name": "Mahjong Match Pair",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 445,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "daily.mahjong.solitaire.match.games",
+      "app_name": "Tile Mahjong Daily",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "cake.cooking.games.toddler.kids",
+      "app_name": "Cake Cooking Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.Cookie.Blast.CookieBlast.KLWF",
+      "app_name": "Cookie Crush Blast",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 32,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.tilemahj.tch.game",
+      "app_name": "Tile Mahjong Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.free.puzzlegame",
+      "app_name": "Mahjong-Puzzle Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.86,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0952,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.gg.slice1",
+      "app_name": "Perfect Cake Slices",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 230,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0952,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjongslidematch.tile.puzzle.gp",
+      "app_name": "Mahjong Slide Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.8,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0952,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mobirix.mahjongking2",
+      "app_name": "Mahjong Match Puzzle",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 4.7,
+      "rating_votes": 382,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "ru.mirka.caketower",
+      "app_name": "Cake Tower - торт игра",
+      "company_name": "Mirka",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 20,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.3077,
+      "local": null
+    },
+    {
+      "package_name": "com.Panda.The.CakeMaker",
+      "app_name": "Panda The Cake Maker",
+      "company_name": "Makopaz",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "family",
+          "name": "Семейные"
+        }
+      ],
+      "downloads": 56,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.match.mahjong.master",
+      "app_name": "Match Mahjong Master",
+      "company_name": "GANESH MUZIK CENTRE",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 259,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.2963,
+      "local": null
+    },
+    {
+      "package_name": "com.girlsgame.cakemaster.puzzle3d.game.free",
+      "app_name": "Cake Master Simulator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 813,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.cranberrygame.defendcake",
+      "app_name": "Defend Cake - from bugs",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 86,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "air.Restaurant.Games.demo",
+      "app_name": "Little Big Restaurant",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 911,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "cakepop.games",
+      "app_name": "Cake Games: Dessert DIY",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0889,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.Minicraft.Cooking.Cake",
+      "app_name": "Minicraft Cooking Cake",
+      "company_name": "Saluhs Mr-Deniss ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 682,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0889,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "bwebmedia.bakingredvelvetcake",
+      "app_name": "Baking Red Velvet Cake",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 815,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0889,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.cake.away.match.puzzle",
+      "app_name": "Cake Away Match Puzzle",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 288,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0889,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.slidingmahjongmatch.puzzle.gp",
+      "app_name": "Sliding Mahjong — Match 2",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.087,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.playvalve.mahjong.triple",
+      "app_name": "Zen Tiles - Mahjong Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.087,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "mahjong.solitaire.tile.pair.match.puzzle",
+      "app_name": "Mahjong Match - Tile Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 644,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "and.lhhpub.mahjongvista",
+      "app_name": "Mahjong Vista: Tile Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.94,
+      "rating_votes": 14,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "air.ofi.cookingapplebundtcake",
+      "app_name": "Apple Cake Cooking Games",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 78,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.TingTing.FruitTileFruitMatch",
+      "app_name": "Fruit Mahjong: Tile Match",
+      "company_name": "Ting Ting ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 304,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.3529,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.match.pair.puzzle",
+      "app_name": "Mahjong Match - Puzzle Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjongmath.tilepuzzle",
+      "app_name": "Mahjong Match: Tile Puzzle",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 358,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.free.mahjongmaster.puzzlegame",
+      "app_name": "Mahjong-Match Puzzle game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "mahjong.solitaire.tile.triple.match",
+      "app_name": "Mahjong Tile: Triple Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 587,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.cake.maker.diy.game",
+      "app_name": "Cake Maker DIY: Bake Cakes",
+      "company_name": "BIG BEAR GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.04,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.5455,
+      "local": null
+    },
+    {
+      "package_name": "com.cakemaker.cookinggame.diycake",
+      "app_name": "Cake Maker: DIY Cake Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 212,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.yoogalabgaming.mahjong.match.puzzle.tile",
+      "app_name": "Mahjong Tile Match : Puzzle",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.6,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.tilematch.puzzle.zikgames",
+      "app_name": "Tile Match - Zen Games 2022",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjongslidematch.tile.puzzle.ru",
+      "app_name": "Mahjong Slide Match - Pair 2",
+      "company_name": "HIPPO ENTERTAINMENT LIMITED",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.36,
+      "rating_votes": 42,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0816,
+      "developer_similarity": 0.2286,
+      "local": null
+    },
+    {
+      "package_name": "mahjong.beauty.tiles.adult.classic.romance.game",
+      "app_name": "Romance Mahjong: Magic Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.93,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.solitaire.zen.match.tile.relax.onet.puzzle",
+      "app_name": "Mahjong Solitaire - Zen Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 489,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.creativcoloringbooks.birthdaycakecoloringbook",
+      "app_name": "Birthday Cake Coloring Book",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 313,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.solitaire.zen.match.tile.relax.onet.puzzle.rus",
+      "app_name": "Mahjong Solitaire - Zen Match",
+      "company_name": "Microjoy Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.92,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.3636,
+      "local": null
+    },
+    {
+      "package_name": "com.opgames.mahjongtile.gp",
+      "app_name": "Shanghai Tile: Mahjong Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.cake.make.cooking.game",
+      "app_name": "Cake Maker: Diy Cooking Games",
+      "company_name": "BIG BEAR GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.5455,
+      "local": null
+    },
+    {
+      "package_name": "com.ar.icecream.cake.maker.baking.girls.games",
+      "app_name": "Cake Maker & Cake Baking Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.gl.cake.maker.cooking.games",
+      "app_name": "Cake Maker: Diy Cooking Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 504,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.oneup.big.sweetbomb.candy.free",
+      "app_name": "Big Sweet Bomb - Candy match 3",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 251,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "and.lihuhu.mahjongtriple3d",
+      "app_name": "Mahjong Triple 3D - Tile Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.71,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.OlGames.ZenLotusMahjongTileMatch",
+      "app_name": "Zen Lotus: Mahjong Tile Match",
+      "company_name": "Ol Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 129,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.375,
+      "local": null
+    },
+    {
+      "package_name": "com.two31play.mahjongcity",
+      "app_name": "Mahjong City Tours: Tile Match",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.ls.cake.cakemaker.diy.baking.girls.cooking.birthdaycake",
+      "app_name": "Birthday Cake Maker: Cake Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.hg.cup.cake.maker.bakery.shop.cooking.game",
+      "app_name": "Cake Maker Fondant Cake Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.42,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 3,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.cake.maker.ru",
+      "app_name": "Cake Maker: Kids Cooking Games",
+      "company_name": "Shenzhen Chiying Network Technology Co., Ltd",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.13,
+      "rating_votes": 38,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 7,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "air.com.quicksailor.BirthdayBashCake",
+      "app_name": "Birthday Cake Decoration Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 424,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.piggy.panda.cake.maker.games",
+      "app_name": "Cake Maker: Kids Cooking Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "io.supercent.bigslimemanyslime",
+      "app_name": "Super Big Slime: Black Hole 3D",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.29,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.tilecraft.crush.matching.game.mahjong",
+      "app_name": "Mahjong Tile Craft Match Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.Game.Mahjong.Tour",
+      "app_name": "Match Puzzle Game - Mahjong Tour",
+      "company_name": "MEIXIAN WEI",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 783,
+      "rating_avg": 3.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0755,
+      "developer_similarity": 0.3158,
+      "local": null
+    },
+    {
+      "package_name": "bwebmedia.cookingrainbowbirthdaycake",
+      "app_name": "Cooking Rainbow Birthday Cakes",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.33,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0755,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.Ideadev.cakemakerG1",
+      "app_name": "Cake Making Story Games Free 2",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 220,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0755,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "cakegames.maker.mania",
+      "app_name": "Wedding Cake Maker - Cake Decoration",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 91,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0702,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.artoon.bigtwo",
+      "app_name": "Big 2 - Poker Two, Dai Di, Pusoy Dos, Big2",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 57,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0667,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.falcon.dm.water.cake.sort.puzzle",
+      "app_name": "Cake Sort",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.23,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0625,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "cake.sort.puzzle.color.merge3d",
+      "app_name": "Cake Sort",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.77,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0625,
+      "developer_similarity": 0.4,
+      "local": null
+    },
+    {
+      "package_name": "com.vgs.makeupcase.set.newmakeupgame.cosmetics.bag",
+      "app_name": "Makeup Kit Cakes - Cosmetic Box Cake Cooking",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0615,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.free.kids.cooking.games.girls.toddler.cake.maker.baking",
+      "app_name": "Cake Maker",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 830,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0606,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.RWdesenv.CrushAdventure",
+      "app_name": "Best Crush Adventure - Classic Cake & Top Candy",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 141,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0606,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.ply.cookingbigrestaurant",
+      "app_name": "Cooking Big",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0588,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.bestgamefree.kimcuong.cakefrenzy",
+      "app_name": "Cake Frenzy",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 61,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0588,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.fatunicorngames.rainbow.roll.cake",
+      "app_name": "Rainbow Swiss Roll Cake Maker! New Cooking Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 653,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.058,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.vitastudio.mahjong",
+      "app_name": "Vita Mahjong",
+      "company_name": "OAKEVER GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 3000000,
+      "rating_avg": 3.88,
+      "rating_votes": 2845,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2857,
+      "local": {
+        "package_name": "com.vitastudio.mahjong",
+        "name": "Vita Mahjong",
+        "company_name": "OAKEVER GAMES",
+        "main_category": "boardandcard",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.mobirix.mahjongking",
+      "app_name": "Mahjong King",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.82,
+      "rating_votes": 243,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.zerogravity.princess.birthday.cake.maker",
+      "app_name": "Princess Birthday Party Cake Maker - Cooking Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 684,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.RWdesenv.BestCrushCake",
+      "app_name": "Best Crush Cake: Candy Classic-Match 3 Free Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 244,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.asqteam.cookieblast2",
+      "app_name": "Cookie Blast ",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 151,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.losttemplegames.mahjong.gnova",
+      "app_name": "Nova Mahjong!",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.OddlySatisfyingGames.CakeFactory",
+      "app_name": "Perfect Cake Factory! Robotic Cake Making Machines",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 985,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0556,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.surprisinggames.doll.cake.maker",
+      "app_name": "Pastry Chef Attempts To Make Gourmet Doll Cake 3D!",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 562,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0556,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.match.mahjong.pair.puzzle",
+      "app_name": "Mahjong Hybrid",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.FENTESI.CRF",
+      "app_name": "Cookie Fantasy",
+      "company_name": "Fentesi Stydio ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 72,
+      "rating_avg": 4.33,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Big Cake"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.match.meditation",
+      "app_name": "Mahjong Scapes",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.24,
+      "rating_votes": 21,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0541,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "and.lhhpub.mahjongmatch",
+      "app_name": "Mahjong ZenLand",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0526,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "mahjongsolitaire.mahjong.solitaire.tile.pair.match.puzzle",
+      "app_name": "Mahjong",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.38,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.paidot.mahjong",
+      "app_name": "Mahjong",
+      "company_name": "Wang Jarvis ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 406,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.3158,
+      "local": null
+    },
+    {
+      "package_name": "mahjongsolitaire.mahjong.solitaire.tile.pair.match",
+      "app_name": "Mahjong",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.48,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "Ежедневный Маджонг Матч"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.mahjong.mahjongchinese.mahjongclassic",
+      "app_name": "Mahjong",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.08,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Маджонг Матч"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.2667,
+      "local": null
+    }
+  ]
+}

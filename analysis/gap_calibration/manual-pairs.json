@@ -1,0 +1,295 @@
+{
+  "pairs": [
+    {
+      "pair_id": "r3:com.studiowildcard.arkuse:com.arksurvival.rustore",
+      "run_id": 3,
+      "origin": "manual",
+      "gp": {
+        "app_id": "com.studiowildcard.arkuse",
+        "title": "ARK: Ultimate Mobile Edition",
+        "developer": "Studio Wildcard",
+        "developer_id": "8269404977577917616",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 3.2601626,
+        "ratings": 148557,
+        "summary": "Строить. Приручать. Выживать!",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.arksurvival.rustore",
+        "app_name": "ARK: Survival Evolved",
+        "company_name": "FUN INTERACTIVE ENTERTAINMENT LIMITED",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.arksurvival.rustore",
+          "name": "ARK: Survival Evolved",
+          "company_name": "FUN INTERACTIVE ENTERTAINMENT LIMITED",
+          "main_category": "roleplaying",
+          "aggregator_source": null
+        },
+        "version": "1.4.5",
+        "file_size": 1294794872,
+        "downloads_text": "до 10 тыс",
+        "rating": {
+          "average": 2.7,
+          "votes": 27
+        }
+      },
+      "pipeline": {},
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "официальная публикация или клон: издатель FUN INTERACTIVE ENTERTAINMENT LIMITED, версия 1.4.5 против 1.10629 в Google Play",
+        "в описании RuStore нет упоминания франшизы ARK и карты Island"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "run_id": 3,
+      "app_id": "com.gamedevltd.modernstrike",
+      "queries": [
+        "Modern Strike Online Стрелялки",
+        "Azur Interactive Games Limited",
+        "Modern Strike Online",
+        "Azur Interactive"
+      ],
+      "hits": 201,
+      "verdict": "not_found",
+      "note": "в выдаче есть World War Heroes того же издателя (GDC), но это другая игра; Modern Strike Online в RuStore нет"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.bountyofone.premium.mobile.gp",
+      "queries": [
+        "Bounty of One: Premium",
+        "Bounty of One",
+        "Erabit Studios",
+        "Erabit"
+      ],
+      "hits": 125,
+      "verdict": "not_found",
+      "note": "ни одной карточки с названием Bounty of One; ближайшее — «Bounty Bash» и «Idle Bounty», другие игры"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.riseuplabs.meenagame2",
+      "queries": [
+        "Meena Game 2",
+        "UNICEF Bangladesh",
+        "Meena",
+        "UNICEF"
+      ],
+      "hits": 114,
+      "verdict": "not_found",
+      "note": "Meena Game 2 в RuStore нет; выдача — сборники мини-игр"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.studiowildcard.arkuse",
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "Studio Wildcard",
+        "ARK Ultimate"
+      ],
+      "hits": 192,
+      "verdict": "disputed",
+      "note": "на 1-й позиции выдачи «ARK: Survival Evolved» (com.arksurvival.rustore), отклонён по порогу названия; издатель другой, версия 1.4.5 против 1.10629 — решить человеку"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.bigcake.android.mahjongmatch",
+      "queries": [
+        "Ежедневный Маджонг Матч",
+        "Big Cake",
+        "Маджонг Матч"
+      ],
+      "hits": 141,
+      "verdict": "not_found",
+      "note": "маджонгов много, но ни одного с названием «Ежедневный Маджонг Матч» и издателем Big Cake"
+    },
+    {
+      "run_id": 4,
+      "app_id": "com.gg.citysecrets",
+      "queries": [
+        "Тайны города - Merge",
+        "Тайны города",
+        "CASUAL AZUR GAMES",
+        "AZUR GAMES",
+        "City Secrets"
+      ],
+      "hits": 305,
+      "verdict": "not_found",
+      "note": "в выдаче только другие мерж-игры; ближайшая «Мерж Детектив: Тайны города» (com.foranj.mergedetective) — другой издатель foranj.games, не CASUAL AZUR GAMES"
+    },
+    {
+      "run_id": 4,
+      "app_id": "triple.sorting.bubble.fish.match",
+      "queries": [
+        "Fish Sort Puzzle: Рыбка",
+        "Fish Sort Puzzle",
+        "BLANKZONET PTE. LTD.",
+        "Fish Sort",
+        "Рыбка",
+        "BLANKZONET",
+        "сортировка рыбок"
+      ],
+      "hits": 260,
+      "verdict": "not_found",
+      "note": "издатель BLANKZONET в выдаче не встречается; хиты — другие сортировки (Water Sort, Bird Sort, Shelf Sort)"
+    },
+    {
+      "run_id": 4,
+      "app_id": "sort.casual.color.cat.puzzle.match",
+      "queries": [
+        "Cutie Sort: Игра Сортировка",
+        "Cutie Sort",
+        "Ladaneta Games",
+        "Ladaneta",
+        "сортировка котиков"
+      ],
+      "hits": 247,
+      "verdict": "not_found",
+      "note": "Ladaneta Games в выдаче нет; хиты — сортировки гаек, воды и цветов других студий"
+    },
+    {
+      "run_id": 4,
+      "app_id": "com.cyphergames.royalsmash",
+      "queries": [
+        "Royal Smash! - Physics Puzzle",
+        "Royal Smash!",
+        "Cypher Games",
+        "физическая головоломка"
+      ],
+      "hits": 245,
+      "verdict": "not_found",
+      "note": "на позиции 1 «Royal Smasher-Physics Puzzle» (com.ruos.raycast.royal.puzzle, Raycast Motors LLC) — похожее название, но другой издатель и другая игра; Cypher Games не встречается"
+    },
+    {
+      "run_id": 4,
+      "app_id": "com.gamehouse.d19.time.management.romance.family.cooking.mystery.emily.murder.mansion.delicious",
+      "queries": [
+        "Delicious: Mansion Mystery",
+        "Delicious",
+        "GameHouse LLC",
+        "GameHouse",
+        "Mansion Mystery",
+        "Эмили"
+      ],
+      "hits": 247,
+      "verdict": "not_found",
+      "note": "бренд GameHouse представлен другими играми через агрегатор SingApp (com.gamehouse.delicious15, com.gamehouse.deliciousmatch3); «Delicious: Mansion Mystery» в RuStore нет"
+    }
+  ],
+  "analogs": [
+    {
+      "run_id": 3,
+      "app_id": "com.studiowildcard.arkuse",
+      "gp_title": "ARK: Ultimate Mobile Edition",
+      "package": "zombie.survival.craft.z",
+      "app_name": "Last Day on Earth: Survival",
+      "company_name": "Индивидуальный предприниматель Пряхин Андрей Сергеевич",
+      "aggregator_source": null,
+      "in_local_catalog": false,
+      "downloads_text": "900 тыс +",
+      "verdict": "direct_analog",
+      "basis": "выживание с добычей и строительством; тот же элемент цикла, что у ARK, без приручения существ"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.studiowildcard.arkuse",
+      "gp_title": "ARK: Ultimate Mobile Edition",
+      "package": "survival.sandbox.raft.game",
+      "app_name": "Выживание на Плоту – Рафт",
+      "company_name": "JustMoby",
+      "aggregator_source": null,
+      "in_local_catalog": true,
+      "downloads_text": "100 тыс +",
+      "verdict": "direct_analog",
+      "basis": "выживание на плоту: сбор ресурсов и крафт; прямой аналог по механике выживания"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.gamedevltd.modernstrike",
+      "gp_title": "Modern Strike Online Стрелялки",
+      "package": "com.extremedevelopers.strikerzone",
+      "app_name": "Striker Zone: Стрелялки по Сети",
+      "company_name": "ООО «Экстрим Девелоперс»",
+      "aggregator_source": null,
+      "in_local_catalog": true,
+      "downloads_text": "100 тыс +",
+      "verdict": "direct_analog",
+      "basis": "сетевой командный шутер от первого лица; тот же тип матча, что у Modern Strike Online"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.gamedevltd.modernstrike",
+      "gp_title": "Modern Strike Online Стрелялки",
+      "package": "com.ta.online.strike.fps",
+      "app_name": "FPS Online Strike - Multiplayer PVP Shooter",
+      "company_name": "SingApp",
+      "aggregator_source": "APKPure",
+      "in_local_catalog": true,
+      "downloads_text": "100 тыс +",
+      "verdict": "direct_analog",
+      "basis": "мультиплеерный PvP-шутер; прямой аналог по сетевому бою"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.riseuplabs.meenagame2",
+      "gp_title": "Meena Game 2",
+      "package": "ru.publishing1c.umhrum.educational.games.kid",
+      "app_name": null,
+      "company_name": null,
+      "aggregator_source": null,
+      "in_local_catalog": false,
+      "downloads_text": null,
+      "verdict": "direct_analog",
+      "basis": "детская развивающая игра с обучающими заданиями; тот же жанр и аудитория"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.riseuplabs.meenagame2",
+      "gp_title": "Meena Game 2",
+      "package": "ru.projectfirst.leo.world.rs",
+      "app_name": "Мир Левы: развивающие игры для детей 3 5 лет",
+      "company_name": "ООО \"Первый Проект\"",
+      "aggregator_source": null,
+      "in_local_catalog": true,
+      "downloads_text": "100 тыс +",
+      "verdict": "direct_analog",
+      "basis": "детские развивающие игры 3–5 лет; прямой аналог по обучающей механике"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.bigcake.android.mahjongmatch",
+      "gp_title": "Ежедневный Маджонг Матч",
+      "package": "com.hdgame.mahjong.master",
+      "app_name": "Mahjong Мастер: Ежедневный матч",
+      "company_name": "HDGame",
+      "aggregator_source": null,
+      "in_local_catalog": false,
+      "downloads_text": "до 100 тыс",
+      "verdict": "direct_analog",
+      "basis": "ежедневный матч маджонга по плиткам; прямой аналог по механике и формату"
+    },
+    {
+      "run_id": 3,
+      "app_id": "com.bigcake.android.mahjongmatch",
+      "gp_title": "Ежедневный Маджонг Матч",
+      "package": "slide.match.mahjong.tile.connect.pair.puzzle.games",
+      "app_name": "Маджонг Матч: Совпадения",
+      "company_name": "GoodApp",
+      "aggregator_source": "внешнего источника",
+      "in_local_catalog": false,
+      "downloads_text": "до 10 тыс",
+      "verdict": "direct_analog",
+      "basis": "маджонг-матч по плиткам; прямой аналог по механике соединения пар"
+    }
+  ]
+}

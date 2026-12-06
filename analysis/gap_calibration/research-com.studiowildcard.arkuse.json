@@ -1,0 +1,5935 @@
+{
+  "gp": {
+    "app_id": "com.studiowildcard.arkuse",
+    "title": "ARK: Ultimate Mobile Edition",
+    "developer": "Studio Wildcard",
+    "genre": "Приключения",
+    "installs_text": "10 000 000+",
+    "summary": "Строить. Приручать. Выживать!"
+  },
+  "queries": [
+    "ARK: Ultimate Mobile Edition",
+    "ARK",
+    "Studio Wildcard",
+    "ARK Ultimate"
+  ],
+  "hits": [
+    {
+      "package_name": "com.gcs.city.extreme.monster.destructions.sim",
+      "app_name": "Ultimate Monster Destruction",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 166,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.6545,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.gcs.city.extreme.monster.destructions.sim",
+        "appName": "Ultimate Monster Destruction",
+        "companyName": "Aptoide",
+        "categories": [
+          "simulator",
+          "action"
+        ],
+        "shortDescription": "Ultimate Monster Destruction",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 21213,
+          "companyName": "greenchillistudios",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.GameStudio1453.BmwCarSimulatorGame2022",
+      "app_name": "GTA 5 Mobile : Premium Edition",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.24,
+      "rating_votes": 144,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.6182,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.GameStudio1453.BmwCarSimulatorGame2022",
+        "appName": "GTA 5 Mobile : Premium Edition",
+        "companyName": "GoodApp",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Играй в динамичный открытый мир.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 73592,
+          "companyName": "Car Simulator Game 2025",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.sir.racing.ultimatemotorcyclesimulator",
+      "app_name": "Ultimate Motorcycle Simulator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.33,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.6071,
+      "developer_similarity": 0.2727,
+      "local": {
+        "package_name": "com.sir.racing.ultimatemotorcyclesimulator",
+        "name": "Ultimate Motorcycle Simulator",
+        "company_name": "SingApp",
+        "main_category": "race",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      },
+      "card": {
+        "packageName": "com.sir.racing.ultimatemotorcyclesimulator",
+        "appName": "Ultimate Motorcycle Simulator",
+        "companyName": "SingApp",
+        "categories": [
+          "race"
+        ],
+        "shortDescription": "Реалистичный и веселый симулятор гонок на мотоциклах 2024 года",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 36931,
+          "companyName": "Sir Studios",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.SnikersInc.UltimateBird",
+      "app_name": "Ultimate Bird",
+      "company_name": "SnikersInc",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 3,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.6,
+      "developer_similarity": 0.32,
+      "local": null,
+      "card": {
+        "packageName": "com.SnikersInc.UltimateBird",
+        "appName": "Ultimate Bird",
+        "companyName": "SnikersInc",
+        "categories": [
+          "arcade"
+        ],
+        "shortDescription": "Легендарная игра про птичку, которая преодолевает трубы и зарабатывает очки",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.RedVivo.UltimateFarmingDrivingSim",
+      "app_name": "Ultimate Farming Driving Sim",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.28,
+      "rating_votes": 10,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5818,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.RedVivo.UltimateFarmingDrivingSim",
+        "name": "Ultimate Farming Driving Sim",
+        "company_name": "GoodApp",
+        "main_category": "simulator",
+        "is_aggregator": true,
+        "aggregator_source": "внешнего источника"
+      },
+      "card": {
+        "packageName": "com.RedVivo.UltimateFarmingDrivingSim",
+        "appName": "Ultimate Farming Driving Sim",
+        "companyName": "GoodApp",
+        "categories": [
+          "simulator",
+          "race"
+        ],
+        "shortDescription": "Наслаждайтесь настоящим симулятором вождения трактора.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 64772,
+          "companyName": "RedVivo Games",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.clans.ultimate.wolfsimulator",
+      "app_name": "Ultimate Wild Wolf",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Studio Wildcard",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5778,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.clans.ultimate.wolfsimulator",
+        "appName": "Ultimate Wild Wolf",
+        "companyName": "Aptoide",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Кричущий волк в дикой природе.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 10591,
+          "companyName": "abdul jabbar",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.ultimate.dragon.craft",
+      "app_name": "Ultimate Dragon",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 194,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5714,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.ultimate.dragon.craft",
+        "appName": "Ultimate Dragon",
+        "companyName": "GoodApp",
+        "categories": [
+          "arcade"
+        ],
+        "shortDescription": "Одень мех и бей драконов!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 78253,
+          "companyName": "Fred Miles",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.yamtargames.leopard",
+      "app_name": "Ultimate Leopard Simulator",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 347,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.566,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.yamtargames.leopard",
+        "appName": "Ultimate Leopard Simulator",
+        "companyName": "GoodApp",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Симулятор: ты управляешь погонщиком леопарда!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 80026,
+          "companyName": "Yamtar Simulator Games",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.prime.mobile",
+      "app_name": "Prime Mobile",
+      "company_name": "Prime Mobile",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.18,
+      "rating_votes": 92,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5641,
+      "developer_similarity": 0.2963,
+      "local": null,
+      "card": {
+        "packageName": "com.prime.mobile",
+        "appName": "Prime Mobile",
+        "companyName": "Prime Mobile",
+        "categories": [
+          "adventure",
+          "simulator"
+        ],
+        "shortDescription": "Prime Mobile — это динамичная ролевая игра с открытым миром",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "ultimate.animal.destruction",
+      "app_name": "Ultimate Animal Destruction 3D",
+      "company_name": "UnixGames",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5614,
+      "developer_similarity": 0.0833,
+      "local": null,
+      "card": {
+        "packageName": "ultimate.animal.destruction",
+        "appName": "Ultimate Animal Destruction 3D",
+        "companyName": "UnixGames",
+        "categories": [
+          "simulator",
+          "adventure"
+        ],
+        "shortDescription": "Ultimate Animal Destruction 3D — симулятор больших животных, разрушающих город.",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.YsoCorp.UltimateRobotMerge",
+      "app_name": "Ultimate Robot Merge",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.2,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5532,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.YsoCorp.UltimateRobotMerge",
+        "appName": "Ultimate Robot Merge",
+        "companyName": "GoodApp",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Объединяйся, сражайся с роботами и добывай ресурсы.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 63334,
+          "companyName": "Yso Corp",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.dumpgames.rabbit.family.simulator",
+      "app_name": "Ultimate Rabbit Simulator",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5385,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.dumpgames.rabbit.family.simulator",
+        "appName": "Ultimate Rabbit Simulator",
+        "companyName": "Aptoide",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Захватывающий симулятор выживания кролика",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 18078,
+          "companyName": "Dump Games",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.premavathi.darts",
+      "app_name": "Darts Ultimate",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5366,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.premavathi.darts",
+        "appName": "Darts Ultimate",
+        "companyName": "Aptoide",
+        "categories": [
+          "sports"
+        ],
+        "shortDescription": "Игра в дротики — это спортивная игра с дротиками, цель которой попасть в мишень.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 3500,
+          "companyName": "Premavathi Ambati",
+          "source": "Aptoide",
+          "appCoins": true,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.ScoutAppMobileCardCreator",
+      "app_name": "UT Mobile Card Creator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5306,
+      "developer_similarity": 0.2727,
+      "local": null,
+      "card": {
+        "packageName": "com.ScoutAppMobileCardCreator",
+        "appName": "UT Mobile Card Creator",
+        "companyName": "SingApp",
+        "categories": [
+          "sports"
+        ],
+        "shortDescription": "Создай свой дизайн карты UT Mobile.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 56384,
+          "companyName": "Baran Baltaci",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.ArmeniaStayleGames.ArmeniaMobile",
+      "app_name": "Armenian Mobile",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.64,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5238,
+      "developer_similarity": 0.2727,
+      "local": {
+        "package_name": "com.ArmeniaStayleGames.ArmeniaMobile",
+        "name": "Armenian Mobile",
+        "company_name": "SingApp",
+        "main_category": "race",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      },
+      "card": {
+        "packageName": "com.ArmeniaStayleGames.ArmeniaMobile",
+        "appName": "Armenian Mobile",
+        "companyName": "SingApp",
+        "categories": [
+          "race"
+        ],
+        "shortDescription": "Армянская игра про крутые авто.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 50665,
+          "companyName": "Arsen Sahakyan",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "air.UltimateBoxingRound1",
+      "app_name": "Ultimate Boxing Round 1",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 389,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.52,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "air.UltimateBoxingRound1",
+        "appName": "Ultimate Boxing Round 1",
+        "companyName": "Aptoide",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Ультимативный бокс, раунд 1",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 30583,
+          "companyName": "David Sackey",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.yamtargames.lion",
+      "app_name": "Ultimate Lion Simulator",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 448,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.52,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.yamtargames.lion",
+        "appName": "Ultimate Lion Simulator",
+        "companyName": "GoodApp",
+        "categories": [
+          "rolePlaying",
+          "simulator"
+        ],
+        "shortDescription": "Стань лидером львиного клана!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 78545,
+          "companyName": "Yamtar Simulator Games",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.sampmobile.game",
+      "app_name": "SA-MP Mobile",
+      "company_name": "Вдовин Глеб Валерьевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.69,
+      "rating_votes": 86,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5128,
+      "developer_similarity": 0.0541,
+      "local": null,
+      "card": {
+        "packageName": "com.sampmobile.game",
+        "appName": "SA-MP Mobile",
+        "companyName": "Вдовин Глеб Валерьевич",
+        "categories": [
+          "simulator",
+          "rolePlaying"
+        ],
+        "shortDescription": "Окунись в атмосферу Америки 90-х годов с открытым онлайн миром",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.gba.ultimate",
+      "app_name": "GBA Ultimate",
+      "company_name": "Logic Core",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 201,
+      "rating_avg": 4.95,
+      "rating_votes": 17,
+      "price": 22000,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5128,
+      "developer_similarity": 0.24,
+      "local": null,
+      "card": {
+        "packageName": "com.gba.ultimate",
+        "appName": "GBA Ultimate",
+        "companyName": "Logic Core",
+        "categories": [
+          "arcade",
+          "adventure"
+        ],
+        "shortDescription": "GBA Ultimate — больше, чем эмулятор",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.retropacker.umk3",
+      "app_name": "Ultimate Mortal Kombat 3",
+      "company_name": "ФИНСЕРВИС",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.08,
+      "rating_votes": 70,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5098,
+      "developer_similarity": 0.0,
+      "local": {
+        "package_name": "com.retropacker.umk3",
+        "name": "Ultimate Mortal Kombat 3",
+        "company_name": "ФИНСЕРВИС",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.retropacker.umk3",
+        "appName": "Ultimate Mortal Kombat 3",
+        "companyName": "ФИНСЕРВИС",
+        "categories": [
+          "arcade",
+          "action"
+        ],
+        "shortDescription": "Ultimate Mortal Kombat 3 — Wi-Fi Мультиплеер",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.gc1.ultimatewolf",
+      "app_name": "Ultimate Wolf Rampage 3d ",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5098,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.gc1.ultimatewolf",
+        "appName": "Ultimate Wolf Rampage 3d ",
+        "companyName": "Aptoide",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Захватывающий опыт для поклонников волков и игр с открытым миром.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 19011,
+          "companyName": "Game Concept Studio",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.mobiledev.craftskins",
+      "app_name": "Ultimate Skins Minecraft",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 808,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5098,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.mobiledev.craftskins",
+        "appName": "Ultimate Skins Minecraft",
+        "companyName": "Aptoide",
+        "categories": [
+          "utilities"
+        ],
+        "shortDescription": "Скины для Майнкрафт PE",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 31412,
+          "companyName": "Cristian Pinto",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.ultimate.shootingrangegame",
+      "app_name": "Ultimate Shooting Range Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5091,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.ultimate.shootingrangegame",
+        "name": "Ultimate Shooting Range Game",
+        "company_name": "Aptoide",
+        "main_category": "shooter",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      },
+      "card": {
+        "packageName": "com.ultimate.shootingrangegame",
+        "appName": "Ultimate Shooting Range Game",
+        "companyName": "Aptoide",
+        "categories": [
+          "shooter"
+        ],
+        "shortDescription": "Стрельбище",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 10920,
+          "companyName": "eweapons",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.espritgames.rpg.b3",
+      "app_name": "Divine Ark",
+      "company_name": "ООО Эсприт Геймс",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.92,
+      "rating_votes": 159,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0645,
+      "local": null,
+      "card": {
+        "packageName": "com.espritgames.rpg.b3",
+        "appName": "Divine Ark",
+        "companyName": "ООО Эсприт Геймс",
+        "categories": [
+          "rolePlaying",
+          "action"
+        ],
+        "shortDescription": "Крутая графика и сюжет! Новинка экшен ММОРПГ! Играйте по сети в РПГ!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.lordsmobile.rustore",
+      "app_name": "Lords Mobile",
+      "company_name": "GOOD GAMES LIMITED",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.59,
+      "rating_votes": 3078,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 7,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.lordsmobile.rustore",
+        "appName": "Lords Mobile",
+        "companyName": "GOOD GAMES LIMITED",
+        "categories": [
+          "strategy",
+          "rolePlaying"
+        ],
+        "shortDescription": "Война за королевство началась!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "300 тыс +"
+      }
+    },
+    {
+      "package_name": "com.action.mobile",
+      "app_name": "AG MOBILE",
+      "company_name": "Action Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.82,
+      "rating_votes": 31,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.3704,
+      "local": null,
+      "card": {
+        "packageName": "com.action.mobile",
+        "appName": "AG MOBILE",
+        "companyName": "Action Games",
+        "categories": [
+          "simulator",
+          "rolePlaying"
+        ],
+        "shortDescription": "ОСУЩЕСТВЛЯЙ СВОЮ АМЕРИКАНСКУЮ МЕЧТУ!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.playgendary.bowmastersremastered",
+      "app_name": "Ultimate Bowmasters",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 2.69,
+      "rating_votes": 24,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.playgendary.bowmastersremastered",
+        "appName": "Ultimate Bowmasters",
+        "companyName": "Aptoide",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Откройте новую главу всемирно известной экшн-игры",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 35271,
+          "companyName": "Playgendary Limited",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.skailogames.cupheadmobile",
+      "app_name": "Cuphead Mobile",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.39,
+      "rating_votes": 389,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2727,
+      "local": null,
+      "card": {
+        "packageName": "com.skailogames.cupheadmobile",
+        "appName": "Cuphead Mobile",
+        "companyName": "SingApp",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Cuphead для Android: игра недоступна.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 39777,
+          "companyName": "Studio MDHR",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "100 тыс +"
+      }
+    },
+    {
+      "package_name": "com.evolve.mobile",
+      "app_name": "Evolve Mobile",
+      "company_name": "Evolve Role Play",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.39,
+      "rating_votes": 23,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2581,
+      "local": null,
+      "card": {
+        "packageName": "com.evolve.mobile",
+        "appName": "Evolve Mobile",
+        "companyName": "Evolve Role Play",
+        "categories": [
+          "rolePlaying",
+          "simulator"
+        ],
+        "shortDescription": "Evolve Mobile — ваш пропуск в бесконечный игровой мир.",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.senter.game",
+      "app_name": "SENTER MOBILE",
+      "company_name": "Popov Artem ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.89,
+      "rating_votes": 55,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.3077,
+      "local": null,
+      "card": {
+        "packageName": "com.senter.game",
+        "appName": "SENTER MOBILE",
+        "companyName": "Popov Artem ",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Senter Mobile это бесплатная рп игра в которой ты станешь кем угодно!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.YsoCorp.MobileRun",
+      "app_name": "Mobile Run",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.YsoCorp.MobileRun",
+        "appName": "Mobile Run",
+        "companyName": "GoodApp",
+        "categories": [
+          "casual",
+          "arcade"
+        ],
+        "shortDescription": "Беги, качай приложения и прокачивайся в Mobile Run!",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 74491,
+          "companyName": "Yso Corp",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.DefaultCompany.MRPIG",
+      "app_name": "MR PIG MOBILE",
+      "company_name": "Ezg Dj ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.49,
+      "rating_votes": 10,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0952,
+      "local": {
+        "package_name": "com.DefaultCompany.MRPIG",
+        "name": "MR PIG MOBILE",
+        "company_name": "Ezg Dj ",
+        "main_category": "action",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.DefaultCompany.MRPIG",
+        "appName": "MR PIG MOBILE",
+        "companyName": "Ezg Dj ",
+        "categories": [
+          "action",
+          "shooter"
+        ],
+        "shortDescription": "MR PIG — безумный экшен с оружием и свиньями!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.DefiniteProject.GrandMobileCity",
+      "app_name": "Grand Mobile City",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.73,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2727,
+      "local": null,
+      "card": {
+        "packageName": "com.DefiniteProject.GrandMobileCity",
+        "appName": "Grand Mobile City",
+        "companyName": "SingApp",
+        "categories": [
+          "simulator"
+        ],
+        "shortDescription": "Игра дает реалистичный опыт вождения дорогих авто",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 44600,
+          "companyName": "Definite Project",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.mordor.game",
+      "app_name": "Mordor Mobile",
+      "company_name": "bubassgame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.84,
+      "rating_votes": 81,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.16,
+      "local": {
+        "package_name": "com.mordor.game",
+        "name": "Mordor Mobile",
+        "company_name": "bubassgame",
+        "main_category": "shooter",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.mordor.game",
+        "appName": "Mordor Mobile",
+        "companyName": "bubassgame",
+        "categories": [
+          "shooter",
+          "action"
+        ],
+        "shortDescription": "Онлайн игра реальной жизни",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.YsoCorp.TankMergeRoyal",
+      "app_name": "Ultimate Tank Merge Royal",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.1818,
+      "local": null,
+      "card": {
+        "packageName": "com.YsoCorp.TankMergeRoyal",
+        "appName": "Ultimate Tank Merge Royal",
+        "companyName": "GoodApp",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Собери детали и создай свой танк.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 77315,
+          "companyName": "Yso Corp",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "eu.dreamup.ultimate3wpremium",
+      "app_name": "Ultimate 3W",
+      "company_name": "ООО Торнадо Менеджмент",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 13900,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0541,
+      "local": null,
+      "card": {
+        "packageName": "eu.dreamup.ultimate3wpremium",
+        "appName": "Ultimate 3W",
+        "companyName": "ООО Торнадо Менеджмент",
+        "categories": [
+          "race",
+          "simulator"
+        ],
+        "shortDescription": "Вы когда-нибудь мечтали сесть за руль огромного трехколесного мотоцикла?",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.balloonisland.ultimatejewel",
+      "app_name": "Ultimate Jewel",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2727,
+      "local": null,
+      "card": {
+        "packageName": "com.balloonisland.ultimatejewel",
+        "appName": "Ultimate Jewel",
+        "companyName": "SingApp",
+        "categories": [
+          "board"
+        ],
+        "shortDescription": "Игра «три в ряд» с красивой графикой и экзотикой.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 44462,
+          "companyName": "Balloon Island",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.exient.sackboy",
+      "app_name": "Ultimate Sackboy",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.2727,
+      "local": null,
+      "card": {
+        "packageName": "com.exient.sackboy",
+        "appName": "Ultimate Sackboy",
+        "companyName": "SingApp",
+        "categories": [
+          "action"
+        ],
+        "shortDescription": "Отправляйся в захватывающее при",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 48094,
+          "companyName": "Exient",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "eu.dreamup.rallycrossultimatepremium",
+      "app_name": "RallyCross Ultimate",
+      "company_name": "ООО Торнадо Менеджмент",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 4,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 19900,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0541,
+      "local": null,
+      "card": {
+        "packageName": "eu.dreamup.rallycrossultimatepremium",
+        "appName": "RallyCross Ultimate",
+        "companyName": "ООО Торнадо Менеджмент",
+        "categories": [
+          "race",
+          "simulator"
+        ],
+        "shortDescription": "Пристегните ремни и возьмите под контроль свой мощный автомобиль!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.jjewuz.driverultimate",
+      "app_name": "Driver Ultimate",
+      "company_name": "Денисов Максим Алексеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.56,
+      "rating_votes": 18,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.05,
+      "local": null,
+      "card": {
+        "packageName": "com.jjewuz.driverultimate",
+        "appName": "Driver Ultimate",
+        "companyName": "Денисов Максим Алексеевич",
+        "categories": [
+          "race",
+          "arcade"
+        ],
+        "shortDescription": "Driver Ultimate - симулятор вождения машины!",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.vgh.difficult.climbing.game.mobile",
+      "app_name": "Difficult Climbing Game Mobile",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4912,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.v3s.ultimate.tank.battle",
+      "app_name": "Ultimate Tank Battle - Clash",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 598,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4906,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.animal.hunter.sniper",
+      "app_name": "Animal Hunter: Wild Shooting",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.36,
+      "rating_votes": 48,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.4815,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.flipray.horse.bike.racing",
+      "app_name": "Horse Vs Bike: Ultimate Race",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4815,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.mbs.airport.car.parking.simulator",
+      "app_name": "Ultimate Airport Parking 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 199,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4815,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.androgeym.mutantfighter",
+      "app_name": "Ultimate Mutant Fighter",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.48,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.dumpgames.ultimate.horse.family.survival.simulator",
+      "app_name": "Ultimate Horse Family Survival Simulator",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.7,
+      "rating_votes": 10,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4776,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.rabu.prison.escape.ultimate",
+      "app_name": "Prison Escape Ultimate Jailbreak",
+      "company_name": "Abubakar Muhammad ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4746,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.kalvlad.master",
+      "app_name": "Minecraft Master Mods & Addons",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 600000,
+      "rating_avg": 3.34,
+      "rating_votes": 996,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.4727,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "io.craftlab.worlds",
+      "app_name": "Robux Studio Lite Build – Craftblox",
+      "company_name": "Мобильные технологии",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.93,
+      "rating_votes": 86,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.MarvelUltimateAlliance",
+      "app_name": "Marvel Ultimate Alliance | Альянс Героев GameBoy",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 130,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4658,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "com.HotDogsStudio.SuperHotMobile",
+      "app_name": "Super Hot Mobile",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.82,
+      "rating_votes": 15,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4651,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.pubgquiz.mobilequiz",
+      "app_name": "PUBG Mobile Quiz",
+      "company_name": "GLOBELLA APPS",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "quiz",
+          "name": "Викторины"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.38,
+      "rating_votes": 123,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4651,
+      "developer_similarity": 0.0714,
+      "local": {
+        "package_name": "com.pubgquiz.mobilequiz",
+        "name": "PUBG Mobile Quiz",
+        "company_name": "GLOBELLA APPS",
+        "main_category": "quiz",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.mindfreakstudios.stunt.bike.ultimate.mega.ramps",
+      "app_name": "Ultimate Mega Ramp Stunt Bike",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 938,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4643,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.guncore.ultimateweapons",
+      "app_name": "Ultimate Weapon Simulator",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4615,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.eweapons.ultimateweaponsimulator",
+      "app_name": "Ultimate Weapon Simulator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.6,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4615,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.AlexKosDev.lethal.company.mobile",
+      "app_name": "Mortal Company Mobile",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.61,
+      "rating_votes": 40,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4583,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.world.wrestling.championship.karate.fight.team",
+      "app_name": "Ultimate Tag Team Fighting Championship",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4545,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "org.dk.ubjr",
+      "app_name": "Ultimate BlackJack Reloaded",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 43,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4444,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.fgs.carcrashgames.cargames.caraccidentgames",
+      "app_name": "Ultimate Car Crash Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 2.4,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.44,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.ultimate.car.crash.game",
+      "app_name": "Ultimate Car Crash Game",
+      "company_name": "Light High Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.53,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.44,
+      "developer_similarity": 0.0645,
+      "local": null
+    },
+    {
+      "package_name": "com.mbs.army.tank.panzer.ww2.war.simulator",
+      "app_name": "Ultimate WW2 Tank War Sim 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1.37,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4364,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.flinity.games",
+      "app_name": "Flinity Mobile (SAMP)",
+      "company_name": "Mihail Dimkov",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.78,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4348,
+      "developer_similarity": 0.2143,
+      "local": null
+    },
+    {
+      "package_name": "com.corelogic.umk3",
+      "app_name": "Mortal Kombat 3 Ultimate на двоих",
+      "company_name": "Logic Core",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.77,
+      "rating_votes": 159,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4333,
+      "developer_similarity": 0.24,
+      "local": {
+        "package_name": "com.corelogic.umk3",
+        "name": "Mortal Kombat 3 Ultimate на двоих",
+        "company_name": "Logic Core",
+        "main_category": "action",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.pwrd.pwmru",
+      "app_name": "Perfect World Mobile: Gods War",
+      "company_name": "GAME.RU",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.9,
+      "rating_votes": 274,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4286,
+      "developer_similarity": 0.0909,
+      "local": {
+        "package_name": "com.pwrd.pwmru",
+        "name": "Perfect World Mobile: Gods War",
+        "company_name": "GAME.RU",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.DanielZ.UltimateUnicornMod.forMCPE",
+      "app_name": "Ultimate Unicorn Mod for MCPE",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.4286,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.wf.ru.baby.aqua.park",
+      "app_name": "Ultimate Baby Aqua Park.io: Slide & Race Fun 3D",
+      "company_name": "WISE FLARE",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.33,
+      "rating_votes": 17,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4225,
+      "developer_similarity": 0.4,
+      "local": {
+        "package_name": "com.wf.ru.baby.aqua.park",
+        "name": "Ultimate Baby Aqua Park.io: Slide & Race Fun 3D",
+        "company_name": "WISE FLARE",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.mbs.ultimate.angry.shark.attack.simulator",
+      "app_name": "Ultimate Angry Shark Simul",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4151,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.UltimateGames.Fishing",
+      "app_name": "Ultimate Fishing Simulator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 4.84,
+      "rating_votes": 3560,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4151,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.sir.racing.ultimateoffroadsimulator",
+      "app_name": "Ultimate Offroad Simulator",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.74,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4151,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.starper.MortalKombat3ultimate",
+      "app_name": "Макс ULTIMATE Mortal Kombat 3 | Макс Бойцов",
+      "company_name": "Игры Сега Старпер",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.74,
+      "rating_votes": 50,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4118,
+      "developer_similarity": 0.0625,
+      "local": null
+    },
+    {
+      "package_name": "com.ie.crazy.gangster.game.ultimate",
+      "app_name": "Crazy Gangster Game Ultimate",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.9,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.gamebat.ultimatecarcrashsimulator",
+      "app_name": "Ultimate Car Crash Simulator",
+      "company_name": "GameBat Online",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 911,
+      "rating_avg": 4.55,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.1379,
+      "local": null
+    },
+    {
+      "package_name": "com.crackedwarriors.angry.rhinoceros.simulator",
+      "app_name": "Ultimate Rhinoceros Simulator:Angry Jungle Battle",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 410,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3947,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "megacraft.minicraft.pocketedition2019.survival.edition",
+      "app_name": "MiniCraft Pocket Edition Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 747,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3929,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.moonton.mobilehero",
+      "app_name": "Mobile Legends: Adventure",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.89,
+      "rating_votes": 385,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3922,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.moonton.mobilehero",
+        "name": "Mobile Legends: Adventure",
+        "company_name": "Aptoide",
+        "main_category": "roleplaying",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      }
+    },
+    {
+      "package_name": "com.mobilelegends.cps",
+      "app_name": "Mobile Legends: Bang Bang",
+      "company_name": "Moonton",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.61,
+      "rating_votes": 305,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3922,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.arkhaminvestigator",
+      "app_name": "Arkham Investigator",
+      "company_name": "Языков Владимир Владимирович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 679,
+      "rating_avg": 5,
+      "rating_votes": 18,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3913,
+      "developer_similarity": 0.0465,
+      "local": null
+    },
+    {
+      "package_name": "com.BrazenJesterStudios.JestersAreWildII",
+      "app_name": "Jesters Are Wild II",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        }
+      ],
+      "downloads": 167,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3913,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.MDeeApp.Arcade_machine",
+      "app_name": "Arcade machine",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 283,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3902,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.arksurvival.rustore",
+      "app_name": "ARK: Survival Evolved",
+      "company_name": "FUN INTERACTIVE ENTERTAINMENT LIMITED",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.7,
+      "rating_votes": 27,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.383,
+      "developer_similarity": 0.0769,
+      "local": {
+        "package_name": "com.arksurvival.rustore",
+        "name": "ARK: Survival Evolved",
+        "company_name": "FUN INTERACTIVE ENTERTAINMENT LIMITED",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.stoneagegames.teamfortress2new",
+      "app_name": "Team Fortress 2 Mobile",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 2.88,
+      "rating_votes": 330,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3673,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.stoneagegames.teamfortress2new",
+        "name": "Team Fortress 2 Mobile",
+        "company_name": "Aptoide",
+        "main_category": "shooter",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      }
+    },
+    {
+      "package_name": "com.aistudio.cardstackmerge.pqrsyx",
+      "app_name": "Card Stack Merge: Sort Puzzle",
+      "company_name": "Gfff Tyy ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 4,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3636,
+      "developer_similarity": 0.087,
+      "local": null
+    },
+    {
+      "package_name": "co.imba.archero",
+      "app_name": "Archer Hunter - Adventure Game",
+      "company_name": "Imba Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.81,
+      "rating_votes": 29,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3636,
+      "developer_similarity": 0.08,
+      "local": null
+    },
+    {
+      "package_name": "com.endfield.ru",
+      "app_name": "Arknights: Endfield",
+      "company_name": "Lumenforge Interactive Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.3556,
+      "developer_similarity": 0.0889,
+      "local": null
+    },
+    {
+      "package_name": "com.snes.UltimateMortalKombat3",
+      "app_name": "Ultimate Mortal Kombat 3 | Мортал Ультиматум Денди",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 486,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3467,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "com.king.fisher.bigfoot.hunting.wild.hunt",
+      "app_name": "Bigfoot Hunting: wild hunt",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1.5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3462,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.ZKGames.Ultimate.Duck.Hunting.wild.duck.hunter",
+      "app_name": "Ultimate Duck Hunting 2020 : Wild Bird Hunter",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3429,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.neoadn.arkpatchupdates",
+      "app_name": "ARK Patch Notes",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 484,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.survival.raftark",
+      "app_name": "Raft Survival Ark Simulator",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.71,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.rssolution.acalcguide",
+      "app_name": "A-Calc: ARK Survival Evolved",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 449,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.finiki.ac.puzzlerpg",
+      "app_name": "Arcane Crystals: Match-3 RPG",
+      "company_name": "Общество с ограниченной ответственностью \"Инфиннити\"",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.48,
+      "rating_votes": 1997,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0308,
+      "local": {
+        "package_name": "com.finiki.ac.puzzlerpg",
+        "name": "Arcane Crystals: Match-3 RPG",
+        "company_name": "Общество с ограниченной ответственностью \"Инфиннити\"",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "org.fudog.abugs",
+      "app_name": "Arcade Bugs Fly",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 67,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.crackedwarriors.horse.simulator",
+      "app_name": "Wild Horse Jungle Simulator",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.integer.SharkAttactSimulator3D",
+      "app_name": "Shark Attack Wild Simulator",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.48,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.UltimateSpiderMan",
+      "app_name": "Ultimate SpiderMan | Человек Паук GameBoy",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 557,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "com.survivalgames.blockysurvival",
+      "app_name": "Blocky Ark Survival 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.3265,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.nomnomgames.astropack",
+      "app_name": "Astropack Attack",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 14,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3256,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "pro.nado.bbr3d",
+      "app_name": "Arcade Bugs Race",
+      "company_name": "NADO games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.3256,
+      "developer_similarity": 0.32,
+      "local": null
+    },
+    {
+      "package_name": "com.mbs.wild.wolf.attack.simulator",
+      "app_name": "Wild Wolf Attack Simulator 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3214,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.videopoker",
+      "app_name": "Video Poker - Deuces Wild",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 262,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.32,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.fruit.slot.machine.casino",
+      "app_name": "Wild Fruit Casino",
+      "company_name": "Taj Dil ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.48,
+      "rating_votes": 31,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.3182,
+      "developer_similarity": 0.3636,
+      "local": null
+    },
+    {
+      "package_name": "com.cassette.aquapark",
+      "app_name": "aquapark.io",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.92,
+      "rating_votes": 73,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3158,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.tanksblitz",
+      "app_name": "Tanks Blitz",
+      "company_name": "Tanks Blitz",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 5000000,
+      "rating_avg": 3.85,
+      "rating_votes": 66895,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3158,
+      "developer_similarity": 0.1538,
+      "local": {
+        "package_name": "com.tanksblitz",
+        "name": "Tanks Blitz",
+        "company_name": "Tanks Blitz",
+        "main_category": "shooter",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.launcher.brgame",
+      "app_name": "BLACK RUSSIA",
+      "company_name": "BLACKHUB GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 2000000,
+      "rating_avg": 4.63,
+      "rating_votes": 17689,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.arkhamcards",
+      "app_name": "Arkham Cards",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 989,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.crazy.mastercraft.block.game",
+      "app_name": "Master minecraft mcpe mod",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.35,
+      "rating_votes": 154,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.crazy.mastercraft.block.game",
+        "name": "Master minecraft mcpe mod",
+        "company_name": "GoodApp",
+        "main_category": "roleplaying",
+        "is_aggregator": true,
+        "aggregator_source": "внешнего источника"
+      }
+    },
+    {
+      "package_name": "hk.aceplaying.defender.rustore",
+      "app_name": "Ace Defender",
+      "company_name": "AceGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.18,
+      "rating_votes": 114,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.avrora.mobile",
+      "app_name": "Avrora Mobile: RP онлайн игра в русском городе",
+      "company_name": "Prime labs limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.15,
+      "rating_votes": 62,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.3056,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.roblox.client",
+      "app_name": "Roblox",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 4000000,
+      "rating_avg": 4.36,
+      "rating_votes": 6524,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.303,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.roblox.client",
+        "name": "Roblox",
+        "company_name": "GoodApp",
+        "main_category": "simulator",
+        "is_aggregator": true,
+        "aggregator_source": "внешнего источника"
+      }
+    },
+    {
+      "package_name": "com.adv.ArcticTale",
+      "app_name": "Arctic Tale GameBoy | Арктическая история",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 22,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.303,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "com.taktikgame.stalker",
+      "app_name": "Stalker Spatial Trap",
+      "company_name": "Taktik Game",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 200000,
+      "rating_avg": 4.45,
+      "rating_votes": 2300,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2979,
+      "developer_similarity": 0.3077,
+      "local": {
+        "package_name": "com.taktikgame.stalker",
+        "name": "Stalker Spatial Trap",
+        "company_name": "Taktik Game",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.murka.arkslots",
+      "app_name": "ARK Casino - Vegas Slots Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.38,
+      "rating_votes": 29,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.2963,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.BlazingPlanetStudio.ChoiceofLifeWildIslands1",
+      "app_name": "Choice of Life: Wild Islands",
+      "company_name": "Blazing Planet Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 928,
+      "rating_avg": 4.79,
+      "rating_votes": 47,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2963,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.wild.panther.hero.city.fight.game",
+      "app_name": "Wild Panther Hero City Fight",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 453,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2909,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.grand.cr",
+      "app_name": "Grand Mobile: РП жизнь и гонки онлайн",
+      "company_name": "Grand Mobile",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000000,
+      "rating_avg": 4.22,
+      "rating_votes": 9609,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.2963,
+      "local": null
+    },
+    {
+      "package_name": "com.cyberevo.rustore",
+      "app_name": "Cyber Evolution: Начало",
+      "company_name": "Black Wind",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 500000,
+      "rating_avg": 4.67,
+      "rating_votes": 14534,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.32,
+      "local": {
+        "package_name": "com.cyberevo.rustore",
+        "name": "Cyber Evolution: Начало",
+        "company_name": "Black Wind",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.gojins.wild.animal.simulator.game",
+      "app_name": "Wild animal simulator game 3D",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.jjewuz.cardwild",
+      "app_name": "Cardwild",
+      "company_name": "Денисов Максим Алексеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 447,
+      "rating_avg": 5,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2857,
+      "developer_similarity": 0.05,
+      "local": null
+    },
+    {
+      "package_name": "com.gcs.crocodile.attack.beach.sim",
+      "app_name": "Wild Crocodile Beach Attack 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 610,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2807,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.BlazingPlanetStudio.ChoiceofLifeSamosbor",
+      "app_name": "Choice of Life: Samosbor",
+      "company_name": "Blazing Planet Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 384,
+      "rating_avg": 4.85,
+      "rating_votes": 18,
+      "price": 9900,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.28,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.lovozero.legendscardarena.alpha",
+      "app_name": "Legends Card Arena",
+      "company_name": "Терентьев Лёня ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.89,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2667,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.arkbattle.io",
+      "app_name": "ARKBRAWL 2D",
+      "company_name": "Толмачев Александр ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 113,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2632,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "com.fawora.seeds",
+      "app_name": "Seeds for minecraft",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 200000,
+      "rating_avg": 3.92,
+      "rating_votes": 380,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2609,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.sprunkigames.squid.game.survival",
+      "app_name": "Squid Game Survival",
+      "company_name": "XBET GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.71,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.2609,
+      "developer_similarity": 0.08,
+      "local": null
+    },
+    {
+      "package_name": "com.vividgames.endlesslake.runner",
+      "app_name": "Endless Lake",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 39,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.2564,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.playsidestudios.monkeyropes",
+      "app_name": "Monkey Ropes",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 888,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2564,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.flying.squirrel.SquirrelSimulatorGame",
+      "app_name": "Wild Squirrel Simulator Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 519,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2545,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.crackedwarriors.wild.grizzly.bear.city.attack",
+      "app_name": "Wild Grizzly Bear City Attack Sim 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 398,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.254,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "air.com.familyGamesStudio.arkeologistDinoAdventure",
+      "app_name": "Arkeologist Adventure",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 159,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.25,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.frigatestudios.war",
+      "app_name": "War Card Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "card",
+          "name": "Карточные"
+        }
+      ],
+      "downloads": 303,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.25,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.smokoko.race",
+      "app_name": "RACE: Rocket Arena Car Extreme",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.4,
+      "rating_votes": 176,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.25,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "com.smokoko.race",
+        "name": "RACE: Rocket Arena Car Extreme",
+        "company_name": "Aptoide",
+        "main_category": "simulator",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      }
+    },
+    {
+      "package_name": "com.turborocketgames.cougarsim",
+      "app_name": "Wild Cougar Sim",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 23,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2381,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.orchidfreegames.jewels.wildwestmania",
+      "app_name": "Wild West Mania",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 33,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2381,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.kingsglory.ts.rustore",
+      "app_name": "Tiles Survive! – Мир плиток",
+      "company_name": "Kingsglory",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 900000,
+      "rating_avg": 4.45,
+      "rating_votes": 5992,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2353,
+      "developer_similarity": 0.24,
+      "local": {
+        "package_name": "com.kingsglory.ts.rustore",
+        "name": "Tiles Survive! – Мир плиток",
+        "company_name": "Kingsglory",
+        "main_category": "strategy",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.crackedwarriors.wild.lion.city.attack",
+      "app_name": "Wild Lion City Attack 3D",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 255,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2353,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.wildworldcraft.ps",
+      "app_name": "Wild World Craft",
+      "company_name": "ARAB ONLINE",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.95,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2326,
+      "developer_similarity": 0.1538,
+      "local": null
+    },
+    {
+      "package_name": "com.bmh.wolf.wild.animal.simulator",
+      "app_name": "Wild Wolf Simulator Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2308,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.yunbu.arkcraft.free",
+      "app_name": "Arkcraft",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 642,
+      "rating_avg": 2.43,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.2286,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.uvostudio.wildrunkratts.wildkrattsadventure.wildkrattsrun",
+      "app_name": "Wild Kratts World Adventure - Running",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 166,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2258,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.dg.wild.hunter.sniper.animal.hunting.games",
+      "app_name": "Wild Hunter Sniper Animal Hunting Games 2026",
+      "company_name": "DECENT GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 274,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2254,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.socialquantum.west3dint",
+      "app_name": "Wild West",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.35,
+      "rating_votes": 12,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2222,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.crackedwarriors.fox.simulator",
+      "app_name": "real 3d wild fox simulator:clan game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1.5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2222,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.Knight.GrandQuest.rustore",
+      "app_name": "Legends Reborn: Последний бой",
+      "company_name": "AceGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 600000,
+      "rating_avg": 4.78,
+      "rating_votes": 8028,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.2182,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.slx.sollux",
+      "app_name": "Solitaire Card & Luxury Design",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "card",
+          "name": "Карточные"
+        }
+      ],
+      "downloads": 87,
+      "rating_avg": 2,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2182,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "amiralpix.game.wild.road",
+      "app_name": "Wild Roads",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 255,
+      "rating_avg": 4,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2162,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.gamecritic.virtual.wild.craft.horse.racing.family.sim.games",
+      "app_name": "Virtual Wild Horse Family Sim",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2143,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.apexgames.wild.hunter.real.hunting.game",
+      "app_name": "Wild Hunter ",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2105,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.julian.wildhunter",
+      "app_name": "Wild Hunter",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2105,
+      "developer_similarity": 0.2727,
+      "local": {
+        "package_name": "com.julian.wildhunter",
+        "name": "Wild Hunter",
+        "company_name": "SingApp",
+        "main_category": "shooter",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      }
+    },
+    {
+      "package_name": "com.SuppGroup.Arcanoid_SuppGroup",
+      "app_name": "Arkanoid Breaker Brick",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 801,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.2041,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "west.cowboy.wild.west.craft.mc.free",
+      "app_name": "Wild West Cowboy Craft",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.2041,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.lgs.wild.flying.cat.care.simulator.game",
+      "app_name": "Flying Wild Cat Care Sim",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.29,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1961,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.unu.friends.card.games",
+      "app_name": "WILD",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1935,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.WwfRoadToWrestlemania",
+      "app_name": "WWF Road to WrestleMania | Путь Рестлера GameBoy",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 51,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1918,
+      "developer_similarity": 0.0606,
+      "local": null
+    },
+    {
+      "package_name": "zombie.survival.craft.z",
+      "app_name": "Last Day on Earth: Survival",
+      "company_name": "Индивидуальный предприниматель Пряхин Андрей Сергеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 900000,
+      "rating_avg": 4.44,
+      "rating_votes": 11015,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.1887,
+      "developer_similarity": 0.029,
+      "local": null
+    },
+    {
+      "package_name": "com.turborocketgames.cheetahsim",
+      "app_name": "Wild Cheetah Sim",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.71,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.186,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.wf.ru.deer.hunter.game",
+      "app_name": "Wild Hunter игра охота : охотничий сезон",
+      "company_name": "WISE FLARE",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.06,
+      "rating_votes": 26,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1846,
+      "developer_similarity": 0.4,
+      "local": {
+        "package_name": "com.wf.ru.deer.hunter.game",
+        "name": "Wild Hunter игра охота : охотничий сезон",
+        "company_name": "WISE FLARE",
+        "main_category": "shooter",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.my.mariobros",
+      "app_name": "Супер Марио Mario",
+      "company_name": "Денди Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 200000,
+      "rating_avg": 4.26,
+      "rating_votes": 395,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.08,
+      "local": {
+        "package_name": "com.my.mariobros",
+        "name": "Супер Марио Mario",
+        "company_name": "Денди Игры",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.com.newcatroid.snowmanadventure.snowmanadventure",
+      "app_name": "Snowman adventure",
+      "company_name": "Snowfall Neko Ark ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "indie",
+          "name": "Инди"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1,
+      "rating_avg": 0,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.3125,
+      "local": null
+    },
+    {
+      "package_name": "com.dg.wild.west.cowboy.horse.survival.shooting.game",
+      "app_name": "Wild West Cowboy Horse Survival Shooting Game 2026",
+      "company_name": "DECENT GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 160,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "solitaire.patience.card.games.klondike.free",
+      "app_name": "Solitaire - Classic Card Games",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.85,
+      "rating_votes": 51,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.ctugames.km2",
+      "app_name": "The Wild Darkness",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.62,
+      "rating_votes": 13,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.mgp.fairy.rival.horse.pony.stable.sim.care.breed.racing.games",
+      "app_name": "Wild Fantasy Heaven Horse Sim",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.77,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1786,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.cg.topspeed.stock.racing",
+      "app_name": "Crazy Street Stock Cars Racing",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "race",
+          "name": "Гоночные"
+        }
+      ],
+      "downloads": 863,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1754,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "ru.vgastream.cards",
+      "app_name": "VGA Card",
+      "company_name": "Ишимцев Максим ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 11,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1714,
+      "developer_similarity": 0.069,
+      "local": null
+    },
+    {
+      "package_name": "com.lertyckhouse.smartphone_mod_mcpe",
+      "app_name": "Смартфон Мод для mcpe",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4,
+      "rating_votes": 41,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "ARK: Ultimate Mobile Edition"
+      ],
+      "name_similarity": 0.1667,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.Wildspace.Wildspacegame",
+      "app_name": "Wild Space",
+      "company_name": "Omniverse Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.72,
+      "rating_votes": 43,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1622,
+      "developer_similarity": 0.2,
+      "local": null
+    },
+    {
+      "package_name": "com.hyperaquapark.game",
+      "app_name": "My Aquapark",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.1579,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.vira.west.cowboy",
+      "app_name": "Wild West Cowboy Shooter",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.33,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1569,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.zenithal.smashofwwecards",
+      "app_name": "Smash of WWE cards",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 84,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.1333,
+      "developer_similarity": 0.1818,
+      "local": null
+    },
+    {
+      "package_name": "com.DeadHead.WildStandZ.Act1",
+      "app_name": "WildStandZ: Акт 1 — Начало",
+      "company_name": "DeadHead",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.3,
+      "rating_votes": 30,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.12,
+      "developer_similarity": 0.3478,
+      "local": null
+    },
+    {
+      "package_name": "com.hero.roadofkings",
+      "app_name": "Путь Короля — Вечная Слава",
+      "company_name": "Bellum Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 500000,
+      "rating_avg": 4.83,
+      "rating_votes": 7606,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.1176,
+      "developer_similarity": 0.0741,
+      "local": null
+    },
+    {
+      "package_name": "com.minecraft.servers",
+      "app_name": "Список серверов для Майнкрафт",
+      "company_name": "SandApps",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.6,
+      "rating_votes": 174,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.1071,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "com.minecraft.monitoring",
+      "app_name": "Мониторинг серверов для Майнкрафт",
+      "company_name": "SandApps",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.74,
+      "rating_votes": 160,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.1,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "com.igroutka",
+      "app_name": "Мини-игры и лучшие аркады - Игроутка",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.36,
+      "rating_votes": 11,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0984,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.arkgame.ft",
+      "app_name": "Fishing Travel",
+      "company_name": "ARK GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.65,
+      "rating_votes": 8230,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.1667,
+      "local": {
+        "package_name": "com.arkgame.ft",
+        "name": "Fishing Travel",
+        "company_name": "ARK GAMES",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.ru.rud3",
+      "app_name": "АФИНА: Кровные сестры",
+      "company_name": "Yijie Tech Co., Ltd",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 800000,
+      "rating_avg": 4.72,
+      "rating_votes": 13478,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.3125,
+      "local": {
+        "package_name": "com.ru.rud3",
+        "name": "АФИНА: Кровные сестры",
+        "company_name": "Yijie Tech Co., Ltd",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.betapress.battleground.playerwar.wargame",
+      "app_name": "Арена решающей битвы",
+      "company_name": "Nawaz Zeeshan ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 26,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.0851,
+      "developer_similarity": 0.1429,
+      "local": null
+    },
+    {
+      "package_name": "com.elebah.arcade",
+      "app_name": "Аркадные Игры: 50+ ретро игр с аркадных автоматов",
+      "company_name": "ИП Стародымов Дмитрий Сергеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.69,
+      "rating_votes": 31,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.0811,
+      "developer_similarity": 0.0435,
+      "local": {
+        "package_name": "com.elebah.arcade",
+        "name": "Аркадные Игры: 50+ ретро игр с аркадных автоматов",
+        "company_name": "ИП Стародымов Дмитрий Сергеевич",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.dawnofa.rus",
+      "app_name": "Наследие ниндзя: Надежда",
+      "company_name": "Miga Game",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.75,
+      "rating_votes": 3234,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.08,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.actraegames.ruf6.ru",
+      "app_name": "Апокалипсис: Убийца Богов",
+      "company_name": "Astrae Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 600000,
+      "rating_avg": 4.65,
+      "rating_votes": 6099,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2963,
+      "local": null
+    },
+    {
+      "package_name": "com.candyroom.clubcraft",
+      "app_name": "Школьная Вечеринка Крафт",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 800000,
+      "rating_avg": 4.55,
+      "rating_votes": 1187,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0784,
+      "developer_similarity": 0.2727,
+      "local": {
+        "package_name": "com.candyroom.clubcraft",
+        "name": "Школьная Вечеринка Крафт",
+        "company_name": "SingApp",
+        "main_category": "adventure",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      }
+    },
+    {
+      "package_name": "com.hdgame.bearheroadventure.rustore",
+      "app_name": "Приключения Медведя-Героя",
+      "company_name": "HDGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 500000,
+      "rating_avg": 3.92,
+      "rating_votes": 2368,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0769,
+      "developer_similarity": 0.1905,
+      "local": {
+        "package_name": "com.hdgame.bearheroadventure.rustore",
+        "name": "Приключения Медведя-Героя",
+        "company_name": "HDGame",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "day.r.z.survival.simulator.game",
+      "app_name": "Выживание в апокалипсис: Day R",
+      "company_name": "tltGames",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 400000,
+      "rating_avg": 4.64,
+      "rating_votes": 7329,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "ARK",
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.0714,
+      "developer_similarity": 0.087,
+      "local": null
+    },
+    {
+      "package_name": "com.danlev.dododex",
+      "app_name": "Dododex",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 3,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK",
+        "ARK Ultimate"
+      ],
+      "name_similarity": 0.0588,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "com.pixelkonn.pixelbag",
+      "app_name": "PixelBag",
+      "company_name": "PixelKonnstructor",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "indie",
+          "name": "Инди"
+        }
+      ],
+      "downloads": 28,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0571,
+      "developer_similarity": 0.3125,
+      "local": null
+    },
+    {
+      "package_name": "com.indie.ysdl.ru.rustore",
+      "app_name": "Город облаков",
+      "company_name": "Dreamstar Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 200000,
+      "rating_avg": 4.39,
+      "rating_votes": 1800,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.05,
+      "developer_similarity": 0.2667,
+      "local": {
+        "package_name": "com.indie.ysdl.ru.rustore",
+        "name": "Город облаков",
+        "company_name": "Dreamstar Games",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.k10rus.rustore",
+      "app_name": "Магическая битва",
+      "company_name": "FancyFun",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.42,
+      "rating_votes": 3589,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.0465,
+      "developer_similarity": 0.087,
+      "local": {
+        "package_name": "com.k10rus.rustore",
+        "name": "Магическая битва",
+        "company_name": "FancyFun",
+        "main_category": "roleplaying",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.wanxin.xjlru.vk",
+      "app_name": "Повелители покемонов",
+      "company_name": "MEOW GAME",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        },
+        {
+          "id": "strategy",
+          "name": "Стратегии"
+        }
+      ],
+      "downloads": 300000,
+      "rating_avg": 4.66,
+      "rating_votes": 7877,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "ARK"
+      ],
+      "name_similarity": 0.0426,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.NikitaRysinStudio.SpiritEcho",
+      "app_name": "Эхо Духов - карточная RPG",
+      "company_name": "Nikita Rysin Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "card",
+          "name": "Карточные"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.9,
+      "rating_votes": 1090,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.04,
+      "developer_similarity": 0.3529,
+      "local": null
+    },
+    {
+      "package_name": "com.fx.Aroka",
+      "app_name": "Арока",
+      "company_name": "fefeworld",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 204,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "ARK: Ultimate Mobile Edition",
+        "ARK"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.jokergame.joker",
+      "app_name": "Джокер",
+      "company_name": "Enberi Software",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        },
+        {
+          "id": "card",
+          "name": "Карточные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.39,
+      "rating_votes": 413,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Studio Wildcard"
+      ],
+      "name_similarity": 0.0,
+      "developer_similarity": 0.3333,
+      "local": null
+    }
+  ]
+}

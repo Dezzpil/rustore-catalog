@@ -1,0 +1,3209 @@
+{
+  "gp": {
+    "app_id": "com.riseuplabs.meenagame2",
+    "title": "Meena Game 2",
+    "developer": "UNICEF Bangladesh",
+    "genre": "Приключения",
+    "installs_text": "5 000 000+",
+    "summary": "Я Мина. Давайте сыграем в авантюрную игру, чтобы бросить вызов всем невзгодам. Теперь я в 3D."
+  },
+  "queries": [
+    "Meena Game 2",
+    "UNICEF Bangladesh",
+    "Meena",
+    "UNICEF"
+  ],
+  "hits": [
+    {
+      "package_name": "com.freegame.allgames",
+      "app_name": "Mini Games",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "utilities",
+          "name": "Утилиты"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.87,
+      "rating_votes": 10,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.6364,
+      "developer_similarity": 0.25,
+      "local": null,
+      "card": {
+        "packageName": "com.freegame.allgames",
+        "appName": "Mini Games",
+        "companyName": "Aptoide",
+        "categories": [
+          "utilities"
+        ],
+        "shortDescription": "Сборник мини-игр — это набор небольших игр, которые можно быстро запустить и закончить.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 20652,
+          "companyName": "Soft-Build International LTD",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.suduck.upgradethegame",
+      "app_name": "Upgrade the game 2",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 162,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.6,
+      "developer_similarity": 0.25,
+      "local": null,
+      "card": {
+        "packageName": "com.suduck.upgradethegame",
+        "appName": "Upgrade the game 2",
+        "companyName": "Aptoide",
+        "categories": [
+          "casual"
+        ],
+        "shortDescription": "Продолжаем игру, чтобы не прерывать процесс.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 27256,
+          "companyName": "Suduck",
+          "source": "Aptoide",
+          "appCoins": false,
+          "displayedSource": "Загружено из Aptoide",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "com.oxothuk.qgame",
+      "app_name": "Q-Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 52,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 24,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.5556,
+      "developer_similarity": 0.3333,
+      "local": null,
+      "card": {
+        "packageName": "com.oxothuk.qgame",
+        "appName": "Q-Game",
+        "companyName": "SingApp",
+        "categories": [
+          "puzzle"
+        ],
+        "shortDescription": "Интересная затягивающая головоломка без рекламы.",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 62065,
+          "companyName": "Khripkov Aleksei",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 1 тыс"
+      }
+    },
+    {
+      "package_name": "net.mountainsheep.minigore2zombies",
+      "app_name": "Minigore 2",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.48,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.5455,
+      "developer_similarity": 0.3333,
+      "local": {
+        "package_name": "net.mountainsheep.minigore2zombies",
+        "name": "Minigore 2",
+        "company_name": "SingApp",
+        "main_category": "action",
+        "is_aggregator": true,
+        "aggregator_source": "APKPure"
+      },
+      "card": {
+        "packageName": "net.mountainsheep.minigore2zombies",
+        "appName": "Minigore 2",
+        "companyName": "SingApp",
+        "categories": [
+          "action",
+          "shooter"
+        ],
+        "shortDescription": "3D-шутер про зомби для Android",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 42308,
+          "companyName": "Mountain Sheep",
+          "source": "APKPure",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.worldgub.gamesmini.worldminigames",
+      "app_name": "GameHive: Offline Games",
+      "company_name": "Bakaz Imad ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.08,
+      "rating_votes": 45,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.5294,
+      "developer_similarity": 0.2963,
+      "local": {
+        "package_name": "com.worldgub.gamesmini.worldminigames",
+        "name": "GameHive: Offline Games",
+        "company_name": "Bakaz Imad ",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      },
+      "card": {
+        "packageName": "com.worldgub.gamesmini.worldminigames",
+        "appName": "GameHive: Offline Games",
+        "companyName": "Bakaz Imad ",
+        "categories": [
+          "casual",
+          "arcade"
+        ],
+        "shortDescription": "Играйте без интернета в более чем 20 увлекательных мини-игр: головоломки, логич",
+        "description": null,
+        "aggregatorInfo": null,
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 100 тыс"
+      }
+    },
+    {
+      "package_name": "com.jmg.the.buddy.battles",
+      "app_name": "Duel Player Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 2,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.5,
+      "developer_similarity": 0.0833,
+      "local": null,
+      "card": {
+        "packageName": "com.jmg.the.buddy.battles",
+        "appName": "Duel Player Game",
+        "companyName": "GoodApp",
+        "categories": [
+          "casual"
+        ],
+        "shortDescription": "Много мини-игр для дуэлей",
+        "description": null,
+        "aggregatorInfo": {
+          "aggregatorAppId": 74137,
+          "companyName": "Just Make Games",
+          "source": "внешнего источника",
+          "appCoins": false,
+          "displayedSource": "Загружено из внешнего источника",
+          "sourceInformerText": "Карточка данного приложения сформирована автоматически в результате получения RuStore поискового запроса от пользователей. Вся информация, содержащаяся в данной карточке приложения, получена из открытых источников. RuStore не несёт ответственности за достоверность и полноту, а также за обновление указанной информации."
+        },
+        "unavailableLocation": false,
+        "roundedDownloadsText": "до 10 тыс"
+      }
+    },
+    {
+      "package_name": "com.sh.fidget.toys.mini.relaxing.antistress.games",
+      "app_name": "Mini Relaxing Game - pop it",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 3.26,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4865,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.zego.mgnhopbeat",
+      "app_name": "Megan Hop",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "music",
+          "name": "Музыкальные"
+        }
+      ],
+      "downloads": 107,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4762,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.dust.mog2",
+      "app_name": "M_O_G the escape 2",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 46,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4667,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "two.player.friends.multiplayer.together.player2",
+      "app_name": "2 Player Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4615,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.razmobi.funkidsracing2",
+      "app_name": "Fun Kids Cars Racing Game 2",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 851,
+      "rating_avg": 4.65,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 33,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4615,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.ndroidapps.gameshub",
+      "app_name": "Games Hub – All Games Offline",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4615,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.jgame.relaxplaygames",
+      "app_name": "Mini Games-Brainrot Fun",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4571,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.onegame.antistress3d.popit2",
+      "app_name": "Relaxing Mini Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 9,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4516,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.philippoop",
+      "app_name": "Fake Call Poop Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 30,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4516,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.sh.twoplayergame.mini.challenge",
+      "app_name": "Two Player Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4444,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.plants.garden.battle",
+      "app_name": "MemeBlox World: Minigames",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 279,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 25,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4444,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.orcas.panthia.island.fairyscapes",
+      "app_name": "Panthia: Magic & Merge Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 757,
+      "rating_avg": 3,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 36,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4444,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.bazuka.mita",
+      "app_name": "FNaM (MiSide)",
+      "company_name": "BAZUKA HOME",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.26,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 3,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4348,
+      "developer_similarity": 0.2857,
+      "local": null
+    },
+    {
+      "package_name": "com.Animms.FNAMRemake",
+      "app_name": "FNAM Remake",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.63,
+      "rating_votes": 17,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4348,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.vgames.meweatall",
+      "app_name": "Mew Nom Nom",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 845,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4348,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.mz.classicludogame",
+      "app_name": "Ludo Champs Game",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 418,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.4286,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.frojo.moy6",
+      "app_name": "Moy 6 the Virtual Pet Game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.12,
+      "rating_votes": 65,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4211,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.aaplabs.jerrybrothers",
+      "app_name": "Talking Mice Bros – Pet Game",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 640,
+      "rating_avg": 1,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4211,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.VendJouStudio.CasualGamesCollection",
+      "app_name": "Casual Game Collection",
+      "company_name": "VendJou",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 16,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 22,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4118,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.ction.playergames",
+      "app_name": "2 3 4 Player Mini Games",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 600000,
+      "rating_avg": 4.45,
+      "rating_votes": 649,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 1,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.25,
+      "local": {
+        "package_name": "com.ction.playergames",
+        "name": "2 3 4 Player Mini Games",
+        "company_name": "Aptoide",
+        "main_category": "casual",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      }
+    },
+    {
+      "package_name": "air.au.com.metro.DumbWaysToDie2",
+      "app_name": "Dumb Ways to Die 2: The Games",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 23,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.EvolveGames.MinesweeperGo",
+      "app_name": "Minesweeper GO - classic mines game",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.67,
+      "rating_votes": 21,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 27,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.sh.tricky.relax.ticktock.mini.challenges.puzzle.games",
+      "app_name": "Tricky Relax Challenge Games",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.27,
+      "rating_votes": 19,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 31,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.4,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.MalyaWka.PartyGamesPALS",
+      "app_name": "Party Games для 2 3 4 игроков",
+      "company_name": "MalyaWka",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "family",
+          "name": "Семейные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.2,
+      "rating_votes": 40,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 8,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3902,
+      "developer_similarity": 0.24,
+      "local": {
+        "package_name": "com.MalyaWka.PartyGamesPALS",
+        "name": "Party Games для 2 3 4 игроков",
+        "company_name": "MalyaWka",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.quantum.antistress.relaxing.mini.games",
+      "app_name": "Mini Relaxing NoWiFi Toys Game",
+      "company_name": "FingerNic",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.05,
+      "rating_votes": 7,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 10,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.381,
+      "developer_similarity": 0.2308,
+      "local": {
+        "package_name": "com.quantum.antistress.relaxing.mini.games",
+        "name": "Mini Relaxing NoWiFi Toys Game",
+        "company_name": "FingerNic",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.antistress.funs.minis.game",
+      "app_name": "Antistress Fun Mini Games",
+      "company_name": "Light High Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.63,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 6,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3784,
+      "developer_similarity": 0.303,
+      "local": null
+    },
+    {
+      "package_name": "com.AmogusCompany.Mems",
+      "app_name": "Mems",
+      "company_name": "Бирюков Кирилл ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 476,
+      "rating_avg": 3.89,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.375,
+      "developer_similarity": 0.0645,
+      "local": null
+    },
+    {
+      "package_name": "com.ru.stickman.minigames.game",
+      "app_name": "Stickman Party 234 MiniGames Offline",
+      "company_name": "Ijaz Umer ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.375,
+      "developer_similarity": 0.1538,
+      "local": null
+    },
+    {
+      "package_name": "com.hfg.Enigmatictales",
+      "app_name": "Escape Room: Enigmatic Tale",
+      "company_name": "HFG Entertainments Private Limited",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.37,
+      "rating_votes": 5,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 34,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3684,
+      "developer_similarity": 0.2745,
+      "local": null
+    },
+    {
+      "package_name": "com.JindoBlu.TwoPlayerGamesChallenge",
+      "app_name": "2 Player games : the Challenge",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.4,
+      "rating_votes": 180,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.35,
+      "developer_similarity": 0.25,
+      "local": {
+        "package_name": "com.JindoBlu.TwoPlayerGamesChallenge",
+        "name": "2 Player games : the Challenge",
+        "company_name": "Aptoide",
+        "main_category": "arcade",
+        "is_aggregator": true,
+        "aggregator_source": "Aptoide"
+      }
+    },
+    {
+      "package_name": "com.snes.MegaMan2",
+      "app_name": "Mega Man II | Мега Мен 2 денди",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 61,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 3,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.35,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.uefa.eurofantasy",
+      "app_name": "UEFA Gaming: Fantasy Football",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 19,
+      "queries": [
+        "UNICEF"
+      ],
+      "name_similarity": 0.35,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.eraofsepia.ru",
+      "app_name": "Era of Sepia",
+      "company_name": "Wayline Game",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.87,
+      "rating_votes": 109,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 15,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3333,
+      "developer_similarity": 0.3448,
+      "local": null
+    },
+    {
+      "package_name": "com.zoertnoe.fnam2",
+      "app_name": "Five Night At MGE 2",
+      "company_name": "ZoertNoe",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3226,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "com.stress.asmr.game.honor",
+      "app_name": "Stress Tap Ease: ASMR Games",
+      "company_name": "BIG BEAR GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.61,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.3158,
+      "developer_similarity": 0.5161,
+      "local": null
+    },
+    {
+      "package_name": "com.game.space.shooter2",
+      "app_name": "Space shooter – Galaxy attack",
+      "company_name": "CTC TECHNOLOGY LIMITED",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 200000,
+      "rating_avg": 4.49,
+      "rating_votes": 997,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 13,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.3077,
+      "developer_similarity": 0.2051,
+      "local": {
+        "package_name": "com.game.space.shooter2",
+        "name": "Space shooter – Galaxy attack",
+        "company_name": "CTC TECHNOLOGY LIMITED",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.adv.GameAndWatchGallery4",
+      "app_name": "Game & Watch: Аркады GBA",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 143,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.303,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.MegamanZero",
+      "app_name": "Mega Man Zero | Мега мен Зеро (денди/GameBoy)",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 28,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.3019,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.callbreak.online.cardgame.hazari.tass",
+      "app_name": "Call Break Taas ",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 26,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.2963,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.antistress.fidget.games.huawei",
+      "app_name": "Игры На Двоих: 1234 Player Mini Games",
+      "company_name": "Fruit-Born Game",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 6,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.2917,
+      "developer_similarity": 0.375,
+      "local": {
+        "package_name": "com.antistress.fidget.games.huawei",
+        "name": "Игры На Двоих: 1234 Player Mini Games",
+        "company_name": "Fruit-Born Game",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.starper.MegaManTheSequelWarsEpisodeRed",
+      "app_name": "Mega Man Sequel Wars Red | Мега Мен Сега",
+      "company_name": "Игры Сега Старпер",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 77,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.28,
+      "developer_similarity": 0.0588,
+      "local": null
+    },
+    {
+      "package_name": "com.and.brawlen.ru",
+      "app_name": "Mini Heroes: Magic Throne",
+      "company_name": "MAX GAME PTE. LTD.",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "rolePlaying",
+          "name": "Ролевые"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.31,
+      "rating_votes": 205,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.2778,
+      "developer_similarity": 0.2424,
+      "local": null
+    },
+    {
+      "package_name": "com.chocolatestudio.Minesweeper",
+      "app_name": "Сапёр (Minesweeper)",
+      "company_name": "Дмитрий Козлаков Павлович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 286,
+      "rating_avg": 4.5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.2759,
+      "developer_similarity": 0.0476,
+      "local": null
+    },
+    {
+      "package_name": "com.adv.MegamanZero2",
+      "app_name": "Mega Man Zero 2 Возрождение героя (денди/GameBoy)",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 28,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 11,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.2712,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.starper.MegamanTheWilyWars",
+      "app_name": "Mega Man The Wily Wars | Мега Мен Уили Сега",
+      "company_name": "Игры Сега Старпер",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 64,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.2642,
+      "developer_similarity": 0.0588,
+      "local": null
+    },
+    {
+      "package_name": "com.twoplayergame.stickman.tictactoe.ru",
+      "app_name": "Party Mania",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 768,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.2609,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "games.joker.okeyclub",
+      "app_name": "Drop Bonanza",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casino",
+          "name": "Казино"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.62,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.25,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.herocraft.game.alphanova.head.strike",
+      "app_name": "Street Football Premium－1 НА 1 Мини Футбол",
+      "company_name": "HeroCraft",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 88,
+      "rating_avg": 3,
+      "rating_votes": 2,
+      "price": 19900,
+      "search_page": 1,
+      "search_position": 36,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.2222,
+      "developer_similarity": 0.1538,
+      "local": null
+    },
+    {
+      "package_name": "com.alignit.sixteenbead",
+      "app_name": "Bead 16 - Sholo Guti, Bead 12 (Bara Tehni) Online",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 86,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.2143,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.taptaptales.dinoranch",
+      "app_name": "Dino Ranch Yee Haw!",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 170,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 32,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.2,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.breyman.animatronicnighttwo",
+      "app_name": "Animatronic Night two forest custom joy",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 836,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 29,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1961,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "air.com.starodymov.minigames2",
+      "app_name": "Мини игры детские 2",
+      "company_name": "ИП Стародымов Дмитрий Сергеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 17,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 1100,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1935,
+      "developer_similarity": 0.0417,
+      "local": null
+    },
+    {
+      "package_name": "com.GameSoft.DDv2",
+      "app_name": "Mини игры",
+      "company_name": "Еланцев Михаил Владимирович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "indie",
+          "name": "Инди"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.33,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 31,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1905,
+      "developer_similarity": 0.0455,
+      "local": null
+    },
+    {
+      "package_name": "com.AppnometryGames.BullFight",
+      "app_name": "Bull Fight",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 153,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.1818,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.snes.SonicBlastMan2",
+      "app_name": "Sonic Blast Man II | Соник Бласт Мэн 2 на Денди",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 54,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 21,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1754,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.snes.SonicBlastMan",
+      "app_name": "Sonic Blast Man | Соник Бласт Мен Денди",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 118,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 35,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1633,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.MIKMOK.CaseSimulator",
+      "app_name": "Кейс Симулятор Стандофф 2",
+      "company_name": "MIKMOK",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 100000,
+      "rating_avg": 4.83,
+      "rating_votes": 4618,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 13,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1622,
+      "developer_similarity": 0.087,
+      "local": null
+    },
+    {
+      "package_name": "com.Mishko.MineMiniGames",
+      "app_name": "Майн: Мини-Игры",
+      "company_name": "UnixGames",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.33,
+      "rating_votes": 9,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1538,
+      "developer_similarity": 0.4615,
+      "local": null
+    },
+    {
+      "package_name": "com.tap.mini.games.challenge",
+      "app_name": "Tappy: Мини-игры и челленджи",
+      "company_name": "BIG BEAR GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 376,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 34,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1538,
+      "developer_similarity": 0.5161,
+      "local": null
+    },
+    {
+      "package_name": "com.emily.pranker",
+      "app_name": "Стик Мен- Пранкер",
+      "company_name": "Sagatelian Ashkhen ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.2,
+      "rating_votes": 8,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 2,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1429,
+      "developer_similarity": 0.3429,
+      "local": null
+    },
+    {
+      "package_name": "com.ud.two.player.mini.games.challenge",
+      "app_name": "Мини-игры на двоих 2 3 4 игрока",
+      "company_name": "UGA DOOGA LLC",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "board",
+          "name": "Настольные игры"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.3,
+      "rating_votes": 15,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 14,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1395,
+      "developer_similarity": 0.1333,
+      "local": {
+        "package_name": "com.ud.two.player.mini.games.challenge",
+        "name": "Мини-игры на двоих 2 3 4 игрока",
+        "company_name": "UGA DOOGA LLC",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.zoertnoe.fnam",
+      "app_name": "Five Night At MGE",
+      "company_name": "ZoertNoe",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.99,
+      "rating_votes": 57,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 25,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1379,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "air.com.starodymov.mgchildren",
+      "app_name": "Мини игры детские",
+      "company_name": "ИП Стародымов Дмитрий Сергеевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 36,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 3000,
+      "search_page": 2,
+      "search_position": 10,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1379,
+      "developer_similarity": 0.0417,
+      "local": null
+    },
+    {
+      "package_name": "ru.lisologika.minefield",
+      "app_name": "ЛисоЛогика: Поле мин",
+      "company_name": "2DStyle",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 0,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 16,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.129,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "ru.sapernik.game",
+      "app_name": "Сапёр: найди все мины",
+      "company_name": "Vulpeszer",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 7,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 21,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.125,
+      "developer_similarity": 0.3077,
+      "local": null
+    },
+    {
+      "package_name": "com.joyjourney.PianoWhiteLittle",
+      "app_name": "Мини-игры на пианино",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "music",
+          "name": "Музыкальные"
+        }
+      ],
+      "downloads": 508,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 27,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.125,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "ru.qr0htin.minigames",
+      "app_name": "Мини-игры: 2048, Змейка, Тетрис и другие",
+      "company_name": "Курохтин Сергей Юрьевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 21,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 29,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1224,
+      "developer_similarity": 0.05,
+      "local": null
+    },
+    {
+      "package_name": "com.hg.minifun.puzzlechallenge.game",
+      "app_name": "Офлайн-центр: Мини-игры",
+      "company_name": "Ghafoor Hamza ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 2.44,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 23,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1176,
+      "developer_similarity": 0.2667,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.toptap5",
+      "app_name": "Мини-Игры Против Тян 18+",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 590,
+      "rating_avg": 3.88,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1143,
+      "developer_similarity": 0.0,
+      "local": null
+    },
+    {
+      "package_name": "com.aistudio.igrynadvoih.fkvmpx",
+      "app_name": "Игры на Двоих: Мини Баттл",
+      "company_name": "Gfff Tyy ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 888,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 35,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1111,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.toptap6",
+      "app_name": "Мини-Игры Для Взрослых 18+",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.42,
+      "rating_votes": 11,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 22,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.1081,
+      "developer_similarity": 0.0,
+      "local": {
+        "package_name": "com.PPOO.toptap6",
+        "name": "Мини-Игры Для Взрослых 18+",
+        "company_name": "PPOO",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.hdgame.bearheroadventure.rustore",
+      "app_name": "Приключения Медведя-Героя",
+      "company_name": "HDGame",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 500000,
+      "rating_avg": 3.92,
+      "rating_votes": 2368,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1081,
+      "developer_similarity": 0.087,
+      "local": {
+        "package_name": "com.hdgame.bearheroadventure.rustore",
+        "name": "Приключения Медведя-Героя",
+        "company_name": "HDGame",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.DEVll.MegaMan5DandyStarper",
+      "app_name": "Мега Мен 5 — битва на денди",
+      "company_name": "Денди Старпер Игры",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 156,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 11,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1081,
+      "developer_similarity": 0.0571,
+      "local": null
+    },
+    {
+      "package_name": "com.axgs.deadroomrebirth",
+      "app_name": "Deadroom 2: сложная оффлайн игра без интернета",
+      "company_name": "Антипов Дмитрий Олегович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.34,
+      "rating_votes": 23,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 7,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.0488,
+      "local": {
+        "package_name": "com.axgs.deadroomrebirth",
+        "name": "Deadroom 2: сложная оффлайн игра без интернета",
+        "company_name": "Антипов Дмитрий Олегович",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.Seryi62.StickmanFall",
+      "app_name": "Падение Черного Стика мена",
+      "company_name": "Фурсова Елена ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 31,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 4,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.0667,
+      "local": null
+    },
+    {
+      "package_name": "com.joy.minirelaxing.rustore",
+      "app_name": "Мини-игра для расслабления",
+      "company_name": "Yu Tom ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.09,
+      "rating_votes": 15,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 32,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.1739,
+      "local": {
+        "package_name": "com.joy.minirelaxing.rustore",
+        "name": "Мини-игра для расслабления",
+        "company_name": "Yu Tom ",
+        "main_category": "casual",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.DepGet.ObbyMiniGames",
+      "app_name": "Обби: Мини игры против 1000",
+      "company_name": "UnixGames",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "action",
+          "name": "Экшен"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.75,
+      "rating_votes": 4,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.4615,
+      "local": null
+    },
+    {
+      "package_name": "com.kbpro.kid.e.cats.toddler.games",
+      "app_name": "Три Кота: Мини-игры Малышей",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.57,
+      "rating_votes": 17,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1053,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.Awareland.Faculty",
+      "app_name": "Faculty: коллекция мини-игр от сердца для мозга",
+      "company_name": "Долан Денис Анатольевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 482,
+      "rating_avg": 5,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 20,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1034,
+      "developer_similarity": 0.05,
+      "local": null
+    },
+    {
+      "package_name": "rus.igri.na.dvoih.games2027.bez.interneta",
+      "app_name": "Игры на двоих - без интернета",
+      "company_name": "Приложения на русском языке",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "boardAndCard",
+          "name": "Настольные и карточные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 4.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.1026,
+      "developer_similarity": 0.0455,
+      "local": {
+        "package_name": "rus.igri.na.dvoih.games2027.bez.interneta",
+        "name": "Игры на двоих - без интернета",
+        "company_name": "Приложения на русском языке",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.zipdrama.blockypop",
+      "app_name": "BlockyPOP: Оффлайн Мини-Игры",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.71,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 17,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1026,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.mini.game.relaxing.toys.honor",
+      "app_name": "Мини Поп Ит Игры Антистресс",
+      "company_name": "BIG BEAR GAMES",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.94,
+      "rating_votes": 16,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 30,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1026,
+      "developer_similarity": 0.5161,
+      "local": {
+        "package_name": "com.mini.game.relaxing.toys.honor",
+        "name": "Мини Поп Ит Игры Антистресс",
+        "company_name": "BIG BEAR GAMES",
+        "main_category": "children",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.WebEmpire.ObbyOnlneMinigames",
+      "app_name": "Обби Режимы! Онлайн Мини-Игры",
+      "company_name": "Shukret Made",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.67,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 8,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1,
+      "developer_similarity": 0.4138,
+      "local": null
+    },
+    {
+      "package_name": "com.lumago.cyberpunkminigame.rustore",
+      "app_name": "Киберпанк: Коллекция мини-игр",
+      "company_name": "Lumago",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 25,
+      "rating_avg": 5,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.1,
+      "developer_similarity": 0.2609,
+      "local": null
+    },
+    {
+      "package_name": "com.aistudio.twoplayerminibattle.mngame",
+      "app_name": "2 Игрока: Мини-игры Офлайн 1v1",
+      "company_name": "Gfff Tyy ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 443,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 12,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.16,
+      "local": null
+    },
+    {
+      "package_name": "jp.coffeebreakin.app.minifarm",
+      "app_name": "Мини-мини ферма: жизнь фермера",
+      "company_name": "GoodApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.0833,
+      "local": null
+    },
+    {
+      "package_name": "com.antistress.pop.ru",
+      "app_name": "Мини-расслабляющая игра– Попит",
+      "company_name": "Shenzhen Chiying Network Technology Co., Ltd",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.92,
+      "rating_votes": 25,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 5,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2034,
+      "local": {
+        "package_name": "com.antistress.pop.ru",
+        "name": "Мини-расслабляющая игра– Попит",
+        "company_name": "Shenzhen Chiying Network Technology Co., Ltd",
+        "main_category": "arcade",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.Udeck.Match3Sky",
+      "app_name": "Небесный скайд три в ряд мини!",
+      "company_name": "Udeck",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 601,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0976,
+      "developer_similarity": 0.2727,
+      "local": null
+    },
+    {
+      "package_name": "uz.minigames.app",
+      "app_name": "Мини игры",
+      "company_name": "Primov Faruh ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 84,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 12,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.0952,
+      "developer_similarity": 0.1379,
+      "local": null
+    },
+    {
+      "package_name": "com.starper.TheDeathAndReturnOfSuperman",
+      "app_name": "Смерть и возвращение: Супер Мен",
+      "company_name": "Игры Сега Старпер",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 290,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 17,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0952,
+      "developer_similarity": 0.0588,
+      "local": null
+    },
+    {
+      "package_name": "com.gamemini.gameonline",
+      "app_name": "Игры бесплатно мини-игры онлайн",
+      "company_name": "Игры Игры ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 651,
+      "rating_avg": 4.9,
+      "rating_votes": 70,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 9,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.093,
+      "developer_similarity": 0.0769,
+      "local": null
+    },
+    {
+      "package_name": "ru.nikita.mines.puzzle",
+      "app_name": "Мины: Найди",
+      "company_name": "Бондаренко Никита ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 7,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 5,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.0588,
+      "local": null
+    },
+    {
+      "package_name": "com.fx.Minifarm",
+      "app_name": "Мини-ферма",
+      "company_name": "fefeworld",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 3.29,
+      "rating_votes": 14,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 4,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.3077,
+      "local": null
+    },
+    {
+      "package_name": "com.ulkaden.golf",
+      "app_name": "Мини Гольф",
+      "company_name": "Алексей Таранов",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 2,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 26,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.0625,
+      "local": null
+    },
+    {
+      "package_name": "com.DefaultCompany.Golf",
+      "app_name": "Мини-гольф",
+      "company_name": "Соколов Максим Николаевич",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 437,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 28,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0909,
+      "developer_similarity": 0.0476,
+      "local": null
+    },
+    {
+      "package_name": "com.rageongames.fnacr",
+      "app_name": "Five Nights at Candy's Remastered",
+      "company_name": "Юрченко Ярослав Александрович",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.32,
+      "rating_votes": 61,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 14,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.0889,
+      "developer_similarity": 0.0435,
+      "local": {
+        "package_name": "com.rageongames.fnacr",
+        "name": "Five Nights at Candy's Remastered",
+        "company_name": "Юрченко Ярослав Александрович",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.andreydavuletchio",
+      "app_name": "Какой та крутой шутер про миньонав",
+      "company_name": "Dav Andrey ",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "action",
+          "name": "Экшен"
+        },
+        {
+          "id": "shooter",
+          "name": "Шутеры"
+        }
+      ],
+      "downloads": 226,
+      "rating_avg": 5,
+      "rating_votes": 1,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 26,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.087,
+      "developer_similarity": 0.3704,
+      "local": null
+    },
+    {
+      "package_name": "com.igroutka",
+      "app_name": "Мини-игры и лучшие аркады - Игроутка",
+      "company_name": "SingApp",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 3.36,
+      "rating_votes": 11,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 1,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.087,
+      "developer_similarity": 0.3333,
+      "local": null
+    },
+    {
+      "package_name": "com.goodeyks.footballgame",
+      "app_name": "Мини-Футбол",
+      "company_name": "MxM",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "sports",
+          "name": "Спортивные"
+        }
+      ],
+      "downloads": 311,
+      "rating_avg": 0,
+      "rating_votes": 2,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 16,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.087,
+      "developer_similarity": 0.0,
+      "local": null
+    },
+    {
+      "package_name": "com.PPOO.game8vip",
+      "app_name": "Сражения Против Девушек 18+ Мини-игры",
+      "company_name": "PPOO",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        },
+        {
+          "id": "arcade",
+          "name": "Аркады"
+        }
+      ],
+      "downloads": 2,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 9900,
+      "search_page": 2,
+      "search_position": 18,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.0,
+      "local": null
+    },
+    {
+      "package_name": "com.arpaplus.horror.house.escape",
+      "app_name": "Дом Ужасов: Квест Побег и Хоррор Игры",
+      "company_name": "ARPAPLUS",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.51,
+      "rating_votes": 133,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 19,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.0833,
+      "developer_similarity": 0.16,
+      "local": {
+        "package_name": "com.arpaplus.horror.house.escape",
+        "name": "Дом Ужасов: Квест Побег и Хоррор Игры",
+        "company_name": "ARPAPLUS",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.AppnometryGames.TrafficControl",
+      "app_name": "Traffic Control",
+      "company_name": "Aptoide",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 178,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 28,
+      "queries": [
+        "UNICEF Bangladesh"
+      ],
+      "name_similarity": 0.0741,
+      "developer_similarity": 0.25,
+      "local": null
+    },
+    {
+      "package_name": "com.smartgrow.drawingandcoloring",
+      "app_name": "Kidify: Живые Раскраски и Мини Игры для Детей",
+      "company_name": "Kidify",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 3,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 18,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0714,
+      "developer_similarity": 0.1739,
+      "local": null
+    },
+    {
+      "package_name": "com.gamebee.ru.partygames",
+      "app_name": "Вечеринка для 4 игроков: Семейные мини-игры 3D",
+      "company_name": "Gamebee Studio",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "simulator",
+          "name": "Симуляторы"
+        }
+      ],
+      "downloads": 218,
+      "rating_avg": 0,
+      "rating_votes": 0,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 7,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0702,
+      "developer_similarity": 0.129,
+      "local": null
+    },
+    {
+      "package_name": "com.mediatelekim.MishkiTrueFriend",
+      "app_name": "Ми-ми-мишки: Друг тамагочи и мини игры для детей",
+      "company_name": "Медиа-Телеком",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "adventure",
+          "name": "Приключения"
+        },
+        {
+          "id": "children",
+          "name": "Детские"
+        }
+      ],
+      "downloads": 10000,
+      "rating_avg": 4.81,
+      "rating_votes": 289,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 24,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0678,
+      "developer_similarity": 0.0667,
+      "local": {
+        "package_name": "com.mediatelekim.MishkiTrueFriend",
+        "name": "Ми-ми-мишки: Друг тамагочи и мини игры для детей",
+        "company_name": "Медиа-Телеком",
+        "main_category": "adventure",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.elebah.hamstercandlespuzzle",
+      "app_name": "Хамстер Комбат: Мини игра пазл (тренировка хомяка)",
+      "company_name": "NorthWest Games",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        },
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 960,
+      "rating_avg": 3.17,
+      "rating_votes": 6,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 33,
+      "queries": [
+        "Meena"
+      ],
+      "name_similarity": 0.0678,
+      "developer_similarity": 0.1875,
+      "local": null
+    },
+    {
+      "package_name": "online.playarena.logico",
+      "app_name": "Игры без интернета — интересные головоломки офлайн",
+      "company_name": "Playarena Online",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "puzzle",
+          "name": "Головоломки"
+        }
+      ],
+      "downloads": 400000,
+      "rating_avg": 4.44,
+      "rating_votes": 2146,
+      "price": 0,
+      "search_page": 2,
+      "search_position": 15,
+      "queries": [
+        "Meena Game 2"
+      ],
+      "name_similarity": 0.0667,
+      "developer_similarity": 0.1818,
+      "local": {
+        "package_name": "online.playarena.logico",
+        "name": "Игры без интернета — интересные головоломки офлайн",
+        "company_name": "Playarena Online",
+        "main_category": "puzzle",
+        "is_aggregator": false,
+        "aggregator_source": null
+      }
+    },
+    {
+      "package_name": "com.liv.mini.games.game.two.players.duel",
+      "app_name": "Игра на двоих, мини игры для двоих на одном экране",
+      "company_name": "vanc4a",
+      "app_type": "GAMES",
+      "categories": [
+        {
+          "id": "casual",
+          "name": "Казуальные"
+        }
+      ],
+      "downloads": 1000,
+      "rating_avg": 5,
+      "rating_votes": 25,
+      "price": 0,
+      "search_page": 1,
+      "search_position": 20,
+      "queries": [
+        "Meena Game 2",
+        "Meena"
+      ],
+      "name_similarity": 0.0656,
+      "developer_similarity": 0.2609,
+      "local": null
+    }
+  ]
+}

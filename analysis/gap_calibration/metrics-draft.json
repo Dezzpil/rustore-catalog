@@ -1,0 +1,131 @@
+{
+  "pairs_total": 260,
+  "pairs_labeled": 260,
+  "pairs_unlabeled": [],
+  "proposals": {
+    "count": 161,
+    "correct": 33,
+    "precision": 0.205,
+    "by_case": {
+      "aggregator_card": {
+        "proposed": 24,
+        "correct": 24
+      },
+      "thematic_only": {
+        "proposed": 31,
+        "correct": 0
+      },
+      "same_title_different_game": {
+        "proposed": 97,
+        "correct": 0
+      },
+      "same_package_other_title": {
+        "proposed": 5,
+        "correct": 5
+      },
+      "same_package_two_stores": {
+        "proposed": 2,
+        "correct": 2
+      },
+      "other_regional_build": {
+        "proposed": 2,
+        "correct": 2
+      }
+    },
+    "by_relation": {
+      "same_package": {
+        "proposed": 31,
+        "correct": 31
+      },
+      "possible_match": {
+        "proposed": 130,
+        "correct": 2
+      }
+    }
+  },
+  "coverage": {
+    "cases": {
+      "same_package_two_stores": 2,
+      "same_package_other_title": 5,
+      "same_title_different_game": 119,
+      "other_regional_build": 2,
+      "aggregator_card": 24,
+      "several_matches": 0,
+      "thematic_only": 108,
+      "in_rustore_not_local": 0,
+      "manual_known_analog": 0
+    },
+    "traits": {
+      "агрегаторная карточка": 109,
+      "есть в RuStore, нет в локальной БД": 194,
+      "недоступно в регионе": 0
+    }
+  },
+  "several_matches": {
+    "candidates_with_several_proposals": 22,
+    "max_proposals": 22,
+    "with_two_or_more_true_matches": 0,
+    "ids": [
+      "r3:coloring.color.number.happy.paint.art.drawing.puzzle",
+      "r3:com.Shooter.ModernWarfront",
+      "r3:com.axlebolt.standoff2",
+      "r3:com.byv.TheArchers2",
+      "r3:com.imangi.templerun2",
+      "r3:com.kumobius.android.walljumper",
+      "r3:com.mgif.ball.v",
+      "r3:com.nintendo.zara",
+      "r3:com.robtopx.geometryjump",
+      "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+      "r4:com.Garawell.BridgeRace",
+      "r4:com.cdg.tictactoe",
+      "r4:com.coreupapps.azbulsoz",
+      "r4:com.fugo.wow",
+      "r4:com.fugo.wowsolitaire",
+      "r4:com.fugo.wowzen",
+      "r4:com.homagames.studio.allinhole",
+      "r4:com.openmygame.magicwordsearch",
+      "r4:com.outfit7.mytalkingtomfriends",
+      "r4:de.lotum.whatsinthefoto.us",
+      "r4:easy.sudoku.puzzle.solver.free",
+      "r4:logos.quiz.companies.game"
+    ]
+  },
+  "not_found_recheck": {
+    "candidates": 10,
+    "confirmed_not_found": 9,
+    "disputed": [
+      "com.studiowildcard.arkuse"
+    ]
+  },
+  "auto_rejected": {
+    "count": 98,
+    "wrongly_rejected": []
+  },
+  "manual_same_game": {
+    "count": 0,
+    "not_proposed": 0,
+    "not_proposed_but_in_results": 0,
+    "miss_ids": []
+  },
+  "analogs": {
+    "count": 8,
+    "surfaced_by_search": 4,
+    "recall": 0.5,
+    "missed": [
+      "com.studiowildcard.arkuse → zombie.survival.craft.z",
+      "com.studiowildcard.arkuse → survival.sandbox.raft.game",
+      "com.riseuplabs.meenagame2 → ru.publishing1c.umhrum.educational.games.kid",
+      "com.riseuplabs.meenagame2 → ru.projectfirst.leo.world.rs"
+    ],
+    "unmeasured": "классификация «прямой аналог» не калибруется: таксономия механик пуста"
+  },
+  "needs_human": {
+    "count": 1,
+    "share": 0.0038
+  },
+  "not_measured": [
+    "точность на всём рынке: выборка — начало жанровых страниц Google Play, 8 жанров",
+    "классификация аналогов: в таксономии механик 0 тегов",
+    "малый набор: ноль ошибок на нём не гарантирует ноль ошибок на рынке"
+  ]
+}

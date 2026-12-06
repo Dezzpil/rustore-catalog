@@ -1,0 +1,66 @@
+{
+  "started_at": "2026-12-06T11:54:44.579903+00:00",
+  "read_only": true,
+  "files": {
+    "games.csv": {
+      "sha256": "36a837f46be834a40a1096243592477dcabe8e55cd8490089ef71e72057e7f49",
+      "bytes": 41404606
+    },
+    "categories.csv": {
+      "sha256": "62d04c66593dced650cbae4a5365b83e5983b2f71922f66d2fdefd06c48d5539",
+      "bytes": 2780
+    },
+    "tags.csv": {
+      "sha256": "fd9f79a776c05feffce093d1982b15dd4cf04b009a4ce9708f967a393ef0dd6f",
+      "bytes": 3368
+    },
+    "game_categories.csv": {
+      "sha256": "163ed71dba7453254b04b5a8f4567e78861db356f3ae9997e55f0fa2588e23a6",
+      "bytes": 597645
+    },
+    "game_tags.csv": {
+      "sha256": "a8387f13ac5127d8bfd31a6e220f811bec510402d9edb74b62d90d8cea0612a2",
+      "bytes": 1068331
+    },
+    "crawl_runs.csv": {
+      "sha256": "bb67c0ca64fe31192f8883e61b99a3c0eec6c0fcb836717787ae8b3d7343debc",
+      "bytes": 1536
+    },
+    "category_rankings.csv": {
+      "sha256": "6d342b666bff7e0f65bc674df95ac37665258051f1db0d39d046d75c1cbf5f06",
+      "bytes": 489627
+    },
+    "game_snapshots.csv": {
+      "sha256": "bfd1c1932d55cff6a102eb7d23458d8de5f3ffe8063ce1cb54a3a5d6e5c07324",
+      "bytes": 1557686
+    },
+    "analysis_counts.csv": {
+      "sha256": "9decb86b49935c2b6c2346615abeab34866a9b9f97a64138ae70afae2871224d",
+      "bytes": 80
+    },
+    "markings_objects.json": {
+      "sha256": "3f0f939297e5a064572d5c3ed49c76e7c6186a7d42edf36e8bc5f3d730d14600",
+      "bytes": 51786
+    }
+  },
+  "row_counts": {
+    "games.csv": 10664,
+    "categories.csv": 23,
+    "tags.csv": 116,
+    "game_categories.csv": 17203,
+    "game_tags.csv": 34817,
+    "crawl_runs.csv": 8,
+    "category_rankings.csv": 12096,
+    "game_snapshots.csv": 15151,
+    "analysis_counts.csv": 1,
+    "markings_objects.json": 41
+  },
+  "counts_before": {
+    "games": 10664,
+    "gap_candidates": 767,
+    "gap_links": 197,
+    "analysis_drafts": 705,
+    "crawl_runs": 8
+  },
+  "finished_at": "2026-12-06T11:54:46.496008+00:00"
+}

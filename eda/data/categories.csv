@@ -1,0 +1,24 @@
+id,source_id,name,icon_url,total_games,updated_at
+action,action,Экшен,https://static.rustore.ru/icon/games/action.svg,,2026-12-05 23:03:45.390571+00:00
+adventure,adventure,Приключения,https://static.rustore.ru/icon/games/adventure.svg,4428,2026-12-05 23:12:03.997013+00:00
+ar,ar,Игры с AR,https://static.rustore.ru/icon/games/ar.svg,,2026-12-05 23:03:45.390571+00:00
+arcade,arcade,Аркады,https://static.rustore.ru/icon/games/arcade.svg,9671,2026-12-05 23:12:02.565738+00:00
+board,board,Настольные игры,https://static.rustore.ru/icon/games/board.svg,,2026-12-05 23:03:45.390571+00:00
+boardandcard,boardAndCard,Настольные и карточные,https://static.rustore.ru/icon/games/BoardAndCard.svg,,2026-12-05 23:03:45.390571+00:00
+card,card,Карточные,https://static.rustore.ru/icon/games/card.svg,,2026-12-05 23:03:45.390571+00:00
+casino,casino,Казино,https://static.rustore.ru/icon/games/casino.svg,,2026-12-05 23:03:45.390571+00:00
+casual,casual,Казуальные,https://static.rustore.ru/icon/games/casual.svg,14396,2026-12-05 23:12:05.802166+00:00
+children,children,Детские,https://static.rustore.ru/icon/games/children.svg,,2026-12-05 23:03:45.390571+00:00
+family,family,Семейные,https://static.rustore.ru/icon/games/family.svg,,2026-12-05 23:03:45.390571+00:00
+indie,indie,Инди,https://static.rustore.ru/icon/games/indie.svg,,2026-12-05 23:03:45.390571+00:00
+music,music,Музыкальные,https://static.rustore.ru/icon/games/music.svg,,2026-12-05 23:03:45.390571+00:00
+puzzle,puzzle,Головоломки,https://static.rustore.ru/icon/games/puzzle.svg,15049,2026-12-05 23:11:59.332447+00:00
+quiz,quiz,Викторины,https://static.rustore.ru/icon/games/quiz.svg,2027,2026-12-05 23:12:10.388390+00:00
+race,race,Гоночные,https://static.rustore.ru/icon/games/race.svg,2698,2026-12-05 23:12:07.363896+00:00
+roleplaying,rolePlaying,Ролевые,https://static.rustore.ru/icon/games/rolePlaying.svg,,2026-12-05 23:03:45.390571+00:00
+shooter,shooter,Шутеры,https://static.rustore.ru/icon/games/shooter.svg,1857,2026-12-05 23:12:00.937928+00:00
+simulator,simulator,Симуляторы,https://static.rustore.ru/icon/games/simulator.svg,,2026-12-05 23:03:45.390571+00:00
+sports,sports,Спортивные,https://static.rustore.ru/icon/games/sports.svg,,2026-12-05 23:03:45.390571+00:00
+strategy,strategy,Стратегии,https://static.rustore.ru/icon/games/strategy.svg,,2026-12-05 23:03:45.390571+00:00
+utilities,utilities,Утилиты,https://static.rustore.ru/icon/games/utilities.svg,,2026-12-05 23:03:45.390571+00:00
+word,word,Словесные,https://static.rustore.ru/icon/games/word.svg,1634,2026-12-05 23:12:08.670831+00:00

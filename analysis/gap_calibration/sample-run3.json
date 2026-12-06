@@ -1,0 +1,32 @@
+{
+  "run_id": 3,
+  "with_cards": 200,
+  "size": 25,
+  "app_ids": [
+    "com.axlebolt.standoff2",
+    "com.gamedevltd.modernstrike",
+    "com.Shooter.ModernWarfront",
+    "com.bountyofone.premium.mobile.gp",
+    "com.kumobius.android.walljumper",
+    "com.sybogames.subway.surfers.game",
+    "com.imangi.templerun2",
+    "com.fungames.battletanksbeta",
+    "com.nintendo.zara",
+    "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+    "com.riseuplabs.meenagame2",
+    "com.mgif.ball.v",
+    "com.eg.horrortale",
+    "com.studiowildcard.arkuse",
+    "com.LinkedSquad.SchoolBoyRunaway",
+    "fall.stars.race",
+    "com.matryoshka.royal.cooking.kitchen.madness",
+    "com.robtopx.geometryjump",
+    "com.playcreek.DeathWorm_Free",
+    "com.pocketchamps.game",
+    "com.byv.TheArchers2",
+    "com.bigcake.android.mahjongmatch",
+    "com.chessimprovement.chessis",
+    "coloring.color.number.happy.paint.art.drawing.puzzle",
+    "onet.tile.match.puzzle.android"
+  ]
+}

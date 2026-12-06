@@ -1,0 +1,215 @@
+{
+  "format_version": 1,
+  "metadata": {
+    "as_of": "2026-12-05T15:31:36.714278+00:00",
+    "consistency": "One REPEATABLE READ, READ ONLY transaction; connection closed after extraction.",
+    "counts": {
+      "categories": 23,
+      "game_categories": 4956,
+      "game_tags": 11132,
+      "games": 3035,
+      "rankings": 5652,
+      "runs": 7,
+      "snapshots": 4487,
+      "tags": 106
+    },
+    "database": "rustore",
+    "extracted_at": "2026-12-05T18:46:52.109307+00:00",
+    "host": "localhost",
+    "port": 5433
+  },
+  "tables": {
+    "categories": {
+      "columns": [
+        "id",
+        "source_id",
+        "name",
+        "total_games",
+        "updated_at"
+      ],
+      "dtypes": {
+        "id": "string",
+        "name": "string",
+        "source_id": "string",
+        "total_games": "Int64",
+        "updated_at": "datetime64[ns, UTC]"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 23,
+      "sha256": "13a16378526796bb71e5c56ce6c51cb6ddaf4fa6d32b23233ca851832168a1a5"
+    },
+    "game_categories": {
+      "columns": [
+        "package_name",
+        "category_id"
+      ],
+      "dtypes": {
+        "category_id": "string",
+        "package_name": "string"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 4956,
+      "sha256": "2e7e6ca86eafff5d3b249fb8de8311266278ba85499af3a99f7779ee1d4e8621"
+    },
+    "game_tags": {
+      "columns": [
+        "package_name",
+        "tag_id"
+      ],
+      "dtypes": {
+        "package_name": "string",
+        "tag_id": "Int64"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 11132,
+      "sha256": "9084c75bcea301c79be86d52cc2579321d3c1718d5a3e335e5e369bd7e7663ba"
+    },
+    "games": {
+      "columns": [
+        "package_name",
+        "name",
+        "url",
+        "company_name",
+        "public_company_id",
+        "main_category",
+        "price",
+        "rating_avg",
+        "rating_votes",
+        "monthly_downloads",
+        "weekly_downloads",
+        "downloads_text",
+        "downloads_min",
+        "downloads_max",
+        "downloads_bucket",
+        "file_size",
+        "size_mb",
+        "age_rating",
+        "min_android",
+        "version_name",
+        "app_updated_at",
+        "first_seen_at",
+        "detail_fetched_at",
+        "has_full_description",
+        "has_short_description",
+        "has_video",
+        "n_screenshots",
+        "n_labels",
+        "n_raw_tags",
+        "is_tv",
+        "is_mirror",
+        "aggregator_source",
+        "has_iap_marking"
+      ],
+      "dtypes": {
+        "age_rating": "string",
+        "aggregator_source": "string",
+        "app_updated_at": "datetime64[ns, UTC]",
+        "company_name": "string",
+        "detail_fetched_at": "datetime64[ns, UTC]",
+        "downloads_bucket": "Int64",
+        "downloads_max": "Int64",
+        "downloads_min": "Int64",
+        "downloads_text": "string",
+        "file_size": "Int64",
+        "first_seen_at": "datetime64[ns, UTC]",
+        "has_full_description": "bool",
+        "has_iap_marking": "bool",
+        "has_short_description": "bool",
+        "has_video": "bool",
+        "is_mirror": "bool",
+        "is_tv": "bool",
+        "main_category": "string",
+        "min_android": "string",
+        "monthly_downloads": "Int64",
+        "n_labels": "Int64",
+        "n_raw_tags": "Int64",
+        "n_screenshots": "Int64",
+        "name": "string",
+        "package_name": "string",
+        "price": "float64",
+        "public_company_id": "string",
+        "rating_avg": "float64",
+        "rating_votes": "Int64",
+        "size_mb": "float64",
+        "url": "string",
+        "version_name": "string",
+        "weekly_downloads": "Int64"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 3035,
+      "sha256": "c253ddd7ce9352bf74861ae833485239b5d55b7e9dfe94bd152a50740da5e38a"
+    },
+    "rankings": {
+      "columns": [
+        "run_id",
+        "category_id",
+        "position",
+        "package_name"
+      ],
+      "dtypes": {
+        "category_id": "string",
+        "package_name": "string",
+        "position": "Int64",
+        "run_id": "Int64"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 5652,
+      "sha256": "42ee71acff0e0c8a270d631f5f0827ce811d0c6a89eae524cfc982d74d2f6012"
+    },
+    "runs": {
+      "columns": [
+        "id",
+        "started_at",
+        "finished_at",
+        "status",
+        "max_pages"
+      ],
+      "dtypes": {
+        "finished_at": "datetime64[ns, UTC]",
+        "id": "Int64",
+        "max_pages": "Int64",
+        "started_at": "datetime64[ns, UTC]",
+        "status": "string"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 7,
+      "sha256": "3a5e95f624ae65baff56ecb90fb5ce2695782de0749e70a6ae758107bfef1da9"
+    },
+    "snapshots": {
+      "columns": [
+        "run_id",
+        "package_name",
+        "captured_at",
+        "rating_avg",
+        "rating_votes",
+        "monthly_downloads",
+        "weekly_downloads"
+      ],
+      "dtypes": {
+        "captured_at": "datetime64[ns, UTC]",
+        "monthly_downloads": "Int64",
+        "package_name": "string",
+        "rating_avg": "float64",
+        "rating_votes": "Int64",
+        "run_id": "Int64",
+        "weekly_downloads": "Int64"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 4487,
+      "sha256": "e3fd12c26197ff21c2aaf1fff378ff9bb2d26bf049cc7357c95aba6cf9a3a7c9"
+    },
+    "tags": {
+      "columns": [
+        "id",
+        "label"
+      ],
+      "dtypes": {
+        "id": "Int64",
+        "label": "string"
+      },
+      "null_value": "__RUSTORE_NULL__",
+      "rows": 106,
+      "sha256": "a285b9173d1954d13f8ff65dd943ad913ae3c8d81b2fb65161358ca02b6fd6be"
+    }
+  }
+}

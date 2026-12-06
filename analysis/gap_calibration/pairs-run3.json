@@ -1,0 +1,4960 @@
+{
+  "run_id": 3,
+  "pairs": [
+    {
+      "pair_id": "r3:com.axlebolt.standoff2:com.axlebolt.standoff2",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.axlebolt.standoff2",
+        "title": "Standoff 2",
+        "developer": "AXLEBOLT LTD",
+        "developer_id": "7266824236353402614",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4183383,
+        "ratings": 12136687,
+        "summary": "Легендарный Standoff теперь в форме динамичного экшен-шутера от первого лица!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.axlebolt.standoff2",
+        "app_name": "Standoff 2",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1053
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.axlebolt.standoff2:com.ggstands.app",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.axlebolt.standoff2",
+        "title": "Standoff 2",
+        "developer": "AXLEBOLT LTD",
+        "developer_id": "7266824236353402614",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4183383,
+        "ratings": 12136687,
+        "summary": "Легендарный Standoff теперь в форме динамичного экшен-шутера от первого лица!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.ggstands.app",
+        "app_name": "GGSTANDOFF",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Standoff 2"
+          }
+        ],
+        "name_similarity": 0.8,
+        "developer_similarity": 0.1053
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.axlebolt.standoff2:com.turbostudio.standoff",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.axlebolt.standoff2",
+        "title": "Standoff 2",
+        "developer": "AXLEBOLT LTD",
+        "developer_id": "7266824236353402614",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4183383,
+        "ratings": 12136687,
+        "summary": "Легендарный Standoff теперь в форме динамичного экшен-шутера от первого лица!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.turbostudio.standoff",
+        "app_name": "STANDOFF Clicker",
+        "company_name": "TurboSTUDIO",
+        "search_page": 1,
+        "search_position": 22,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.turbostudio.standoff",
+          "name": "STANDOFF Clicker",
+          "company_name": "TurboSTUDIO",
+          "main_category": "arcade",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6923 < 0.8",
+        "name_similarity": 0.6923,
+        "developer_similarity": 0.3478
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.axlebolt.standoff2:com.valeryinc.CaseSimulatorforStandoff2",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.axlebolt.standoff2",
+        "title": "Standoff 2",
+        "developer": "AXLEBOLT LTD",
+        "developer_id": "7266824236353402614",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4183383,
+        "ratings": 12136687,
+        "summary": "Легендарный Standoff теперь в форме динамичного экшен-шутера от первого лица!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.valeryinc.CaseSimulatorforStandoff2",
+        "app_name": "Case Sim for Standoff 2",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 2,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6061 < 0.8",
+        "name_similarity": 0.6061,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.gamedevltd.modernstrike:com.Mintah.ModernCannonStrike",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.gamedevltd.modernstrike",
+        "title": "Modern Strike Online Стрелялки",
+        "developer": "Azur Interactive Games Limited",
+        "developer_id": "5464069849262017456",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4434543,
+        "ratings": 2136725,
+        "summary": "Крутой экшен от первого лица. Онлайн шутеры, войнушки, крутые игры пвп по сети",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.gamedevltd.modernstrike&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Mintah.ModernCannonStrike",
+        "app_name": "Modern Cannon Strike",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 9,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.0541
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.gamedevltd.modernstrike:com.gdp.gungame.fps.commando.strike.shooting.games",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.gamedevltd.modernstrike",
+        "title": "Modern Strike Online Стрелялки",
+        "developer": "Azur Interactive Games Limited",
+        "developer_id": "5464069849262017456",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.4434543,
+        "ratings": 2136725,
+        "summary": "Крутой экшен от первого лица. Онлайн шутеры, войнушки, крутые игры пвп по сети",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.gamedevltd.modernstrike&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.gdp.gungame.fps.commando.strike.shooting.games",
+        "app_name": "Modern Commando Strike",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 13,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.0541
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.Shooter.ModernWarfront:com.mtstudio.tankbattle",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.Shooter.ModernWarfront",
+        "title": "MWT: Tank Battles",
+        "developer": "Artstorm FZE",
+        "developer_id": "4895368388834853061",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.8074317,
+        "ratings": 295819,
+        "summary": "Участвуйте в PvP-сражениях с привлечением передовых танков, дронов и авиации!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarfront&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.mtstudio.tankbattle",
+        "app_name": "Tank Battle",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "MWT: Tank Battles"
+          }
+        ],
+        "name_similarity": 0.8148,
+        "developer_similarity": 0.1053
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.Shooter.ModernWarfront:com.divmob.tankbattle",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.Shooter.ModernWarfront",
+        "title": "MWT: Tank Battles",
+        "developer": "Artstorm FZE",
+        "developer_id": "4895368388834853061",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.8074317,
+        "ratings": 295819,
+        "summary": "Участвуйте в PvP-сражениях с привлечением передовых танков, дронов и авиации!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarfront&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.divmob.tankbattle",
+        "app_name": "Tank Battle ",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "MWT: Tank Battles"
+          }
+        ],
+        "name_similarity": 0.8148,
+        "developer_similarity": 0.4211
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.Shooter.ModernWarfront:com.WazalGames.ElvoTanksBattles",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.Shooter.ModernWarfront",
+        "title": "MWT: Tank Battles",
+        "developer": "Artstorm FZE",
+        "developer_id": "4895368388834853061",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.8074317,
+        "ratings": 295819,
+        "summary": "Участвуйте в PvP-сражениях с привлечением передовых танков, дронов и авиации!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarfront&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.WazalGames.ElvoTanksBattles",
+        "app_name": "Elvo Tanks Battles",
+        "company_name": "WazalGames",
+        "search_page": 1,
+        "search_position": 17,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.WazalGames.ElvoTanksBattles",
+          "name": "Elvo Tanks Battles",
+          "company_name": "WazalGames",
+          "main_category": "action",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7647 < 0.8",
+        "name_similarity": 0.7647,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.Shooter.ModernWarfront:com.tbegames.and.tank_world_battle",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.Shooter.ModernWarfront",
+        "title": "MWT: Tank Battles",
+        "developer": "Artstorm FZE",
+        "developer_id": "4895368388834853061",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.8074317,
+        "ratings": 295819,
+        "summary": "Участвуйте в PvP-сражениях с привлечением передовых танков, дронов и авиации!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarfront&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.tbegames.and.tank_world_battle",
+        "app_name": "Tank Battle New",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 30,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7097 < 0.8",
+        "name_similarity": 0.7097,
+        "developer_similarity": 0.1053
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.bountyofone.premium.mobile.gp:com.Bravestars.Stick.Fight.ShadowOfDeath2",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.bountyofone.premium.mobile.gp",
+        "title": "Bounty of One: Premium",
+        "developer": "Erabit Studios",
+        "developer_id": "6054052760752083656",
+        "genre": "Экшен",
+        "installs_text": "100 000+",
+        "score": 4.9454546,
+        "ratings": 7040,
+        "summary": "Выживай на Диком Западе: Roguelite экшен в Пулевом Раю Ждет!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.bountyofone.premium.mobile.gp&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Bravestars.Stick.Fight.ShadowOfDeath2",
+        "app_name": "Shadow Of Death 2: Premium",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 8,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6087 < 0.8",
+        "name_similarity": 0.6087,
+        "developer_similarity": 0.0952
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.bountyofone.premium.mobile.gp:com.anndconsulting.bitcoinclickerdeluxe",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.bountyofone.premium.mobile.gp",
+        "title": "Bounty of One: Premium",
+        "developer": "Erabit Studios",
+        "developer_id": "6054052760752083656",
+        "genre": "Экшен",
+        "installs_text": "100 000+",
+        "score": 4.9454546,
+        "ratings": 7040,
+        "summary": "Выживай на Диком Западе: Roguelite экшен в Пулевом Раю Ждет!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.bountyofone.premium.mobile.gp&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.anndconsulting.bitcoinclickerdeluxe",
+        "app_name": "Bitcoin Mining Game Premium",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 17,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5833 < 0.8",
+        "name_similarity": 0.5833,
+        "developer_similarity": 0.0952
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:com.kumobius.android.walljumper",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.kumobius.android.walljumper",
+        "app_name": "Wall Kickers",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Wall Kickers"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2667
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:com.jump.monkey.ru",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.jump.monkey.ru",
+        "app_name": "Мартышка игры без интернета ：Wall Kickers",
+        "company_name": "Fruit-Born Game",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Wall Kickers"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1739
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:ru.twentyonedigital.wallkickers",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "ru.twentyonedigital.wallkickers",
+        "app_name": "WallKickers",
+        "company_name": "Терентьев Егор Михайлович",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Wall Kickers"
+          }
+        ],
+        "name_similarity": 0.9565,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:com.CoolGamez.Ballkicker",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.CoolGamez.Ballkicker",
+        "app_name": "Ball kickerr",
+        "company_name": "Стемасов Евгений Михайлович",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Wall Kickers"
+          }
+        ],
+        "name_similarity": 0.8333,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:puzzle.spider.kid.high",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "puzzle.spider.kid.high",
+        "app_name": "Wall Crawler!",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 22,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.1333
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.kumobius.android.walljumper:com.enotessa.neoncyberwallkicker",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.kumobius.android.walljumper",
+        "title": "Wall Kickers",
+        "developer": "Kumobius",
+        "developer_id": "Kumobius",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.7159185,
+        "ratings": 608757,
+        "summary": "От стены до звезд!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.kumobius.android.walljumper&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.enotessa.neoncyberwallkicker",
+        "app_name": "Neon Cyber Wall Kicker",
+        "company_name": "Enotessa Labs",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6471 < 0.8",
+        "name_similarity": 0.6471,
+        "developer_similarity": 0.2857
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.sybogames.subway.surfers.game:com.sybogames.subway.surfers.game",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.sybogames.subway.surfers.game",
+        "title": "Subway Surfers City",
+        "developer": "SYBO Games",
+        "developer_id": "7363891306616760846",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.39311,
+        "ratings": 341151,
+        "summary": "Бегай, прыгай, уклоняйся и исследуй Subway Surfers City на своей доске!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.sybogames.subway.surfers.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.sybogames.subway.surfers.game",
+        "app_name": "Subway Surfers City",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Subway Surfers City"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2353
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.sybogames.subway.surfers.game:com.SubwaySurfers.SubwayQuiz",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.sybogames.subway.surfers.game",
+        "title": "Subway Surfers City",
+        "developer": "SYBO Games",
+        "developer_id": "7363891306616760846",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.39311,
+        "ratings": 341151,
+        "summary": "Бегай, прыгай, уклоняйся и исследуй Subway Surfers City на своей доске!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.sybogames.subway.surfers.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.SubwaySurfers.SubwayQuiz",
+        "app_name": "Quiz Subway Surfers",
+        "company_name": "ILLUMEA LTD",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.SubwaySurfers.SubwayQuiz",
+          "name": "Quiz Subway Surfers",
+          "company_name": "ILLUMEA LTD",
+          "main_category": "quiz",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7368 < 0.8",
+        "name_similarity": 0.7368,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.sybogames.subway.surfers.game:com.tom.subway.skate.surfer",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.sybogames.subway.surfers.game",
+        "title": "Subway Surfers City",
+        "developer": "SYBO Games",
+        "developer_id": "7363891306616760846",
+        "genre": "Экшен",
+        "installs_text": "10 000 000+",
+        "score": 4.39311,
+        "ratings": 341151,
+        "summary": "Бегай, прыгай, уклоняйся и исследуй Subway Surfers City на своей доске!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.sybogames.subway.surfers.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.tom.subway.skate.surfer",
+        "app_name": "Tom Subway Surfer",
+        "company_name": "Sprunki Studio",
+        "search_page": 1,
+        "search_position": 9,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.tom.subway.skate.surfer",
+          "name": "Tom Subway Surfer",
+          "company_name": "Sprunki Studio",
+          "main_category": "adventure",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7222 < 0.8",
+        "name_similarity": 0.7222,
+        "developer_similarity": 0.1667
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.imangi.templerun2",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.imangi.templerun2",
+        "app_name": "Temple Run 2",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.imangi.templerun2",
+          "name": "Temple Run 2",
+          "company_name": "Aptoide",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "Aptoide"
+        }
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.imangi.templerun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.imangi.templerun",
+        "app_name": "Temple Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.bitgame.temple.dashpro1",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.bitgame.temple.dashpro1",
+        "app_name": "Temple Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.strange.templerun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.strange.templerun",
+        "app_name": "Temple Run 3",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.siddiquishadab888.temple_run",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.siddiquishadab888.temple_run",
+        "app_name": "Temple Run Reloaded",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.whitediamond.zombierun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.whitediamond.zombierun",
+        "app_name": "Temple Zombie Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.bestappskeys.castlerun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.bestappskeys.castlerun",
+        "app_name": "Temple Danger Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.redberiapps.mountain.temple.castlerun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.redberiapps.mountain.temple.castlerun",
+        "app_name": "Mountain Temple Run ",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.insasofttech.arabiannightrun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.insasofttech.arabiannightrun",
+        "app_name": "Temple Arabian Nights Run 3D",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.orange.temple.escape.endless.run",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.orange.temple.escape.endless.run",
+        "app_name": "Endless Run - Temple Escape",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2857
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.anegame.snowtemplerun",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.anegame.snowtemplerun",
+        "app_name": "Snow Temple Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.Nbify.cinderella.run.temple",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Nbify.cinderella.run.temple",
+        "app_name": "Cinderella Run in Temple",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Temple Run 2"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.KarlMarxx.TerribleRun",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.KarlMarxx.TerribleRun",
+        "app_name": "Terrible Run",
+        "company_name": "Blazer Raymond",
+        "search_page": 1,
+        "search_position": 17,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.2143
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.imangi.templerun2:com.YsoCorp.MobileRun",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.imangi.templerun2",
+        "title": "Temple Run 2",
+        "developer": "Imangi Studios",
+        "developer_id": "Imangi+Studios",
+        "genre": "Экшен",
+        "installs_text": "1 000 000 000+",
+        "score": 4.031778,
+        "ratings": 9761155,
+        "summary": "Бегайте, прыгайте и уворачивайтесь от препятствий в этом бесконечном приключении",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.YsoCorp.MobileRun",
+        "app_name": "Mobile Run",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 27,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6364 < 0.8",
+        "name_similarity": 0.6364,
+        "developer_similarity": 0.0952
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.fungames.battletanksbeta:com.fungames.battletanksbeta",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.fungames.battletanksbeta",
+        "title": "War Machines: танковые бои",
+        "developer": "Wildlife Studios",
+        "developer_id": "8119287488360456150",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.390007,
+        "ratings": 1837335,
+        "summary": "В этом военном онлайн-шутере вы будете управлять 3D-танками и сражаться в боях",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.fungames.battletanksbeta&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.fungames.battletanksbeta",
+        "app_name": "War Machines: Tanks Battle Game",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 0.5091,
+        "developer_similarity": 0.087
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.fungames.battletanksbeta:com.volvapps.tk2.ru",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.fungames.battletanksbeta",
+        "title": "War Machines: танковые бои",
+        "developer": "Wildlife Studios",
+        "developer_id": "8119287488360456150",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.390007,
+        "ratings": 1837335,
+        "summary": "В этом военном онлайн-шутере вы будете управлять 3D-танками и сражаться в боях",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.fungames.battletanksbeta&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.volvapps.tk2.ru",
+        "app_name": "Tank Legion: Танковые битвы 15х15",
+        "company_name": "VOLV Interactive",
+        "search_page": 1,
+        "search_position": 6,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.volvapps.tk2.ru",
+          "name": "Tank Legion: Танковые битвы 15х15",
+          "company_name": "VOLV Interactive",
+          "main_category": "shooter",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5614 < 0.8",
+        "name_similarity": 0.5614,
+        "developer_similarity": 0.1875
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.fungames.battletanksbeta:com.xtornado.militarytanks",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.fungames.battletanksbeta",
+        "title": "War Machines: танковые бои",
+        "developer": "Wildlife Studios",
+        "developer_id": "8119287488360456150",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 4.390007,
+        "ratings": 1837335,
+        "summary": "В этом военном онлайн-шутере вы будете управлять 3D-танками и сражаться в боях",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.fungames.battletanksbeta&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.xtornado.militarytanks",
+        "app_name": "War Tanks: Онлайн Танки",
+        "company_name": "ООО «Экстрим Девелоперс»",
+        "search_page": 1,
+        "search_position": 8,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.xtornado.militarytanks",
+          "name": "War Tanks: Онлайн Танки",
+          "company_name": "ООО «Экстрим Девелоперс»",
+          "main_category": "shooter",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5532 < 0.8",
+        "name_similarity": 0.5532,
+        "developer_similarity": 0.0526
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.nintendo.zara",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.nintendo.zara",
+        "app_name": "Super Mario Run",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.nintendo.zara",
+          "name": "Super Mario Run",
+          "company_name": "SingApp",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "APKPure"
+        }
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.kgothers.super.mario.world",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.kgothers.super.mario.world",
+        "app_name": "Super Mario World",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 0.8125,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:ru.RetroMario",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "ru.RetroMario",
+        "app_name": "Super Mario Bros",
+        "company_name": "Kioook Kathhjj ",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "ru.RetroMario",
+          "name": "Super Mario Bros",
+          "company_name": "Kioook Kathhjj ",
+          "main_category": "adventure",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 0.8387,
+        "developer_similarity": 0.1379
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.pro.superr.mario",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.pro.superr.mario",
+        "app_name": "Super Mario jump",
+        "company_name": "Mckeith Lee ",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 0.8387,
+        "developer_similarity": 0.3077
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.supermario.bros2.game",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.supermario.bros2.game",
+        "app_name": "Super Mario Bros",
+        "company_name": "Sprunki Studio",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.supermario.bros2.game",
+          "name": "Super Mario Bros",
+          "company_name": "Sprunki Studio",
+          "main_category": "adventure",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 0.8387,
+        "developer_similarity": 0.3448
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.kgothers.spuer.mario.racing",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.kgothers.spuer.mario.racing",
+        "app_name": "Super Mario Racing",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Super Mario Run"
+          }
+        ],
+        "name_similarity": 0.8485,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.memorymakers.supermariotwobz",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.memorymakers.supermariotwobz",
+        "app_name": "Super Mario 2 HD",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 3,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.memorymakers.supermariotwobz",
+          "name": "Super Mario 2 HD",
+          "company_name": "GoodApp",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "внешнего источника"
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7742 < 0.8",
+        "name_similarity": 0.7742,
+        "developer_similarity": 0.0909
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.nintendo.zara:com.Super.Mario.Clicker",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.nintendo.zara",
+        "title": "Super Mario Run",
+        "developer": "Nintendo Co., Ltd.",
+        "developer_id": "7277267556905944956",
+        "genre": "Экшен",
+        "installs_text": "100 000 000+",
+        "score": 3.2420766,
+        "ratings": 1665782,
+        "summary": "Управляйте Марио касанием!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.nintendo.zara&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Super.Mario.Clicker",
+        "app_name": "Super Mario Clicker",
+        "company_name": "Lemono",
+        "search_page": 1,
+        "search_position": 17,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7647 < 0.8",
+        "name_similarity": 0.7647,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "title": "Stickman Dragon Fight",
+        "developer": "Azura Global",
+        "developer_id": "Azura+Global",
+        "genre": "Экшен",
+        "installs_text": "50 000 000+",
+        "score": 4.5365853,
+        "ratings": 176729,
+        "summary": "Участвуйте в боях воинов-палок 1 на 1 и 3 на 3 и спасите Землю.",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.stickman.dragon.fight.stick.warriors.stickmanwarriors&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "app_name": "Stickman Dragon Fight",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Stickman Dragon Fight"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1053
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.fx.StickmanDragonBallFight",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "title": "Stickman Dragon Fight",
+        "developer": "Azura Global",
+        "developer_id": "Azura+Global",
+        "genre": "Экшен",
+        "installs_text": "50 000 000+",
+        "score": 4.5365853,
+        "ratings": 176729,
+        "summary": "Участвуйте в боях воинов-палок 1 на 1 и 3 на 3 и спасите Землю.",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.stickman.dragon.fight.stick.warriors.stickmanwarriors&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.fx.StickmanDragonBallFight",
+        "app_name": "Stickman Dragon Ball Fight-супер воины палки",
+        "company_name": "fefeworld",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Stickman Dragon Fight"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.stickman.supreme.clash.fight.game",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "title": "Stickman Dragon Fight",
+        "developer": "Azura Global",
+        "developer_id": "Azura+Global",
+        "genre": "Экшен",
+        "installs_text": "50 000 000+",
+        "score": 4.5365853,
+        "ratings": 176729,
+        "summary": "Участвуйте в боях воинов-палок 1 на 1 и 3 на 3 и спасите Землю.",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.stickman.dragon.fight.stick.warriors.stickmanwarriors&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.stickman.supreme.clash.fight.game",
+        "app_name": "Stickman Hero Fight",
+        "company_name": "HIPPO ENTERTAINMENT LIMITED",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.stickman.supreme.clash.fight.game",
+          "name": "Stickman Hero Fight",
+          "company_name": "HIPPO ENTERTAINMENT LIMITED",
+          "main_category": "action",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Stickman Dragon Fight"
+          }
+        ],
+        "name_similarity": 0.85,
+        "developer_similarity": 0.1538
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:net.playtouch.stickmanfightereb.tv",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "title": "Stickman Dragon Fight",
+        "developer": "Azura Global",
+        "developer_id": "Azura+Global",
+        "genre": "Экшен",
+        "installs_text": "50 000 000+",
+        "score": 4.5365853,
+        "ratings": 176729,
+        "summary": "Участвуйте в боях воинов-палок 1 на 1 и 3 на 3 и спасите Землю.",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.stickman.dragon.fight.stick.warriors.stickmanwarriors&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "net.playtouch.stickmanfightereb.tv",
+        "app_name": "Stickman fighter",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 22,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7568 < 0.8",
+        "name_similarity": 0.7568,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.Super.Stickman.Dragon",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.stickman.dragon.fight.stick.warriors.stickmanwarriors",
+        "title": "Stickman Dragon Fight",
+        "developer": "Azura Global",
+        "developer_id": "Azura+Global",
+        "genre": "Экшен",
+        "installs_text": "50 000 000+",
+        "score": 4.5365853,
+        "ratings": 176729,
+        "summary": "Участвуйте в боях воинов-палок 1 на 1 и 3 на 3 и спасите Землю.",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.stickman.dragon.fight.stick.warriors.stickmanwarriors&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Super.Stickman.Dragon",
+        "app_name": "Super Stickman Dragon",
+        "company_name": "Lemono",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7143 < 0.8",
+        "name_similarity": 0.7143,
+        "developer_similarity": 0.2222
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.riseuplabs.meenagame2:com.freegame.allgames",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.riseuplabs.meenagame2",
+        "title": "Meena Game 2",
+        "developer": "UNICEF Bangladesh",
+        "developer_id": "UNICEF+Bangladesh",
+        "genre": "Приключения",
+        "installs_text": "5 000 000+",
+        "score": 3.3888888,
+        "ratings": 12820,
+        "summary": "Я Мина. Давайте сыграем в авантюрную игру, чтобы бросить вызов всем невзгодам. Теперь я в 3D.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.riseuplabs.meenagame2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.freegame.allgames",
+        "app_name": "Mini Games",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 32,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6364 < 0.8",
+        "name_similarity": 0.6364,
+        "developer_similarity": 0.25
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.riseuplabs.meenagame2:com.suduck.upgradethegame",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.riseuplabs.meenagame2",
+        "title": "Meena Game 2",
+        "developer": "UNICEF Bangladesh",
+        "developer_id": "UNICEF+Bangladesh",
+        "genre": "Приключения",
+        "installs_text": "5 000 000+",
+        "score": 3.3888888,
+        "ratings": 12820,
+        "summary": "Я Мина. Давайте сыграем в авантюрную игру, чтобы бросить вызов всем невзгодам. Теперь я в 3D.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.riseuplabs.meenagame2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.suduck.upgradethegame",
+        "app_name": "Upgrade the game 2",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 19,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6 < 0.8",
+        "name_similarity": 0.6,
+        "developer_similarity": 0.25
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.mgif.ball.v:com.FDGEntertainment.redball4.gp",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.mgif.ball.v",
+        "title": "Ball V - Red Boss Challenge",
+        "developer": "MGIF",
+        "developer_id": "8692996074079909386",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 4.3431635,
+        "ratings": 29358,
+        "summary": "Платформер Rolling Ball: спасите мир и друзей в этой игре с мячом.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.mgif.ball.v&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.FDGEntertainment.redball4.gp",
+        "app_name": "Red Ball 4",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.FDGEntertainment.redball4.gp",
+          "name": "Red Ball 4",
+          "company_name": "SingApp",
+          "main_category": "strategy",
+          "downloads_text": "400 тыс +",
+          "is_aggregator": true,
+          "aggregator_source": "APKPure"
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Ball V - Red Boss Challenge"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.mgif.ball.v:com.sohdev.redball",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.mgif.ball.v",
+        "title": "Ball V - Red Boss Challenge",
+        "developer": "MGIF",
+        "developer_id": "8692996074079909386",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 4.3431635,
+        "ratings": 29358,
+        "summary": "Платформер Rolling Ball: спасите мир и друзей в этой игре с мячом.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.mgif.ball.v&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.sohdev.redball",
+        "app_name": "Red Ball 5",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.sohdev.redball",
+          "name": "Red Ball 5",
+          "company_name": "Aptoide",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "Aptoide"
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Ball V - Red Boss Challenge"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.mgif.ball.v:com.brainbooststudio.redball5",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.mgif.ball.v",
+        "title": "Ball V - Red Boss Challenge",
+        "developer": "MGIF",
+        "developer_id": "8692996074079909386",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 4.3431635,
+        "ratings": 29358,
+        "summary": "Платформер Rolling Ball: спасите мир и друзей в этой игре с мячом.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.mgif.ball.v&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.brainbooststudio.redball5",
+        "app_name": "Ball V Red Bounce Ball 5",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 1,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6939 < 0.8",
+        "name_similarity": 0.6939,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.mgif.ball.v:com.knst.rust.ballsorter",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.mgif.ball.v",
+        "title": "Ball V - Red Boss Challenge",
+        "developer": "MGIF",
+        "developer_id": "8692996074079909386",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 4.3431635,
+        "ratings": 29358,
+        "summary": "Платформер Rolling Ball: спасите мир и друзей в этой игре с мячом.",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.mgif.ball.v&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.knst.rust.ballsorter",
+        "app_name": "Ball Sort: Color Challenge",
+        "company_name": "Very Casual Games",
+        "search_page": 1,
+        "search_position": 20,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.68 < 0.8",
+        "name_similarity": 0.68,
+        "developer_similarity": 0.0952
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.eg.horrortale:com.eg.horrortale",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.eg.horrortale",
+        "title": "Horror Tale: Похититель детей",
+        "developer": "Euphoria Horror Games",
+        "developer_id": "7012425465148867042",
+        "genre": "Приключения",
+        "installs_text": "5 000 000+",
+        "score": 4.7662215,
+        "ratings": 74703,
+        "summary": "Пугающее и полное криков приключение с Томом и его друзьями!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.eg.horrortale&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.eg.horrortale",
+        "app_name": "Horror Tale: Похититель детей",
+        "company_name": "Euphoria Games",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.eg.horrortale",
+          "name": "Horror Tale: Похититель детей",
+          "company_name": "Euphoria Games",
+          "main_category": "adventure",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Horror Tale: Похититель детей"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.8
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.eg.horrortale:com.eg.horrortale3",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.eg.horrortale",
+        "title": "Horror Tale: Похититель детей",
+        "developer": "Euphoria Horror Games",
+        "developer_id": "7012425465148867042",
+        "genre": "Приключения",
+        "installs_text": "5 000 000+",
+        "score": 4.7662215,
+        "ratings": 74703,
+        "summary": "Пугающее и полное криков приключение с Томом и его друзьями!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.eg.horrortale&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.eg.horrortale3",
+        "app_name": "Horror Tale 3: Ведьма",
+        "company_name": "Euphoria Games",
+        "search_page": 1,
+        "search_position": 2,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.eg.horrortale3",
+          "name": "Horror Tale 3: Ведьма",
+          "company_name": "Euphoria Games",
+          "main_category": "adventure",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.8
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.eg.horrortale:com.eg.horrortale2",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.eg.horrortale",
+        "title": "Horror Tale: Похититель детей",
+        "developer": "Euphoria Horror Games",
+        "developer_id": "7012425465148867042",
+        "genre": "Приключения",
+        "installs_text": "5 000 000+",
+        "score": 4.7662215,
+        "ratings": 74703,
+        "summary": "Пугающее и полное криков приключение с Томом и его друзьями!",
+        "content_rating": "7+",
+        "url": "https://play.google.com/store/apps/details?id=com.eg.horrortale&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.eg.horrortale2",
+        "app_name": "Horror Tale 2: Саманта",
+        "company_name": "Euphoria Games",
+        "search_page": 1,
+        "search_position": 3,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.eg.horrortale2",
+          "name": "Horror Tale 2: Саманта",
+          "company_name": "Euphoria Games",
+          "main_category": "adventure",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.8
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.studiowildcard.arkuse:com.GameStudio1453.BmwCarSimulatorGame2022",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.studiowildcard.arkuse",
+        "title": "ARK: Ultimate Mobile Edition",
+        "developer": "Studio Wildcard",
+        "developer_id": "8269404977577917616",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 3.2601626,
+        "ratings": 148557,
+        "summary": "Строить. Приручать. Выживать!",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.GameStudio1453.BmwCarSimulatorGame2022",
+        "app_name": "GTA 5 Mobile : Premium Edition",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 36,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6182 < 0.8",
+        "name_similarity": 0.6182,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.studiowildcard.arkuse:com.clans.ultimate.wolfsimulator",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.studiowildcard.arkuse",
+        "title": "ARK: Ultimate Mobile Edition",
+        "developer": "Studio Wildcard",
+        "developer_id": "8269404977577917616",
+        "genre": "Приключения",
+        "installs_text": "10 000 000+",
+        "score": 3.2601626,
+        "ratings": 148557,
+        "summary": "Строить. Приручать. Выживать!",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.clans.ultimate.wolfsimulator",
+        "app_name": "Ultimate Wild Wolf",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 21,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5778 < 0.8",
+        "name_similarity": 0.5778,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.LinkedSquad.SchoolBoyRunaway:com.LinkedSquad.SchoolBoyRunaway",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.LinkedSquad.SchoolBoyRunaway",
+        "title": "SCHOOLBOY RUNAWAY - СТЭЛС",
+        "developer": "Linked Squad",
+        "developer_id": "6361839633724879047",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.8647401,
+        "ratings": 564916,
+        "summary": "Батя скуф не пускает гулять, сможешь обхитрить родителей и сбежать?",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.LinkedSquad.SchoolBoyRunaway&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.LinkedSquad.SchoolBoyRunaway",
+        "app_name": "SCHOOLBOY RUNAWAY - СТЭЛС",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.LinkedSquad.SchoolBoyRunaway:com.terminator1998.angryschoolboy",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.LinkedSquad.SchoolBoyRunaway",
+        "title": "SCHOOLBOY RUNAWAY - СТЭЛС",
+        "developer": "Linked Squad",
+        "developer_id": "6361839633724879047",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.8647401,
+        "ratings": 564916,
+        "summary": "Батя скуф не пускает гулять, сможешь обхитрить родителей и сбежать?",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.LinkedSquad.SchoolBoyRunaway&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.terminator1998.angryschoolboy",
+        "app_name": "Schoolboy Angry Run Away",
+        "company_name": "Шейкин Андрей Сергеевич",
+        "search_page": 1,
+        "search_position": 8,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.terminator1998.angryschoolboy",
+          "name": "Schoolboy Angry Run Away",
+          "company_name": "Шейкин Андрей Сергеевич",
+          "main_category": "shooter",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7234 < 0.8",
+        "name_similarity": 0.7234,
+        "developer_similarity": 0.0571
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.LinkedSquad.SchoolBoyRunaway:com.test.school.boy.runaway",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.LinkedSquad.SchoolBoyRunaway",
+        "title": "SCHOOLBOY RUNAWAY - СТЭЛС",
+        "developer": "Linked Squad",
+        "developer_id": "6361839633724879047",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.8647401,
+        "ratings": 564916,
+        "summary": "Батя скуф не пускает гулять, сможешь обхитрить родителей и сбежать?",
+        "content_rating": "16+",
+        "url": "https://play.google.com/store/apps/details?id=com.LinkedSquad.SchoolBoyRunaway&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.test.school.boy.runaway",
+        "app_name": "School boy runway Challenge!",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 10,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.68 < 0.8",
+        "name_similarity": 0.68,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:fall.stars.race:com.fall.gangs.test",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "fall.stars.race",
+        "title": "STAR: Super Tricky Amazing Run",
+        "developer": "CASUAL AZUR GAMES",
+        "developer_id": "8232174611457920989",
+        "genre": "Аркады",
+        "installs_text": "100 000 000+",
+        "score": 4.1924787,
+        "ratings": 260761,
+        "summary": "Бегающие человечки хотят победить в догонялки! Игра соревнования и испытания.",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=fall.stars.race&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.fall.gangs.test",
+        "app_name": "S.T.A.R - Super Tricky Amazing Run",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "STAR: Super Tricky Amazing Run"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1667
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:fall.stars.race:com.brames.satisfect.sorting.challenge",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "fall.stars.race",
+        "title": "STAR: Super Tricky Amazing Run",
+        "developer": "CASUAL AZUR GAMES",
+        "developer_id": "8232174611457920989",
+        "genre": "Аркады",
+        "installs_text": "100 000 000+",
+        "score": 4.1924787,
+        "ratings": 260761,
+        "summary": "Бегающие человечки хотят победить в догонялки! Игра соревнования и испытания.",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=fall.stars.race&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.brames.satisfect.sorting.challenge",
+        "app_name": "Satisfect : Tricky ASMR Games",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 6,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5357 < 0.8",
+        "name_similarity": 0.5357,
+        "developer_similarity": 0.0833
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:fall.stars.race:com.superwings.jettrun",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "fall.stars.race",
+        "title": "STAR: Super Tricky Amazing Run",
+        "developer": "CASUAL AZUR GAMES",
+        "developer_id": "8232174611457920989",
+        "genre": "Аркады",
+        "installs_text": "100 000 000+",
+        "score": 4.1924787,
+        "ratings": 260761,
+        "summary": "Бегающие человечки хотят победить в догонялки! Игра соревнования и испытания.",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=fall.stars.race&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.superwings.jettrun",
+        "app_name": "Super Wings：Jett Run",
+        "company_name": "Infinite Creativity Games",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.superwings.jettrun",
+          "name": "Super Wings：Jett Run",
+          "company_name": "Infinite Creativity Games",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5306 < 0.8",
+        "name_similarity": 0.5306,
+        "developer_similarity": 0.381
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.matryoshka.royal.cooking.kitchen.madness:com.matryoshka.royal.cooking.kitchen.madness.rustore",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.matryoshka.royal.cooking.kitchen.madness",
+        "title": "Царская Кухня",
+        "developer": "Matryoshka",
+        "developer_id": "7656930928417290829",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.679559,
+        "ratings": 768728,
+        "summary": "Создавайте кулинарные шедевры и совершенствуйте свою кухню",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.matryoshka.royal.cooking.kitchen.madness&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.matryoshka.royal.cooking.kitchen.madness.rustore",
+        "app_name": "Царская Кухня",
+        "company_name": "Matryoshka",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.matryoshka.royal.cooking.kitchen.madness.rustore",
+          "name": "Царская Кухня",
+          "company_name": "Matryoshka",
+          "main_category": "simulator",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "medium",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Царская Кухня"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 1.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.matryoshka.royal.cooking.kitchen.madness:com.GiantTooth.RoyalKitchen",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.matryoshka.royal.cooking.kitchen.madness",
+        "title": "Царская Кухня",
+        "developer": "Matryoshka",
+        "developer_id": "7656930928417290829",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.679559,
+        "ratings": 768728,
+        "summary": "Создавайте кулинарные шедевры и совершенствуйте свою кухню",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.matryoshka.royal.cooking.kitchen.madness&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.GiantTooth.RoyalKitchen",
+        "app_name": "Королевская Кухня",
+        "company_name": "Whalebox Studio LLC",
+        "search_page": 1,
+        "search_position": 3,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7333 < 0.8",
+        "name_similarity": 0.7333,
+        "developer_similarity": 0.2069
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.matryoshka.royal.cooking.kitchen.madness:com.russiankuhnaigra",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.matryoshka.royal.cooking.kitchen.madness",
+        "title": "Царская Кухня",
+        "developer": "Matryoshka",
+        "developer_id": "7656930928417290829",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.679559,
+        "ratings": 768728,
+        "summary": "Создавайте кулинарные шедевры и совершенствуйте свою кухню",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.matryoshka.royal.cooking.kitchen.madness&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.russiankuhnaigra",
+        "app_name": "Русская Кухня Игра",
+        "company_name": "Кузнецов Алексей ",
+        "search_page": 1,
+        "search_position": 15,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7097 < 0.8",
+        "name_similarity": 0.7097,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.robtopx.geometrydashmeltdown",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.robtopx.geometrydashmeltdown",
+        "app_name": "Geometry Dash Meltdown",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.robtopx.geometrydashmeltdown",
+          "name": "Geometry Dash Meltdown",
+          "company_name": "Aptoide",
+          "main_category": "arcade",
+          "downloads_text": "400 тыс +",
+          "is_aggregator": true,
+          "aggregator_source": "Aptoide"
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3158
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.cyberpix.geometry.balls.bricks.breaker",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.cyberpix.geometry.balls.bricks.breaker",
+        "app_name": "Geometry  Dash",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.fx.GeometryDashMazeMaps",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.fx.GeometryDashMazeMaps",
+        "app_name": "Geometry Dash Maze Maps",
+        "company_name": "fefeworld",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.fx.GeometryDashMazeMaps",
+          "name": "Geometry Dash Maze Maps",
+          "company_name": "fefeworld",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.0952
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.geometry.dashnow.arowflash",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.geometry.dashnow.arowflash",
+        "app_name": "Geometry Dash Arrow: Ритм-Платформер",
+        "company_name": "DEPLOY  DESTROY MOBILE GAMES LTD",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.geometry.dashnow.arowflash",
+          "name": "Geometry Dash Arrow: Ритм-Платформер",
+          "company_name": "DEPLOY  DESTROY MOBILE GAMES LTD",
+          "main_category": "action",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.4186
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.CodeApp.DashIron",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.CodeApp.DashIron",
+        "app_name": " Geometry Iron Dash",
+        "company_name": "Mobile Manager",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.CodeApp.DashIron",
+          "name": " Geometry Iron Dash",
+          "company_name": "Mobile Manager",
+          "main_category": "arcade",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3846
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.rainbow.block.geo.dash.rythm.action.platform.jump.games",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.rainbow.block.geo.dash.rythm.action.platform.jump.games",
+        "app_name": "Block Dash: Jump Geometry",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.rainbow.block.geo.dash.rythm.action.platform.jump.games",
+          "name": "Block Dash: Jump Geometry",
+          "company_name": "SingApp",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "APKPure"
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.farenlait.GeometryDashDragon",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.farenlait.GeometryDashDragon",
+        "app_name": "Geometry Dash: Dragon",
+        "company_name": "Farenlait",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.Geometry.Dash.Stars",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Geometry.Dash.Stars",
+        "app_name": "Geometry Dash Stars",
+        "company_name": "Makopaz",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3158
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.geometrymagic.jumpdashline",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.geometrymagic.jumpdashline",
+        "app_name": "Geometry Level Dash",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.fx.GeometryDashJump",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.fx.GeometryDashJump",
+        "app_name": "Geometry Dash Jump",
+        "company_name": "ifengke",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.skibidi.geometrydash.game",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.skibidi.geometrydash.game",
+        "app_name": "Skibidi Geometry Dash 2",
+        "company_name": "Sprunki Studio",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.skibidi.geometrydash.game",
+          "name": "Skibidi Geometry Dash 2",
+          "company_name": "Sprunki Studio",
+          "main_category": "arcade",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1538
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.FeniksDev.GeometryDashMinecraftSkins",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.FeniksDev.GeometryDashMinecraftSkins",
+        "app_name": "Geometry Dash: Майнкрафт Скины",
+        "company_name": "FeniksDev",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1905
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.wave.dash",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.wave.dash",
+        "app_name": "Wave Dash : Geometry Arrow",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3158
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.Dopamine.RunCube",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Dopamine.RunCube",
+        "app_name": "Run Dash Geometry Cube",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Geometry Dash"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.2105
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.xelluf.geovibes",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.xelluf.geovibes",
+        "app_name": "Geometry Arrow",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 36,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7407 < 0.8",
+        "name_similarity": 0.7407,
+        "developer_similarity": 0.3158
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.robtopx.geometryjump:com.htmltoapk.geometryjump",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.robtopx.geometryjump",
+        "title": "Geometry Dash",
+        "developer": "RobTop Games",
+        "developer_id": "6052107525807351579",
+        "genre": "Аркады",
+        "installs_text": "10 000 000+",
+        "score": 3.3892288,
+        "ratings": 1091441,
+        "summary": "Прыгайте и летите, преодолевая опасности в этом ритмичном платформере!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.htmltoapk.geometryjump",
+        "app_name": "Geometry Jump",
+        "company_name": "Малышев Денис ",
+        "search_page": 1,
+        "search_position": 31,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6923 < 0.8",
+        "name_similarity": 0.6923,
+        "developer_similarity": 0.08
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.playcreek.DeathWorm_Free:com.playcreek.DeathWorm_Free",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.playcreek.DeathWorm_Free",
+        "title": "Death Worm™ - Alien Monster",
+        "developer": "PlayCreek Games",
+        "developer_id": "PlayCreek+Games",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.7441387,
+        "ratings": 345883,
+        "summary": "Управляйте свирепым подземным монстром!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.playcreek.DeathWorm_Free&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.playcreek.DeathWorm_Free",
+        "app_name": "Death Worm™ - Alien Monster",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.playcreek.DeathWorm_Free",
+          "name": "Death Worm™ - Alien Monster",
+          "company_name": "Aptoide",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "Aptoide"
+        }
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Death Worm™ - Alien Monster"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.playcreek.DeathWorm_Free:com.multicastgames.snake",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.playcreek.DeathWorm_Free",
+        "title": "Death Worm™ - Alien Monster",
+        "developer": "PlayCreek Games",
+        "developer_id": "PlayCreek+Games",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.7441387,
+        "ratings": 345883,
+        "summary": "Управляйте свирепым подземным монстром!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.playcreek.DeathWorm_Free&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.multicastgames.snake",
+        "app_name": "Desert Worm Idle RPG",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 7,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5909 < 0.8",
+        "name_similarity": 0.5909,
+        "developer_similarity": 0.0909
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.playcreek.DeathWorm_Free:com.cryogenlab.zombie_war_outbreak",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.playcreek.DeathWorm_Free",
+        "title": "Death Worm™ - Alien Monster",
+        "developer": "PlayCreek Games",
+        "developer_id": "PlayCreek+Games",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.7441387,
+        "ratings": 345883,
+        "summary": "Управляйте свирепым подземным монстром!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.playcreek.DeathWorm_Free&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.cryogenlab.zombie_war_outbreak",
+        "app_name": "Death Warrant: Offline Zombie Shooter",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 12,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.cryogenlab.zombie_war_outbreak",
+          "name": "Death Warrant: Offline Zombie Shooter",
+          "company_name": "Aptoide",
+          "main_category": "shooter",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "Aptoide"
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5667 < 0.8",
+        "name_similarity": 0.5667,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.pocketchamps.game:com.hdgame.Car3D",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.pocketchamps.game",
+        "title": "Pocket Champs: 3D-гонки",
+        "developer": "Madbox",
+        "developer_id": "5783349908488911518",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.9664633,
+        "ratings": 1260018,
+        "summary": "Тренируйте чемпионов. Выигрывайте в забавных idle-гонках!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.pocketchamps.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.hdgame.Car3D",
+        "app_name": "3D Гонки",
+        "company_name": "HDGame",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.hdgame.Car3D",
+          "name": "3D Гонки",
+          "company_name": "HDGame",
+          "main_category": "race",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Pocket Champs: 3D-гонки"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1667
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.pocketchamps.game:com.vARDAmirsGameStudio.CutePocketCat3D",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.pocketchamps.game",
+        "title": "Pocket Champs: 3D-гонки",
+        "developer": "Madbox",
+        "developer_id": "5783349908488911518",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.9664633,
+        "ratings": 1260018,
+        "summary": "Тренируйте чемпионов. Выигрывайте в забавных idle-гонках!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.pocketchamps.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.vARDAmirsGameStudio.CutePocketCat3D",
+        "app_name": "Cute Pocket Cat 3D",
+        "company_name": "Aptoide",
+        "search_page": 1,
+        "search_position": 26,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6 < 0.8",
+        "name_similarity": 0.6,
+        "developer_similarity": 0.3077
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.pocketchamps.game:com.vARDAmirsGameStudio.CutePocketCat3DPart2",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.pocketchamps.game",
+        "title": "Pocket Champs: 3D-гонки",
+        "developer": "Madbox",
+        "developer_id": "5783349908488911518",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 3.9664633,
+        "ratings": 1260018,
+        "summary": "Тренируйте чемпионов. Выигрывайте в забавных idle-гонках!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.pocketchamps.game&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.vARDAmirsGameStudio.CutePocketCat3DPart2",
+        "app_name": "Cute Pocket Cat 3D - Part 2",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 25,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.vARDAmirsGameStudio.CutePocketCat3DPart2",
+          "name": "Cute Pocket Cat 3D - Part 2",
+          "company_name": "SingApp",
+          "main_category": "arcade",
+          "downloads_text": "до 100 тыс",
+          "is_aggregator": true,
+          "aggregator_source": "APKPure"
+        }
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5532 < 0.8",
+        "name_similarity": 0.5532,
+        "developer_similarity": 0.1538
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.byv.TheArchers2:com.byv.TheArchers2",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.byv.TheArchers2",
+        "title": "The Archers 2: Стикмен Лучник",
+        "developer": "BYV",
+        "developer_id": "6985261208004197434",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.5247335,
+        "ratings": 368063,
+        "summary": "Игра для 2 или 1 про лук и стрелки, где стикмены человечки VS стрелков лучников!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.byv.TheArchers2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.byv.TheArchers2",
+        "app_name": "The Archers 2",
+        "company_name": "SingApp",
+        "aggregator_source": "APKPure",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 0.6341,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.byv.TheArchers2:com.stickmanarcher.huawei",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.byv.TheArchers2",
+        "title": "The Archers 2: Стикмен Лучник",
+        "developer": "BYV",
+        "developer_id": "6985261208004197434",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.5247335,
+        "ratings": 368063,
+        "summary": "Игра для 2 или 1 про лук и стрелки, где стикмены человечки VS стрелков лучников!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.byv.TheArchers2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.stickmanarcher.huawei",
+        "app_name": "Стикмен Лучник",
+        "company_name": "Суровый Рома ",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": true,
+        "local": {
+          "package_name": "com.stickmanarcher.huawei",
+          "name": "Стикмен Лучник",
+          "company_name": "Суровый Рома ",
+          "main_category": "arcade",
+          "downloads_text": "до 10 тыс",
+          "is_aggregator": false,
+          "aggregator_source": null
+        }
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "The Archers 2: Стикмен Лучник"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.byv.TheArchers2:com.lskgames.archer",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.byv.TheArchers2",
+        "title": "The Archers 2: Стикмен Лучник",
+        "developer": "BYV",
+        "developer_id": "6985261208004197434",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.5247335,
+        "ratings": 368063,
+        "summary": "Игра для 2 или 1 про лук и стрелки, где стикмены человечки VS стрелков лучников!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.byv.TheArchers2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.lskgames.archer",
+        "app_name": "Archer Forest - Лучник",
+        "company_name": "Комзарев Валентин Викторович",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5833 < 0.8",
+        "name_similarity": 0.5833,
+        "developer_similarity": 0.0
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.byv.TheArchers2:com.archer.game",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.byv.TheArchers2",
+        "title": "The Archers 2: Стикмен Лучник",
+        "developer": "BYV",
+        "developer_id": "6985261208004197434",
+        "genre": "Аркады",
+        "installs_text": "50 000 000+",
+        "score": 4.5247335,
+        "ratings": 368063,
+        "summary": "Игра для 2 или 1 про лук и стрелки, где стикмены человечки VS стрелков лучников!",
+        "content_rating": "12+",
+        "url": "https://play.google.com/store/apps/details?id=com.byv.TheArchers2&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.archer.game",
+        "app_name": "Archer - стрельба из лука",
+        "company_name": "Binganne",
+        "search_page": 1,
+        "search_position": 32,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.549 < 0.8",
+        "name_similarity": 0.549,
+        "developer_similarity": 0.1818
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:com.bigcake.android.mahjongmatch:com.zen.mahjong.solitaire.match.daily.puzzle",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.bigcake.android.mahjongmatch",
+        "title": "Ежедневный Маджонг Матч",
+        "developer": "Big Cake",
+        "developer_id": "7018022841734692714",
+        "genre": "Настольные",
+        "installs_text": "10 000 000+",
+        "score": 4.905374,
+        "ratings": 243730,
+        "summary": "Расслабляющий маджонг «найди пару» — играйте офлайн без интернета!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.bigcake.android.mahjongmatch&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.zen.mahjong.solitaire.match.daily.puzzle",
+        "app_name": "Ежедневный дзен-маджонг",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 6,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7826 < 0.8",
+        "name_similarity": 0.7826,
+        "developer_similarity": 0.2667
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.bigcake.android.mahjongmatch:com.hdgame.mahjong.master",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.bigcake.android.mahjongmatch",
+        "title": "Ежедневный Маджонг Матч",
+        "developer": "Big Cake",
+        "developer_id": "7018022841734692714",
+        "genre": "Настольные",
+        "installs_text": "10 000 000+",
+        "score": 4.905374,
+        "ratings": 243730,
+        "summary": "Расслабляющий маджонг «найди пару» — играйте офлайн без интернета!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.bigcake.android.mahjongmatch&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.hdgame.mahjong.master",
+        "app_name": "Mahjong Мастер: Ежедневный матч",
+        "company_name": "HDGame",
+        "search_page": 1,
+        "search_position": 1,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.4286
+      },
+      "absence_state": "not_found_by_search",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.chessimprovement.chessis:com.chessimprovement.chessis",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "com.chessimprovement.chessis",
+        "title": "Chessis: Анализ шахмат",
+        "developer": "Chess Improvement Apps",
+        "developer_id": "8503502301230179627",
+        "genre": "Настольные",
+        "installs_text": "1 000 000+",
+        "score": 4.566845,
+        "ratings": 33570,
+        "summary": "Анализ партий со Stockfish 19: учитесь на ошибках, играйте с умными ботами",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.chessimprovement.chessis&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.chessimprovement.chessis",
+        "app_name": "ChessIs: Шахматный анализатор",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 0.6531,
+        "developer_similarity": 0.2759
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.chessimprovement.chessis:cc.chess",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.chessimprovement.chessis",
+        "title": "Chessis: Анализ шахмат",
+        "developer": "Chess Improvement Apps",
+        "developer_id": "8503502301230179627",
+        "genre": "Настольные",
+        "installs_text": "1 000 000+",
+        "score": 4.566845,
+        "ratings": 33570,
+        "summary": "Анализ партий со Stockfish 19: учитесь на ошибках, играйте с умными ботами",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.chessimprovement.chessis&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "cc.chess",
+        "app_name": "Chess Шахматы",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 15,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7059 < 0.8",
+        "name_similarity": 0.7059,
+        "developer_similarity": 0.4138
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:com.chessimprovement.chessis:com.idchess.idchess",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "com.chessimprovement.chessis",
+        "title": "Chessis: Анализ шахмат",
+        "developer": "Chess Improvement Apps",
+        "developer_id": "8503502301230179627",
+        "genre": "Настольные",
+        "installs_text": "1 000 000+",
+        "score": 4.566845,
+        "ratings": 33570,
+        "summary": "Анализ партий со Stockfish 19: учитесь на ошибках, играйте с умными ботами",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=com.chessimprovement.chessis&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.idchess.idchess",
+        "app_name": "idChess – играй в шахматы",
+        "company_name": "Friflex",
+        "search_page": 1,
+        "search_position": 4,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6364 < 0.8",
+        "name_similarity": 0.6364,
+        "developer_similarity": 0.069
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:coloring.color.number.happy.paint.art.drawing.puzzle",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "app_name": "Tap Color Lite:Color by Number",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          }
+        ],
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.3478
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.app.zeruf.tapcolor",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.app.zeruf.tapcolor",
+        "app_name": "Tap Color",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Tap Color Pro"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3478
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.Dynamics.Game.Color_Tap",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.Dynamics.Game.Color_Tap",
+        "app_name": "Color Tap",
+        "company_name": "Aptoide",
+        "aggregator_source": "Aptoide",
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Tap Color Pro"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.3478
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.example.gamex",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.example.gamex",
+        "app_name": "Color Tap",
+        "company_name": "Шагидуллин Нурислам Юсупович",
+        "aggregator_source": null,
+        "unavailable_location": false,
+        "card_verified": true,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "possible_match",
+        "confidence": "low",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "search",
+            "query": "Tap Color Pro"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.0909
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.designer.colorpro",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.designer.colorpro",
+        "app_name": "ColorPro",
+        "company_name": "Martin Maël ",
+        "search_page": 1,
+        "search_position": 18,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.7619 < 0.8",
+        "name_similarity": 0.7619,
+        "developer_similarity": 0.2222
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.puzzlegame.jigsaw.number",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "coloring.color.number.happy.paint.art.drawing.puzzle",
+        "title": "Tap Color Pro",
+        "developer": "Tap Color Studio",
+        "developer_id": "5856605683749980744",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.264151,
+        "ratings": 220138,
+        "summary": "Начните блаженный опыт раскрашивания прямо сейчас!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=coloring.color.number.happy.paint.art.drawing.puzzle&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.puzzlegame.jigsaw.number",
+        "app_name": "Tap Color Jigsaw",
+        "company_name": "SingApp",
+        "search_page": 1,
+        "search_position": 5,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6897 < 0.8",
+        "name_similarity": 0.6897,
+        "developer_similarity": 0.1739
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись",
+        "совпадение по названию требует подтверждения человеком"
+      ]
+    },
+    {
+      "pair_id": "r3:onet.tile.match.puzzle.android:onet.tile.match.puzzle.android",
+      "run_id": 3,
+      "origin": "auto_proposal",
+      "gp": {
+        "app_id": "onet.tile.match.puzzle.android",
+        "title": "Onet Puzzle - Игра Матч Плитки",
+        "developer": "Infinite Joy Ltd.",
+        "developer_id": "Infinite+Joy+Ltd.",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.5416665,
+        "ratings": 120553,
+        "summary": "Соедините одинаковые плитки, чтобы очистить поле. Расслабляющая загадка памяти!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=onet.tile.match.puzzle.android&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "onet.tile.match.puzzle.android",
+        "app_name": "Onet Puzzle",
+        "company_name": "GoodApp",
+        "aggregator_source": "внешнего источника",
+        "unavailable_location": false,
+        "card_verified": null,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": "same_package",
+        "confidence": "high",
+        "effective_state": "proposed",
+        "checks": [
+          {
+            "check": "package",
+            "query": null
+          },
+          {
+            "check": "search",
+            "query": "Onet Puzzle - Игра Матч Плитки"
+          }
+        ],
+        "name_similarity": 1.0,
+        "developer_similarity": 0.1739
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:onet.tile.match.puzzle.android:animal.connect.relax.match.puzzle",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "onet.tile.match.puzzle.android",
+        "title": "Onet Puzzle - Игра Матч Плитки",
+        "developer": "Infinite Joy Ltd.",
+        "developer_id": "Infinite+Joy+Ltd.",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.5416665,
+        "ratings": 120553,
+        "summary": "Соедините одинаковые плитки, чтобы очистить поле. Расслабляющая загадка памяти!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=onet.tile.match.puzzle.android&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "animal.connect.relax.match.puzzle",
+        "app_name": "Animal Onet Puzzle",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 34,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.6667 < 0.8",
+        "name_similarity": 0.6667,
+        "developer_similarity": 0.1739
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    },
+    {
+      "pair_id": "r3:onet.tile.match.puzzle.android:com.beauties.onet.match.puzzle",
+      "run_id": 3,
+      "origin": "auto_rejected",
+      "gp": {
+        "app_id": "onet.tile.match.puzzle.android",
+        "title": "Onet Puzzle - Игра Матч Плитки",
+        "developer": "Infinite Joy Ltd.",
+        "developer_id": "Infinite+Joy+Ltd.",
+        "genre": "Настольные",
+        "installs_text": "50 000 000+",
+        "score": 4.5416665,
+        "ratings": 120553,
+        "summary": "Соедините одинаковые плитки, чтобы очистить поле. Расслабляющая загадка памяти!",
+        "content_rating": "3+",
+        "url": "https://play.google.com/store/apps/details?id=onet.tile.match.puzzle.android&hl=ru&gl=ru"
+      },
+      "rs": {
+        "package_name": "com.beauties.onet.match.puzzle",
+        "app_name": "Beauties Onet: Матч Пазл",
+        "company_name": "GoodApp",
+        "search_page": 1,
+        "search_position": 2,
+        "in_local_catalog": false,
+        "local": null
+      },
+      "pipeline": {
+        "relation": null,
+        "reason": "название не совпадает: 0.5 < 0.8",
+        "name_similarity": 0.5,
+        "developer_similarity": 0.1739
+      },
+      "absence_state": "found",
+      "unknowns": [
+        "установка и запуск не проверялись"
+      ]
+    }
+  ]
+}

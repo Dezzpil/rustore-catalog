@@ -1,0 +1,22 @@
+{
+  "notebook_cells": 44,
+  "executed_code_cells": 27,
+  "errors": [],
+  "code_cells_without_output": [],
+  "live_counts_unchanged": {
+    "games": 10664,
+    "gap_candidates": 767,
+    "gap_links": 197,
+    "analysis_drafts": 705,
+    "crawl_runs": 8
+  },
+  "report": {
+    "bytes": 1476436,
+    "status": "PASS",
+    "responsive_widths": [
+      320,
+      360,
+      480
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "browser": "Chromium headless via CDP",
+  "viewport": "360x800",
+  "file_bytes": 1476436,
+  "metrics": {
+    "viewport": 360,
+    "documentWidth": 360,
+    "bodyWidth": 360,
+    "sections": 7,
+    "svgCharts": 5,
+    "images": 57,
+    "brokenImages": 0,
+    "candidateCards": 12,
+    "visibleCandidates": 12,
+    "tocTargetsMissing": 0,
+    "excludedRows": 85,
+    "csp": "default-src 'none'; img-src data: file:; style-src 'unsafe-inline'; script-src 'sha256-FnZxatTeMAIMse/APuiFghmRHmhqIaRiCQYtRpH1kQw='; base-uri 'none'; form-action 'none'; connect-src 'none'",
+    "title": "Первая игра в RuStore — EDA и кандидаты"
+  },
+  "filters": {
+    "pass": 10,
+    "control": 2,
+    "L1": 5,
+    "all": 12
+  },
+  "responsive": {
+    "320": {
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320
+    },
+    "360": {
+      "viewport": 360,
+      "documentWidth": 360,
+      "bodyWidth": 360
+    },
+    "480": {
+      "viewport": 480,
+      "documentWidth": 480,
+      "bodyWidth": 480
+    }
+  },
+  "toc_hash_after_click": "#candidates",
+  "external_requests": [],
+  "console_errors": [],
+  "screenshots": [
+    "report_mobile_top.png",
+    "report_mobile_candidate.png"
+  ]
+}

@@ -1,0 +1,9 @@
+id,started_at,finished_at,status,max_pages,params,stop_reason
+1,2026-12-05 13:30:12.428022+00:00,2026-12-05 13:31:08.479448+00:00,finished,1,"{""delay"": 1.2, ""categories"": [""puzzle""]}",
+2,2026-12-05 13:39:02.332638+00:00,,stopped,6,"{""delay"": 1.2, ""categories"": [""puzzle"", ""casual"", ""arcade""]}",
+3,2026-12-05 13:44:15.188499+00:00,2026-12-05 13:48:17.768978+00:00,finished,1,"{""delay"": 1.2, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""tabletop"", ""racing"", ""slots"", ""shooter"", ""adventure""]}",
+4,2026-12-05 13:49:19.967853+00:00,,stopped,1,"{""delay"": 0.8, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""tabletop"", ""racing"", ""slots"", ""shooter"", ""adventure""]}",
+5,2026-12-05 13:50:26.746536+00:00,2026-12-05 13:54:36.759574+00:00,finished,1,"{""delay"": 0.8, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""adventure"", ""shooter"", ""race"", ""word"", ""quiz""]}",
+6,2026-12-05 13:59:21.774745+00:00,,stopped,3,"{""delay"": 0.8, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""adventure"", ""shooter"", ""race"", ""word"", ""quiz""]}",
+7,2026-12-05 14:13:14.130148+00:00,2026-12-05 15:31:36.721845+00:00,finished,12,"{""delay"": 1.2, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""adventure"", ""shooter"", ""race"", ""word"", ""quiz""]}",
+8,2026-12-05 23:03:43.609347+00:00,2026-12-06 03:38:30.445994+00:00,finished,42,"{""delay"": 1.2, ""categories"": [""puzzle"", ""casual"", ""arcade"", ""adventure"", ""shooter"", ""race"", ""word"", ""quiz""]}",

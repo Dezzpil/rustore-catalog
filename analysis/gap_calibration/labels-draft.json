@@ -1,0 +1,1304 @@
+{
+ "pairs": {
+  "r3:com.axlebolt.standoff2:com.axlebolt.standoff2": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (внешний источник)"
+  },
+  "r3:com.axlebolt.standoff2:com.ggstands.app": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; GGSTANDOFF — приложение со стендами и скинами для Standoff 2, не сама игра"
+  },
+  "r3:com.axlebolt.standoff2:com.turbostudio.standoff": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет, разработчик и механика: кликер по мотивам"
+  },
+  "r3:com.axlebolt.standoff2:com.valeryinc.CaseSimulatorforStandoff2": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "симулятор кейсов по мотивам; другой пакет и разработчик"
+  },
+  "r3:com.gamedevltd.modernstrike:com.Mintah.ModernCannonStrike": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт (артиллерия)"
+  },
+  "r3:com.gamedevltd.modernstrike:com.gdp.gungame.fps.commando.strike.shooting.games": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.Shooter.ModernWarfront:com.mtstudio.tankbattle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт (танковый шутер другой студии)"
+  },
+  "r3:com.Shooter.ModernWarfront:com.divmob.tankbattle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.Shooter.ModernWarfront:com.WazalGames.ElvoTanksBattles": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.Shooter.ModernWarfront:com.tbegames.and.tank_world_battle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.bountyofone.premium.mobile.gp:com.Bravestars.Stick.Fight.ShadowOfDeath2": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет, разработчик и жанр"
+  },
+  "r3:com.bountyofone.premium.mobile.gp:com.anndconsulting.bitcoinclickerdeluxe": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.kumobius.android.walljumper:com.kumobius.android.walljumper": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (Aptoide)"
+  },
+  "r3:com.kumobius.android.walljumper:com.jump.monkey.ru": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик (Fruit-Born Game); название содержит «Wall Kickers», механика прыжков от стен — клон"
+  },
+  "r3:com.kumobius.android.walljumper:ru.twentyonedigital.wallkickers": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет, частный разработчик; клон по названию и механике"
+  },
+  "r3:com.kumobius.android.walljumper:com.CoolGamez.Ballkicker": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; мяч, а не прыжки по стенам"
+  },
+  "r3:com.kumobius.android.walljumper:puzzle.spider.kid.high": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.kumobius.android.walljumper:com.enotessa.neoncyberwallkicker": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.sybogames.subway.surfers.game:com.sybogames.subway.surfers.game": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (внешний источник)"
+  },
+  "r3:com.sybogames.subway.surfers.game:com.SubwaySurfers.SubwayQuiz": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "викторина по мотивам; другой пакет и разработчик"
+  },
+  "r3:com.sybogames.subway.surfers.game:com.tom.subway.skate.surfer": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.imangi.templerun2": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (Aptoide)"
+  },
+  "r3:com.imangi.templerun2:com.imangi.templerun": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Temple Run — первая часть того же издателя, другой продукт и пакет"
+  },
+  "r3:com.imangi.templerun2:com.bitgame.temple.dashpro1": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.imangi.templerun2:com.strange.templerun": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Temple Run 3 — другой пакет и разработчик"
+  },
+  "r3:com.imangi.templerun2:com.siddiquishadab888.temple_run": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.imangi.templerun2:com.whitediamond.zombierun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.bestappskeys.castlerun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.redberiapps.mountain.temple.castlerun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.insasofttech.arabiannightrun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.orange.temple.escape.endless.run": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.anegame.snowtemplerun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.Nbify.cinderella.run.temple": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.KarlMarxx.TerribleRun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.imangi.templerun2:com.YsoCorp.MobileRun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.fungames.battletanksbeta:com.fungames.battletanksbeta": {
+   "case": "same_package_other_title",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; название в RuStore «War Machines: Tanks Battle Game», карточка из APKPure"
+  },
+  "r3:com.fungames.battletanksbeta:com.volvapps.tk2.ru": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.fungames.battletanksbeta:com.xtornado.militarytanks": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.nintendo.zara:com.nintendo.zara": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (APKPure)"
+  },
+  "r3:com.nintendo.zara:com.kgothers.super.mario.world": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:ru.RetroMario": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:com.pro.superr.mario": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:com.supermario.bros2.game": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:com.kgothers.spuer.mario.racing": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:com.memorymakers.supermariotwobz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.nintendo.zara:com.Super.Mario.Clicker": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.stickman.dragon.fight.stick.warriors.stickmanwarriors": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (внешний источник)"
+  },
+  "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.fx.StickmanDragonBallFight": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.stickman.supreme.clash.fight.game": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:net.playtouch.stickmanfightereb.tv": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.stickman.dragon.fight.stick.warriors.stickmanwarriors:com.Super.Stickman.Dragon": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.riseuplabs.meenagame2:com.freegame.allgames": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.riseuplabs.meenagame2:com.suduck.upgradethegame": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.mgif.ball.v:com.FDGEntertainment.redball4.gp": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Red Ball 4 — другой продукт другого издателя"
+  },
+  "r3:com.mgif.ball.v:com.sohdev.redball": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Red Ball 5 — другой пакет и издатель"
+  },
+  "r3:com.mgif.ball.v:com.brainbooststudio.redball5": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.mgif.ball.v:com.knst.rust.ballsorter": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.eg.horrortale:com.eg.horrortale": {
+   "case": "same_package_two_stores",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка без агрегатора, компания Euphoria Games"
+  },
+  "r3:com.eg.horrortale:com.eg.horrortale3": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Horror Tale 3 — другая часть, другой пакет"
+  },
+  "r3:com.eg.horrortale:com.eg.horrortale2": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Horror Tale 2 — другая часть, другой пакет"
+  },
+  "r3:com.studiowildcard.arkuse:com.GameStudio1453.BmwCarSimulatorGame2022": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет, разработчик и жанр"
+  },
+  "r3:com.studiowildcard.arkuse:com.clans.ultimate.wolfsimulator": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.LinkedSquad.SchoolBoyRunaway:com.LinkedSquad.SchoolBoyRunaway": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (внешний источник)"
+  },
+  "r3:com.LinkedSquad.SchoolBoyRunaway:com.terminator1998.angryschoolboy": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.LinkedSquad.SchoolBoyRunaway:com.test.school.boy.runaway": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:fall.stars.race:com.fall.gangs.test": {
+   "case": "other_regional_build",
+   "verdict": "same_game",
+   "basis": "то же название и описание; пакет com.fall.gangs.test — тестовая сборка, карточка из Aptoide"
+  },
+  "r3:com.matryoshka.royal.cooking.kitchen.madness:com.matryoshka.royal.cooking.kitchen.madness.rustore": {
+   "case": "other_regional_build",
+   "verdict": "same_game",
+   "basis": "тот же разработчик Matryoshka и название; отдельная сборка для RuStore с суффиксом .rustore"
+  },
+  "r3:com.matryoshka.royal.cooking.kitchen.madness:com.GiantTooth.RoyalKitchen": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.matryoshka.royal.cooking.kitchen.madness:com.russiankuhnaigra": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.robtopx.geometryjump:com.robtopx.geometrydashmeltdown": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "Geometry Dash Meltdown — отдельное приложение RobTop"
+  },
+  "r3:com.robtopx.geometryjump:com.cyberpix.geometry.balls.bricks.breaker": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.fx.GeometryDashMazeMaps": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.geometry.dashnow.arowflash": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.CodeApp.DashIron": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.rainbow.block.geo.dash.rythm.action.platform.jump.games": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.farenlait.GeometryDashDragon": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.Geometry.Dash.Stars": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.geometrymagic.jumpdashline": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.fx.GeometryDashJump": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.skibidi.geometrydash.game": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.FeniksDev.GeometryDashMinecraftSkins": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.robtopx.geometryjump:com.wave.dash": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.robtopx.geometryjump:com.Dopamine.RunCube": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.robtopx.geometryjump:com.xelluf.geovibes": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.robtopx.geometryjump:com.htmltoapk.geometryjump": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:com.playcreek.DeathWorm_Free:com.playcreek.DeathWorm_Free": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором, официальной публикации нет (Aptoide)"
+  },
+  "r3:com.playcreek.DeathWorm_Free:com.multicastgames.snake": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.playcreek.DeathWorm_Free:com.cryogenlab.zombie_war_outbreak": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.pocketchamps.game:com.hdgame.Car3D": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; общее только «3D-гонки»"
+  },
+  "r3:com.pocketchamps.game:com.vARDAmirsGameStudio.CutePocketCat3D": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.pocketchamps.game:com.vARDAmirsGameStudio.CutePocketCat3DPart2": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.byv.TheArchers2:com.byv.TheArchers2": {
+   "case": "same_package_other_title",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; название в RuStore «The Archers 2», карточка из APKPure"
+  },
+  "r3:com.byv.TheArchers2:com.stickmanarcher.huawei": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "«Стикмен Лучник» — другой пакет и разработчик"
+  },
+  "r3:com.byv.TheArchers2:com.lskgames.archer": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.byv.TheArchers2:com.archer.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.bigcake.android.mahjongmatch:com.zen.mahjong.solitaire.match.daily.puzzle": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "«Ежедневный дзен-маджонг» — другой пакет и разработчик"
+  },
+  "r3:com.bigcake.android.mahjongmatch:com.hdgame.mahjong.master": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.chessimprovement.chessis:com.chessimprovement.chessis": {
+   "case": "same_package_other_title",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; название «ChessIs: Шахматный анализатор», карточка из внешнего источника"
+  },
+  "r3:com.chessimprovement.chessis:cc.chess": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:com.chessimprovement.chessis:com.idchess.idchess": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:coloring.color.number.happy.paint.art.drawing.puzzle": {
+   "case": "same_package_other_title",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; название «Tap Color Lite: Color by Number», карточка из Aptoide"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.app.zeruf.tapcolor": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет; описание карточки — общая «головоломка», не та же игра"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.Dynamics.Game.Color_Tap": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.example.gamex": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.designer.colorpro": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:coloring.color.number.happy.paint.art.drawing.puzzle:com.puzzlegame.jigsaw.number": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; тематически похожая игра, не тот же продукт"
+  },
+  "r3:onet.tile.match.puzzle.android:onet.tile.match.puzzle.android": {
+   "case": "same_package_other_title",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; название в RuStore «Onet Puzzle», карточка из внешнего источника"
+  },
+  "r3:onet.tile.match.puzzle.android:animal.connect.relax.match.puzzle": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; другая игра того же жанра"
+  },
+  "r3:onet.tile.match.puzzle.android:com.beauties.onet.match.puzzle": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; другая игра того же жанра"
+  },
+  "r3:fall.stars.race:com.brames.satisfect.sorting.challenge": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет, разработчик и механика (сортировка), не бег"
+  },
+  "r3:fall.stars.race:com.superwings.jettrun": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; бег с самолётами, не та же игра"
+  },
+  "r4:com.gg.citysecrets:com.foranj.mergedetective": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Мерж Детектив» — тематически похожая игра, не тот же продукт"
+  },
+  "r4:com.gg.citysecrets:com.puzzlecrafter.tayny_doma": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Тайны Дома» — другая игра"
+  },
+  "r4:triple.sorting.bubble.fish.match:bird.sort.puzzle.color.brain.sorting.animal.relax": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Bird Sort Puzzle — другая игра"
+  },
+  "r4:triple.sorting.bubble.fish.match:com.goods.triple.match.puzzle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Shelf Sort Puzzle — другая игра"
+  },
+  "r4:sort.casual.color.cat.puzzle.match:nuts.sort.bolts.nut.color.game.free.screw.puzzle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Nut Sort — другая игра"
+  },
+  "r4:sort.casual.color.cat.puzzle.match:com.gamehw.hexasort": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Hexa Sort — другая игра"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:easy.sudoku.puzzle.solver.free": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка RuStore собрана агрегатором Aptoide, официальной публикации нет; название локализовано на английский"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.brainatee.killer.sudoku.sumdoku.number.puzzle.free": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:sudoku.puzzle.free.game.brain": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.titw52.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.elshad.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.puzzle.sudokugarden": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:org.qtproject.hexsudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:ru.sovietwave.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.prismfosdfrge.sudoku.pfqdsaper": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:killer.sudoku.free.brain.puzzle": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:ru.rustore.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:ru.dmitry.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.lutfullo.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:ru.sudoku.game": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.yourname.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»"
+  },
+  "r4:easy.sudoku.puzzle.solver.free:com.seclife.rustore.offline.game.puzzle.sudoku": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Судоку»; автоматика дала medium по похожести разработчика, продукт другой"
+  },
+  "r4:com.homagames.studio.allinhole:com.redlinegames.attackhole": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон жанра black hole, не тот же продукт"
+  },
+  "r4:com.homagames.studio.allinhole:barcelona.wonder.zenhole": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон жанра black hole, не тот же продукт"
+  },
+  "r4:com.homagames.studio.allinhole:com.bg.hole.monster.puzzle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон жанра black hole, не тот же продукт"
+  },
+  "r4:com.homagames.studio.allinhole:com.zxcy.bha": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Black hole Adventure — другая игра"
+  },
+  "r4:com.cleverapps.hustlemerge:com.cleverapps.hustlemerge": {
+   "case": "same_package_two_stores",
+   "verdict": "same_game",
+   "basis": "совпадает пакет и название; издатель в карточке RuStore — другое юрлицо, официальная публикация не подтверждена"
+  },
+  "r4:com.cleverapps.hustlemerge:com.overmobile.container.zamki": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Замки» (Overmobile) — другая игра"
+  },
+  "r4:com.cleverapps.hustlemerge:com.Kray.stroydom": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Строй Дом» — другая игра"
+  },
+  "r4:com.cdg.tictactoe:com.cdg.tictactoe": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из APKPure (SingApp), официальной публикации нет"
+  },
+  "r4:com.cdg.tictactoe:com.cdtgames.TicTacToe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.TicTacToe2Player.XOGame": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:tic.tac.toe.two.player.board.games": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.SHnetworkGames.PuzzleTic": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.TicTacToe.XO2Player": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.algolabstudio.tictac": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:onetap.game.tictactoe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.TicTacToe.XOGame2": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.techyee.tictactoe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.XO.TicTacToee": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.TicTacToe.XOMaster": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.sdkred.tictactoe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.ngoc.tictactoe2player": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.XOTicTacToe.VSAI": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:tic.tac.toe.xoxo.xo.two.player": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:ru.m_klimov.tictactoe_other": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:and.brainworks.fourinarowglow": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.irakli.x0": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.brodski.android.tictactoe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:tictactoe.free.game": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.TicTacToe.Proo": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.simpleappsandgames.tictactoe": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Tic Tac Toe»"
+  },
+  "r4:com.cdg.tictactoe:com.vystudio.tictactoe": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Крестики-нолики сияющие» — другая игра"
+  },
+  "r4:com.hungrystudio.mahjong:com.hungrystudio.mahjong": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), название изменено на «Маджонг Бласт!»"
+  },
+  "r4:com.hungrystudio.mahjong:com.orangeb.mahjong.puzzle.match": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Маджонг Паззл» — другая игра"
+  },
+  "r4:com.hungrystudio.mahjong:com.zibox.moroccantile": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Moroccan Tile — другая игра"
+  },
+  "r4:com.outfit7.mytalkingtomfriends:com.outfit7.mytalkingtomfriends": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из Aptoide, название на английском"
+  },
+  "r4:com.outfit7.mytalkingtomfriends:com.outfit7.mytalkingtomfree": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другая игра серии Outfit7: «Мой Говорящий Том» (com.outfit7.mytalkingtomfree), не «Друзья»"
+  },
+  "r4:com.outfit7.mytalkingtomfriends:com.trneosoft.mytalkingtompuzzle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; пазлы с Томом — другая игра"
+  },
+  "r4:com.outfit7.mytalkingtomfriends:com.trneosoftcolor.talkingtom": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; раскраска с Томом — другая игра"
+  },
+  "r4:com.cyphergames.royalsmash:com.ruos.raycast.royal.puzzle": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Royal Smasher» — клон, не тот же продукт"
+  },
+  "r4:com.cyphergames.royalsmash:com.pnt.brainphysics": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Brain Physics Puzzles — другая игра"
+  },
+  "r4:com.Garawell.BridgeRace:com.shinegames.bridgerace": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "то же название, но в метаданных агрегатора (APKPure) исходный издатель Besure Games, а не Supersonic Studios; продукт другой"
+  },
+  "r4:com.Garawell.BridgeRace:com.bridge.race.buildrun": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Bridge Race»"
+  },
+  "r4:com.Garawell.BridgeRace:com.gamebat.bridgeracerun": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Bridge Race»"
+  },
+  "r4:com.Garawell.BridgeRace:com.adamgames.bridgeracedashchallenge": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Bridge Race»"
+  },
+  "r4:com.Garawell.BridgeRace:com.mizowgames.BrainrotBridgeRace3D": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Bridge Race»"
+  },
+  "r4:com.Garawell.BridgeRace:com.topfreegames.bikeracefreeworld": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Bike Race» — другая игра; автоматика приняла её за совпадение из-за общего слова «Race»"
+  },
+  "r4:com.Garawell.BridgeRace:com.somniumgames.bridgeidle": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Bridge Idle — другая игра"
+  },
+  "r4:com.Garawell.BridgeRace:com.Bingo.BikeRace3D": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; BMX Bike Race — другая игра"
+  },
+  "r4:com.gamehouse.d19.time.management.romance.family.cooking.mystery.emily.murder.mansion.delicious:com.wildlifestudios.free.online.games.suspects": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Suspects: Mystery Mansion — другая игра"
+  },
+  "r4:com.gamehouse.d19.time.management.romance.family.cooking.mystery.emily.murder.mansion.delicious:com.thorium.ho": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Hidden Objects Mystery Mansion — другая игра"
+  },
+  "r4:me.pou.app:me.pou.app": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из Aptoide, официальной публикации нет"
+  },
+  "r4:me.pou.app:me.pou.app3d": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет; Pou 3D — другая игра серии"
+  },
+  "r4:me.pou.app:com.beatstudio.paopao": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; PaoPao — другая игра"
+  },
+  "r4:com.gege.mylittlerestaurant:com.gege.mylittlerestaurant": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), официальной публикации нет"
+  },
+  "r4:com.gege.mylittlerestaurant:ru.moyrestoranchik.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Мой ресторанчик» — другая игра"
+  },
+  "r4:com.gege.mylittlerestaurant:com.IllusionsGames.RestaurantTycoon": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Магнат Ресторана» — другая игра"
+  },
+  "r4:com.fugo.wow:com.fugo.wow": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из APKPure (SingApp), название изменено"
+  },
+  "r4:com.fugo.wow:com.fugo.wowguru": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет того же разработчика; «Words of Wonders» (com.fugo.wowguru) — отдельная игра Fugo"
+  },
+  "r4:com.fugo.wow:com.fugo.wowzen": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет; «Words of Wonders: Zen» — отдельная игра Fugo"
+  },
+  "r4:com.fugo.wow:com.CheeseCharcuterie.Board": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Words of Wonders Quiz — другая игра"
+  },
+  "r4:com.openmygame.magicwordsearch:com.openmygame.magicwordsearch": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), название сокращено до «Магия слов»"
+  },
+  "r4:com.openmygame.magicwordsearch:ws.letras": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по SEO-фразе «игры без интернета», не тот же продукт"
+  },
+  "r4:com.openmygame.magicwordsearch:rus.igry.bez.interneta.na.russkom": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по SEO-фразе «игры без интернета», не тот же продукт"
+  },
+  "r4:com.openmygame.magicwordsearch:ru.gamesggame.ggame": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по SEO-фразе «игры без интернета», не тот же продукт"
+  },
+  "r4:com.openmygame.magicwordsearch:com.theangrykraken.guesstheword": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Cлово. Игры без интернета» — другая игра"
+  },
+  "r4:com.openmygame.magicwordsearch:ru.wordpuzzles.slova": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Слова из слова без интернета» — другая игра"
+  },
+  "r4:com.fugo.wowzen:com.fugo.wowzen": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), официальной публикации нет"
+  },
+  "r4:com.fugo.wowzen:com.CheeseCharcuterie.Board": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Words of Wonders Quiz — другая игра"
+  },
+  "r4:com.fugo.wowzen:com.fugo.wowguru": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет того же разработчика; «Words of Wonders» (com.fugo.wowguru) — отдельная игра Fugo"
+  },
+  "r4:com.fugo.wowzen:com.webelinx.booksofwonders.journey.seek.and.find.games": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Books of Wonders — другая игра"
+  },
+  "r4:com.fugo.wowzen:com.fugo.wow": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет; «Words of Wonders» (com.fugo.wow) — отдельная игра Fugo"
+  },
+  "r4:com.bigstarkids.wordtravel:com.bigstarkids.wordtravel": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), название сокращено до «Город слов»"
+  },
+  "r4:com.bigstarkids.wordtravel:com.word.connect.wows.scapes.crossword": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Город Слов: Слова и Кроссворд» — другая игра"
+  },
+  "r4:com.bigstarkids.wordtravel:com.gorodok.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Города: Игра в слова» — другая игра"
+  },
+  "r4:com.mnogoteams.crossworld:com.mnogoteams.crossworld": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), официальной публикации нет"
+  },
+  "r4:com.mnogoteams.crossworld:com.fun.worldcode.ru": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; World Garden: Кроссворд — другая игра"
+  },
+  "r4:com.mnogoteams.crossworld:com.inertiasoftware.crossstitchworld": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Cross-Stitch World — другая игра"
+  },
+  "r4:com.fugo.wowsolitaire:com.fugo.wowsolitaire": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), официальной публикации нет"
+  },
+  "r4:com.fugo.wowsolitaire:com.tos.wordmaster": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "в метаданных агрегатора (Aptoide) исходный издатель TopOfStack Software, а не Fugo Games; другая игра в слова"
+  },
+  "r4:com.fugo.wowsolitaire:word.search.cross.games": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по слову «Master», не тот же продукт"
+  },
+  "r4:com.fugo.wowsolitaire:com.SmoreGames.WordWinner": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по слову «Master», не тот же продукт"
+  },
+  "r4:com.fugo.wowsolitaire:com.zuuks.word.match.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по слову «Master», не тот же продукт"
+  },
+  "r4:com.fugo.wowsolitaire:com.techarts.typingmaster.fasttyping.wordtyping.fasttypinggame": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по слову «Master», не тот же продукт"
+  },
+  "r4:com.fugo.wowsolitaire:com.easybrain.crossword.puzzles": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по слову «Master», не тот же продукт"
+  },
+  "r4:com.fugo.wowsolitaire:com.learningword.easygame": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Word Match Mastery — другая игра"
+  },
+  "r4:com.fugo.wowsolitaire:com.hitappsgames.ciphermaster": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Cipher Master — другая игра"
+  },
+  "r4:com.coreupapps.azbulsoz:com.coreupapps.azbulsoz": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), название сокращено до «AZbul»"
+  },
+  "r4:com.coreupapps.azbulsoz:com.katanlabs.findtheword": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по «Word Find», не тот же продукт"
+  },
+  "r4:com.coreupapps.azbulsoz:com.KML.WordFind": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по «Word Find», не тот же продукт"
+  },
+  "r4:com.coreupapps.azbulsoz:com.MAZINA.Findtheword": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; совпадение по «Word Find», не тот же продукт"
+  },
+  "r4:com.coreupapps.azbulsoz:com.dss.word.puzzle.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Word Hunt — другая игра"
+  },
+  "r4:com.coreupapps.azbulsoz:com.motasgames.braingamesisland1": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Word Find Game — другая игра"
+  },
+  "r4:de.lotum.whatsinthefoto.us:de.lotum.whatsinthefoto.us": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), официальной публикации нет"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.bestkingdom.picsword": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «4 Pics 1 Word»"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.four.pictures.one.city": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «4 Pics 1 Word»"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.alvgames.guesstheword": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «4 Pics 1 Word»"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.pictoword.picture.wordgame.four.pics.one.word.guessing.games": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «4 Pics 1 Word»"
+  },
+  "r4:de.lotum.whatsinthefoto.us:four.pics.one.words.quiz.guess.word.games.search.puzzle.free": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «4 Pics 1 Word»"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.rvappstudios.two.pics.one.word.puzzle.game": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Word Pics — другая игра"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.funnyquizes.cartooncharacter": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Pics To Words — другая игра"
+  },
+  "r4:de.lotum.whatsinthefoto.us:com.Pic.toWordd": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Pic to Word — другая игра"
+  },
+  "r4:com.sonypicturestelevision.millionaire:com.sonypicturestelevision.millionaire": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из внешнего источника (GoodApp), название на английском"
+  },
+  "r4:com.sonypicturestelevision.millionaire:com.submarineapps.mill": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Миллионер» (Шевчук А.) — другая игра"
+  },
+  "r4:com.sonypicturestelevision.millionaire:com.vg.rs.millionairegdx": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; «Миллионер» (Varrav Games) — другая игра"
+  },
+  "r4:logos.quiz.companies.game:logos.quiz.companies.game": {
+   "case": "aggregator_card",
+   "verdict": "same_game",
+   "basis": "совпадает пакет; карточка из APKPure (SingApp), официальной публикации нет"
+  },
+  "r4:logos.quiz.companies.game:com.tos.logo_quiz_admob": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "в метаданных агрегатора (Aptoide) исходный издатель TopOfStack Software Ltd., а не bubble quiz games"
+  },
+  "r4:logos.quiz.companies.game:com.kolmogames.logoquiz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "в метаданных агрегатора (внешний источник) исходный издатель Kolmo Games, а не bubble quiz games"
+  },
+  "r4:logos.quiz.companies.game:com.taplane.logoquiz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.kawaiicarrot.logoquizita": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.kimoboy.logoquizgame": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.babestudios.blq": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.logo_quiz_1000.by_letters": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.mygamingfever.alogoquiz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.rollingpanda.guessthelogo.quiz.iconmania": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.mobilemagicgames.ultimatelogoquizexpert": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.addictinggame.logoquiz2020": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.yersinapps.app_quiz_logo_car": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.jetmobilelabs.app_quiz_flag_world": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.tabsa.guessit.brand.logos": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:appinventor.ai_mazapps444.MyPassionCar_Logo": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.quizers.logosMarcas.logoquiz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.Toma.GuessTheFoodLogo": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.mtapps.quiz.football_clubs_quiz": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.taplane.logoquizm": {
+   "case": "same_title_different_game",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; клон с тем же названием «Logo Quiz»"
+  },
+  "r4:logos.quiz.companies.game:com.rv.apps.sport": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; SPORTS QUIZ — другая игра"
+  },
+  "r4:logos.quiz.companies.game:ru.diceNinja.quiz": {
+   "case": "thematic_only",
+   "verdict": "different_game",
+   "basis": "другой пакет и разработчик; Smart quiz — другая игра"
+  },
+  "r3:com.studiowildcard.arkuse:com.arksurvival.rustore": {
+   "case": "same_title_different_game",
+   "verdict": "needs_human",
+   "basis": "карточка была в выдаче автоматики, но отклонена по порогу названия; бренд тот же (ARK), издатель другой (FUN INTERACTIVE ENTERTAINMENT LIMITED), версия 1.4.5 против 1.10629, в описании нет упоминания франшизы и карты Island — решить человеку"
+  }
+ }
+}
