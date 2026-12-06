@@ -11,12 +11,19 @@ rustore_catalog/web/dist/
 .impeccable/review/
 .impeccable/mocks/
 .impeccable/live/
+.impeccable/questions/
+.qoder/
 
 vibe_images/
 build/
 
 analysis/.ipynb_checkpoints/
 analysis/out/
+
+# Локальные кэши и логи EDA: в репозитории остаются только отчёты и итоговые выборки.
+eda/data/gp/
+eda/data/visual/
+eda/out/*.log
 
 # Кадры, дампы и транскрипты разбора игр: личные данные владельца не коммитим
 var/analysis/
