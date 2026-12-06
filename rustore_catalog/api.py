@@ -16,6 +16,7 @@ from . import db, live
 from .analysis import gate
 from .api_analysis import router as analysis_router
 from .api_gap import router as gap_router
+from .api_research import router as research_router
 from .crawler import progress
 from .origin import same_origin
 from .sse import sse_frame
@@ -371,6 +372,7 @@ def health():
 # регистрации, и `/{full_path:path}` иначе проглотил бы весь `/api/analysis`.
 app.include_router(analysis_router)
 app.include_router(gap_router)
+app.include_router(research_router)
 
 
 if (DIST_DIR / "assets").is_dir():

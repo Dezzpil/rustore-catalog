@@ -51,6 +51,10 @@ def main():
     w = sub.add_parser("worker", help="воркер разбора: устройство и qodercli, только на хосте")
     w.add_argument("--driver", default=None, choices=["adb", "fake"], help="по умолчанию ANALYSIS_DEVICE_DRIVER")
     w.add_argument("--max-parallel", type=int, default=None, help="слотов; по умолчанию ANALYSIS_MAX_PARALLEL")
+    rd = sub.add_parser("research-deep", help="запустить глубокий разбор выбранных игр исследования")
+    rd.add_argument("research_id", type=int)
+    rw = sub.add_parser("research-card", help="получить карточку и видимые веб-рекомендации RuStore")
+    rw.add_argument("package")
     g = sub.add_parser("gap", help="гэп Google Play → RuStore: план и сбор")
     gsub = g.add_subparsers(dest="gap_cmd", required=True)
     gc = gsub.add_parser("collect", help="план без сети и записи; с --apply — сбор выборки и карточек")
@@ -167,6 +171,12 @@ def main():
                 print("обновлено:", recompute.apply(conn, changes))
             else:
                 print("план: строк к изменению", len(changes), "(запись только с --apply)")
+    elif args.cmd == "research-card":
+        from .research_cli import web_card
+        raise SystemExit(web_card(args.package))
+    elif args.cmd == "research-deep":
+        from .research_cli import deep
+        raise SystemExit(deep(args.research_id))
     elif args.cmd == "worker":
         from .analysis import worker
 

@@ -115,10 +115,11 @@ def install(
     package: str,
     target_ver_code: int | None,
     file_size_mb: float | None,
+    *, installed_only: bool = False,
 ) -> InstallOutcome:
     """Ставит игру через клиент RuStore и возвращает итог."""
     try:
-        return _install(driver, package, target_ver_code, file_size_mb)
+        return _install(driver, package, target_ver_code, file_size_mb, installed_only=installed_only)
     except PackageNotAllowed as exc:
         return _blocked("package_out_of_allowlist", str(exc))
 
@@ -128,6 +129,7 @@ def _install(
     package: str,
     target_ver_code: int | None,
     file_size_mb: float | None,
+    *, installed_only: bool = False,
 ) -> InstallOutcome:
     # Шаг 1: охранки — до любого обращения к стору.
     state = driver.state()
@@ -163,6 +165,8 @@ def _install(
     # поставить её вручную — в RuStore мы не заходим ни при каких обстоятельствах,
     # пока владелец явно не включит `ANALYSIS_ALLOW_STORE_NAVIGATION`. Машинной
     # причины в CHECK-словаре нет, поэтому она едет в свободном `error`.
+    if installed_only:
+        return _blocked(None, "Установите игру на телефон и перезапустите исследование")
     if not settings.analysis_allow_store_navigation:
         return _blocked(
             None,

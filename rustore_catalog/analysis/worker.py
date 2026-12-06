@@ -421,7 +421,10 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
             "SELECT file_size FROM games WHERE package_name = %(pkg)s", {"pkg": package_name}
         ).fetchone()
         size_mb = float(game["file_size"] or 0) / 1024 / 1024 if game else 0.0
-        outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb)
+        if job.get("research_id") is None:
+            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb)
+        else:
+            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb, installed_only=True)
         if outcome.status == "blocked":
             queue.finish(
                 conn, job_id, "blocked", blocked_reason=outcome.blocked_reason, error=outcome.detail or None
@@ -483,7 +486,8 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
 
 
 def _slot(index: int, driver_name: str, agent: AgentFn, stopper: _Stopper, counter: list, counter_lock: threading.Lock,
-          max_jobs: int | None, idle_sec: float, stop_event: threading.Event | None) -> None:
+          max_jobs: int | None, idle_sec: float, stop_event: threading.Event | None,
+          research_id: int | None = None) -> None:
     conn = db.connect()
     try:
         while not stopper.event.is_set() and not (stop_event is not None and stop_event.is_set()):
@@ -499,16 +503,23 @@ def _slot(index: int, driver_name: str, agent: AgentFn, stopper: _Stopper, count
                         ", ".join(str(r["id"]) for r in swept),
                     )
                 if queue.is_paused(conn):
+                    if research_id is not None:
+                        return
                     time.sleep(idle_sec)
                     continue
-                _refresh_drafts(conn)
+                if research_id is None:
+                    _refresh_drafts(conn)
                 serial = _reserve_device(conn, driver_name)
                 if serial is None:
+                    if research_id is not None:
+                        return
                     time.sleep(idle_sec)
                     continue
                 try:
-                    job = queue.claim(conn)
+                    job = queue.claim(conn) if research_id is None else queue.claim(conn, research_id=research_id)
                     if job is None:
+                        if research_id is not None:
+                            return
                         time.sleep(idle_sec)
                         continue
                     _attach_device(conn, serial, job["id"])
@@ -517,7 +528,8 @@ def _slot(index: int, driver_name: str, agent: AgentFn, stopper: _Stopper, count
                 finally:
                     _release_device(conn, serial)
                     maybe_quarantine(conn, serial)
-                _release_taxonomy(conn)
+                if research_id is None:
+                    _release_taxonomy(conn)
                 with counter_lock:
                     counter[0] += 1
                     done = counter[0]
@@ -529,6 +541,8 @@ def _slot(index: int, driver_name: str, agent: AgentFn, stopper: _Stopper, count
                     conn.rollback()
                 except Exception:
                     pass
+                if research_id is not None:
+                    return
                 time.sleep(idle_sec)
     finally:
         try:
@@ -546,6 +560,7 @@ def run(
     install_signals: bool = True,
     idle_sec: float = IDLE_SEC,
     stop_event: threading.Event | None = None,
+    research_id: int | None = None,
 ) -> int:
     """Запустить воркер. Возвращает код возврата процесса.
 
@@ -599,7 +614,7 @@ def run(
     threads = [
         threading.Thread(
             target=_slot,
-            args=(index, driver_name, agent_fn, stopper, counter, counter_lock, max_jobs, idle_sec, stop_event),
+            args=(index, driver_name, agent_fn, stopper, counter, counter_lock, max_jobs, idle_sec, stop_event, research_id),
             name=f"analysis-slot-{index}",
             daemon=True,
         )

@@ -157,7 +157,7 @@ class Crawler:
         self._stop = True
 
 
-def save_game(conn, run_id: int, app: dict):
+def save_game(conn, run_id: int | None, app: dict):
     pkg = app["packageName"]
     rating = app.get("rating") or {}
     downloads_text = app.get("roundedDownloadsText") or app.get("downloads")
@@ -246,6 +246,8 @@ def save_game(conn, run_id: int, app: dict):
             (t["id"], t["label"]),
         )
         conn.execute("INSERT INTO game_tags VALUES (%s,%s) ON CONFLICT DO NOTHING", (pkg, t["id"]))
+    if run_id is None:
+        return
     conn.execute(
         """INSERT INTO game_snapshots(run_id, package_name, rating_avg, rating_votes, downloads_text,
                downloads_bucket, weekly_downloads, monthly_downloads, version_name)

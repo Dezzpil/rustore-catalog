@@ -1,0 +1,2 @@
+ALTER TABLE research_cards
+    ADD COLUMN IF NOT EXISTS unresolved JSONB NOT NULL DEFAULT '[]';

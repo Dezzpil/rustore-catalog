@@ -214,6 +214,13 @@ def build_brief(job: dict, *, catalog: dict | None = None, taxonomy: dict | None
         "action_budget": job.get("action_budget"),
         "network_policy": job.get("network_policy"),
     }
+    if job.get("research_id") is not None:
+        brief["research_id"] = job["research_id"]
+        brief["research_questions"] = (
+            "Зафиксируй основные действия, ограничения и условия победы, вариации уровней, палитру, "
+            "2D/3D, композицию интерфейса, экраны и фактически показанные форматы рекламы. "
+            "Для каждого наблюдения укажи кадр или отметь, что данных нет."
+        )
     if scan_result is not None:
         brief["scan_result"] = scan_result
     instruction = (

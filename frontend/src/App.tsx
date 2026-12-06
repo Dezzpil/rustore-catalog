@@ -10,6 +10,7 @@ import Stats from "./pages/Stats";
 import Gap from "./pages/Gap";
 import Runs from "./pages/Runs";
 import Analysis from "./pages/Analysis";
+import Researches from "./pages/Researches";
 import { duration, num } from "./format";
 
 const ROUTES = [
@@ -20,6 +21,7 @@ const ROUTES = [
   { path: "/stats", label: "Обзор" },
   { path: "/runs", label: "Запуски" },
   { path: "/analysis", label: "Разбор" },
+  { path: "/researches", label: "Исследования" },
 ];
 
 type Route = { path: string; params: URLSearchParams };
@@ -91,6 +93,7 @@ export default function App() {
   const snap = live.snap;
   const news = useNewResults(snap?.analysis?.latest_result_id ?? null);
   const path = route.path;
+  const researchId = /^\/researches\/(\d+)$/.exec(path)?.[1];
   const gapView = path.startsWith("/stats") && route.params.get("view") === "gap";
 
   return (
@@ -145,6 +148,8 @@ export default function App() {
           </>
         ) : path.startsWith("/runs") ? (
           <Runs />
+        ) : path === "/researches" || researchId ? (
+          <Researches id={researchId ? Number(researchId) : undefined} />
         ) : path.startsWith("/analysis") ? (
           <Analysis params={route.params} news={news} />
         ) : (

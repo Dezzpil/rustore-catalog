@@ -91,6 +91,10 @@ def save_result(
 
     fields = summary_fields(payload)
     references = _observed_references(payload)
+    if job.get("research_id") is not None:
+        for eid, item in captured.items():
+            if item.kind == "frame" and not item.suppressed:
+                references.setdefault(eid, 0)
     stored = [eid for eid in references if eid in captured]
     row = conn.execute(
         """

@@ -150,3 +150,15 @@ def parse_downloads(text: str | None) -> dict:
     else:
         out.update(min=value, bucket=value)
     return out
+
+
+def parse_recommendations(html: str) -> list[dict] | None:
+    """RuStore's card carousel, in the order supplied to the page."""
+    stream = rsc_stream(html)
+    data, _ = _decode_value(stream, '"appsSimilar":')
+    if not isinstance(data, dict) or not isinstance(data.get("apps"), list):
+        return None
+    apps = data["apps"]
+    if any(not isinstance(app, dict) or not app.get("packageName") or not app.get("appName") for app in apps):
+        raise ValueError("Неполные данные блока рекомендаций RuStore")
+    return [{"package": app["packageName"], "name": app["appName"]} for app in apps]

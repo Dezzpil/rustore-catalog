@@ -32,6 +32,7 @@ def sandbox_conn(schema: str):
         conn.execute("CREATE TABLE games (package_name TEXT PRIMARY KEY)")
         conn.execute("CREATE TABLE game_tags (package_name TEXT, tag_id INTEGER)")
         conn.execute((db.MIGRATIONS_DIR / "002_analysis.sql").read_text(encoding="utf-8"))
+        conn.execute((db.MIGRATIONS_DIR / "005_research.sql").read_text(encoding="utf-8"))
         conn.execute("INSERT INTO games(package_name) VALUES (%s)", (PACKAGE,))
         conn.commit()
         yield conn

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { analysisApi, api, apiErrorText, MP_HARD_TAG_IDS, type AnalysisMode, type GameDetail } from "../api";
+import { researchApi } from "../researchApi";
 import { dateTime, decimal, num } from "../format";
 
 export default function GameDrawer({ pkg, catNames, onClose }: { pkg: string; catNames: Record<string, string>; onClose: () => void }) {
@@ -8,6 +9,18 @@ export default function GameDrawer({ pkg, catNames, onClose }: { pkg: string; ca
   const [queuedMode, setQueuedMode] = useState<AnalysisMode | null>(null);
   const [queueBusy, setQueueBusy] = useState(false);
   const [queueError, setQueueError] = useState<string | null>(null);
+  const [researchBusy, setResearchBusy] = useState(false);
+
+  const startResearch = async () => {
+    setResearchBusy(true);
+    setQueueError(null);
+    try {
+      const run = await researchApi.create({package: pkg});
+      location.hash = `/researches/${run.id}`;
+    } catch (err) {
+      setQueueError((err as Error).message);
+    } finally { setResearchBusy(false); }
+  };
 
   useEffect(() => {
     let alive = true;
@@ -90,6 +103,9 @@ export default function GameDrawer({ pkg, catNames, onClose }: { pkg: string; ca
               ))}
             </div>
             <div className="d-actions">
+              <button type="button" className="btn" disabled={researchBusy} onClick={() => void startResearch()}>
+                Начать исследование
+              </button>
               <span title={mpBlocked ? mpHint : "Поставить игру в очередь разбора в режиме scan"}>
                 <button
                   type="button"

@@ -76,13 +76,14 @@ def _budgets(mode: str) -> tuple[int, int]:
     return settings.analysis_deep_dive_time_budget_sec, settings.analysis_deep_dive_action_budget
 
 
-def _insert_job(conn, package_name: str, mode: str, origin: str, priority: int, earliest_at, depends_on) -> dict:
+def _insert_job(conn, package_name: str, mode: str, origin: str, priority: int, earliest_at, depends_on,
+                *, research_id: int | None = None) -> dict:
     time_budget, action_budget = _budgets(mode)
     row = conn.execute(
         """INSERT INTO analysis_jobs (package_name, mode, origin, priority, depends_on_job_id, earliest_at,
-               time_budget_sec, action_budget, taxonomy_version, network_policy, target_ver_code)
+               time_budget_sec, action_budget, taxonomy_version, network_policy, research_id, target_ver_code)
            VALUES (%(pkg)s, %(mode)s, %(origin)s, %(priority)s, %(dep)s, %(earliest)s,
-               %(time_budget)s, %(action_budget)s, %(taxonomy)s, %(network)s,
+               %(time_budget)s, %(action_budget)s, %(taxonomy)s, %(network)s, %(research)s,
                (SELECT CASE WHEN g.raw->>'verCode' ~ '^[0-9]+$' THEN (g.raw->>'verCode')::bigint END
                   FROM games g WHERE g.package_name = %(pkg)s))
            ON CONFLICT DO NOTHING
@@ -93,6 +94,7 @@ def _insert_job(conn, package_name: str, mode: str, origin: str, priority: int, 
             "origin": origin,
             "priority": priority,
             "dep": depends_on,
+            "research": research_id,
             "earliest": earliest_at,
             "time_budget": time_budget,
             "action_budget": action_budget,
@@ -147,6 +149,11 @@ def enqueue(conn, package_name: str, mode: str = "scan", origin: str = "manual",
     return _insert_job(conn, package_name, mode, origin, priority, earliest_at, depends_on)
 
 
+def enqueue_research(conn, research_id: int, package: str, position: int) -> dict:
+    """Deep dive reserved for an explicitly started research worker."""
+    return _insert_job(conn, package, "deep_dive", "cli", -position, None, None, research_id=research_id)
+
+
 def halt_path() -> Path:
     """Файл рубильника: работает, даже когда API лежит."""
     return Path(settings.analysis_session_dir) / "HALT"
@@ -160,7 +167,7 @@ def is_paused(conn) -> bool:
     return bool(row["paused"])
 
 
-def claim(conn) -> dict | None:
+def claim(conn, *, research_id: int | None = None) -> dict | None:
     """Захватить следующую задачу. None — очередь пуста или остановлена.
 
     Задача, у которой не выполнена зависимость, в выборку не попадает. Перед
@@ -172,17 +179,17 @@ def claim(conn) -> dict | None:
     while True:
         row = conn.execute(
             """SELECT j.id, j.package_name, j.attempts FROM analysis_jobs j
-               WHERE j.status = 'pending'
+               WHERE j.status = 'pending' AND j.research_id IS NOT DISTINCT FROM %s::bigint
                  AND (j.earliest_at IS NULL OR j.earliest_at <= now())
                  AND (j.depends_on_job_id IS NULL
                       OR EXISTS (SELECT 1 FROM analysis_jobs d
                                  WHERE d.id = j.depends_on_job_id AND d.status = 'done'))
                ORDER BY j.priority DESC, j.id
-               FOR UPDATE SKIP LOCKED LIMIT 1"""
+               FOR UPDATE SKIP LOCKED LIMIT 1""", (research_id,),
         ).fetchone()
         if row is None:
             return None
-        if not classify(conn, row["package_name"]).allowed:
+        if research_id is None and not classify(conn, row["package_name"]).allowed:
             conn.execute(
                 """UPDATE analysis_jobs
                    SET status = 'skipped', blocked_reason = 'multiplayer_discovered',
