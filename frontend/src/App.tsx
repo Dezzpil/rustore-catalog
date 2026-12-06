@@ -7,6 +7,7 @@ import Games from "./pages/Games";
 import Genres from "./pages/Genres";
 import Tags from "./pages/Tags";
 import Stats from "./pages/Stats";
+import Gap from "./pages/Gap";
 import Runs from "./pages/Runs";
 import Analysis from "./pages/Analysis";
 import { duration, num } from "./format";
@@ -90,6 +91,7 @@ export default function App() {
   const snap = live.snap;
   const news = useNewResults(snap?.analysis?.latest_result_id ?? null);
   const path = route.path;
+  const gapView = path.startsWith("/stats") && route.params.get("view") === "gap";
 
   return (
     <div className="app">
@@ -105,6 +107,7 @@ export default function App() {
           ))}
         </nav>
         <div className="top-right">
+          {gapView && <span className="dim">Каталог RuStore</span>}
           {news.count > 0 && (
             <a className="news-chip" href="#/analysis" title="Игры, которые прошли разбор с прошлого визита">
               Новые разборы · {num(news.count)}
@@ -112,11 +115,11 @@ export default function App() {
           )}
           <LiveBadge live={live} />
           <span className="run-chip">run #{snap?.run ? num(snap.run.id) : "—"}</span>
-          <a className="csv-button" href="/api/games.csv" download>
+          <a className="csv-button" href="/api/games.csv" download title={gapView ? "Выгрузка каталога RuStore" : undefined}>
             <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
               <path d="M8 1v9m0 0 3.5-3.5M8 10 4.5 6.5M2 13h12" fill="none" stroke="currentColor" strokeWidth="1.6" />
             </svg>
-            CSV
+            {gapView ? "CSV RuStore" : "CSV"}
           </a>
         </div>
       </header>
@@ -129,7 +132,17 @@ export default function App() {
         ) : path.startsWith("/tags") ? (
           <Tags />
         ) : path.startsWith("/stats") ? (
-          <Stats />
+          <>
+            <nav className="view-switch" aria-label="Представление обзора">
+              <a href="#/stats" aria-current={gapView ? undefined : "page"}>
+                Каталог RuStore
+              </a>
+              <a href="#/stats?view=gap" aria-current={gapView ? "page" : undefined}>
+                Гэп Google Play
+              </a>
+            </nav>
+            {gapView ? <Gap params={route.params} /> : <Stats />}
+          </>
         ) : path.startsWith("/runs") ? (
           <Runs />
         ) : path.startsWith("/analysis") ? (

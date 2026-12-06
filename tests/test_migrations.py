@@ -22,6 +22,15 @@ ANALYSIS_TABLES = {
     "taxonomy_releases",
 }
 
+GAP_TABLES = {
+    "gap_runs",
+    "gap_tasks",
+    "gap_observations",
+    "gap_candidates",
+    "gap_links",
+    "gap_decisions",
+}
+
 
 def test_all_objects_are_created(conn):
     tables = {
@@ -29,6 +38,7 @@ def test_all_objects_are_created(conn):
         for r in conn.execute("SELECT tablename FROM pg_tables WHERE schemaname = current_schema()")
     }
     assert ANALYSIS_TABLES <= tables
+    assert GAP_TABLES <= tables
 
     indexes = {
         r["indexname"]: r["indexdef"]
@@ -44,6 +54,7 @@ def test_all_objects_are_created(conn):
 
     views = {r["viewname"] for r in conn.execute("SELECT viewname FROM pg_views WHERE schemaname = current_schema()")}
     assert "v_analysis_latest" in views
+    assert {"v_gap_links", "v_gap_candidates"} <= views
 
 
 def test_migration_files_are_idempotent(conn):
@@ -55,6 +66,7 @@ def test_migration_files_are_idempotent(conn):
         for r in conn.execute("SELECT tablename FROM pg_tables WHERE schemaname = current_schema()")
     }
     assert ANALYSIS_TABLES <= tables
+    assert GAP_TABLES <= tables
 
 
 def test_migration_never_drops_anything():

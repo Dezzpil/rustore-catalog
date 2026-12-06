@@ -17,6 +17,11 @@ def list_html():
     return (FIX / "category_page.html").read_text(encoding="utf-8")
 
 
+@pytest.fixture(scope="module")
+def search_html():
+    return (FIX / "search_page.html").read_text(encoding="utf-8")
+
+
 def test_app_page(app_html):
     app = parser.parse_app_page(app_html, "com.Playgineers.CarOutJam")
     assert app["appName"] == "Безумная парковка!"
@@ -48,6 +53,25 @@ def test_categories(list_html):
     ids = {c["source_id"] for c in cats}
     assert {"puzzle", "action", "boardAndCard", "rolePlaying"} <= ids
     assert next(c for c in cats if c["source_id"] == "puzzle")["name"] == "Головоломки"
+
+
+def test_search_page(search_html):
+    data = parser.parse_search_page(search_html)
+    assert data["query"] == "clash"
+    assert data["page"] == 0 and data["page_size"] == 36
+    assert data["total"] == 235 and data["total_pages"] == 7
+    assert data["search_query_id"]
+    assert len(data["apps"]) == 36
+    assert all(a.get("packageName") for a in data["apps"])
+    # выдача смешивает игры и приложения: фильтр по appType — на стороне вызывающего
+    types = {a.get("appType") for a in data["apps"]}
+    assert "GAMES" in types
+    assert types - {"GAMES"}
+
+
+def test_search_page_without_results(list_html):
+    with pytest.raises(ValueError):
+        parser.parse_search_page(list_html)
 
 
 @pytest.mark.parametrize(

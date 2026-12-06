@@ -13,6 +13,9 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+# Неофициальный клиент Google Play: версия закреплена, потому что разбор HTML страницы
+# может измениться вместе с сайтом. Адаптер в rustore_catalog/gap/gp.py возвращает проверку TLS.
+gap = ["google-play-scraper==1.2.7"]
 analysis = [
     "pandas>=2.2.3,<3",
     "numpy>=1.26,<3",

@@ -7,6 +7,7 @@ from psycopg.errors import UndefinedTable
 
 from . import crawler, db
 from .analysis import queue
+from .gap import collect
 
 
 def _iso_datetime(raw: str) -> datetime:
@@ -50,6 +51,51 @@ def main():
     w = sub.add_parser("worker", help="воркер разбора: устройство и qodercli, только на хосте")
     w.add_argument("--driver", default=None, choices=["adb", "fake"], help="по умолчанию ANALYSIS_DEVICE_DRIVER")
     w.add_argument("--max-parallel", type=int, default=None, help="слотов; по умолчанию ANALYSIS_MAX_PARALLEL")
+    g = sub.add_parser("gap", help="гэп Google Play → RuStore: план и сбор")
+    gsub = g.add_subparsers(dest="gap_cmd", required=True)
+    gc = gsub.add_parser("collect", help="план без сети и записи; с --apply — сбор выборки и карточек")
+    gc.add_argument("--genres", default=None, help="жанры Google Play через запятую, например GAME_PUZZLE,GAME_RACING")
+    gc.add_argument("--no-hubs", action="store_true", help="не брать хаб /store/games")
+    gc.add_argument("--card-budget", type=int, default=collect.DEFAULT_CARD_BUDGET, help="сколько карточек скачать")
+    gc.add_argument("--search-pages", type=int, default=1, help="глубина поиска RuStore на запрос, страниц по 36 игр")
+    gc.add_argument("--queries", type=int, default=3, help="запросов поиска на кандидата")
+    gc.add_argument("--rs-card-budget", type=int, default=50, help="сколько карточек RuStore проверять за запуск")
+    gc.add_argument("--apply", action="store_true", help="разрешить запросы к магазинам и запись в БД")
+    gw = gsub.add_parser("work", help="одноразовый worker UI-очереди гэпа; без --apply — только план")
+    gw.add_argument("--run-id", type=int, default=None, help="обработать только этот запуск")
+    gw.add_argument("--apply", action="store_true", help="разрешить запросы к магазинам и запись прогресса")
+    gr = gsub.add_parser("resume", help="продолжить прерванный сбор")
+    gr.add_argument("run_id", type=int)
+    gr.add_argument("--stale-sec", type=int, default=120, help="считать задачу зависшей после этого молчания")
+    gr.add_argument("--apply", action="store_true", help="разрешить запросы к магазинам и запись в БД")
+    gm = gsub.add_parser("match", help="этап 2: точная игра в RuStore для кандидатов запуска")
+    gm.add_argument("run_id", type=int)
+    gm.add_argument("--app-id", default=None, help="проверить одного кандидата")
+    gm.add_argument("--limit", type=int, default=None, help="сколько кандидатов проверить за вызов")
+    gm.add_argument("--force", action="store_true", help="пересчитать связи по уже сохранённым наблюдениям")
+    gm.add_argument("--stale-sec", type=int, default=120, help="считать задачу зависшей после этого молчания")
+    gm.add_argument("--apply", action="store_true", help="разрешить запросы к магазинам и запись в БД")
+    ga = gsub.add_parser("analogs", help="этап 3: аналоги и объяснение гэпа; без --apply — только план")
+    ga.add_argument("run_id", type=int)
+    ga.add_argument("--app-id", default=None)
+    ga.add_argument("--limit", type=int, default=None)
+    ga.add_argument("--force", action="store_true", help="пересчитать по сохранённым источникам и новым решениям")
+    ga.add_argument("--taxonomy-version", default=None)
+    ga.add_argument("--query-budget", type=int, default=None, help="попыток поисковых запросов, включая повторы; по умолчанию 20")
+    ga.add_argument("--search-pages", type=int, default=None, help="страниц на запрос; по умолчанию 1")
+    ga.add_argument("--card-budget", type=int, default=None, help="попыток загрузки карточек RuStore, включая повторы; по умолчанию 40")
+    ga.add_argument("--local-limit", type=int, default=None, help="локальных кандидатов на игру; по умолчанию 60")
+    ga.add_argument("--few-analogs-max", type=int, default=None, help="порог малого числа подтверждённых продуктов; по умолчанию 2")
+    ga.add_argument("--max-age-days", type=int, default=None, help="срок актуальности наблюдений; по умолчанию 90 дней")
+    ga.add_argument("--categories", default=None, help="дополнительные жанровые списки RuStore, идентификаторы через запятую")
+    ga.add_argument("--apply", action="store_true")
+    gd = gsub.add_parser("review", help="ручная разметка/решение из JSON; без --apply — проверка файла")
+    gd.add_argument("run_id", type=int)
+    gd.add_argument("--file", required=True, help="JSON: kind=profile, link или same_product")
+    gd.add_argument("--apply", action="store_true")
+    gp = gsub.add_parser("report", help="досье кандидата с аналогами, основаниями и неизвестными полями")
+    gp.add_argument("run_id", type=int)
+    gp.add_argument("--app-id", required=True)
     args = ap.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -126,6 +172,10 @@ def main():
 
         db.migrate()
         raise SystemExit(worker.run(args.driver, max_parallel=args.max_parallel))
+    elif args.cmd == "gap":
+        from .gap import cli as gap_cli
+
+        raise SystemExit(gap_cli.main(args))
 
 
 if __name__ == "__main__":

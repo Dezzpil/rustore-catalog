@@ -61,15 +61,52 @@ def parse_categories(html: str) -> list[dict]:
 def parse_list_page(html: str) -> dict:
     """Страница жанра: {page, page_size, total, total_pages, apps: [...]}."""
     stream = rsc_stream(html)
-    i = stream.find('"appsResponse":{')
-    if i < 0:
+    resp, _ = _decode_value(stream, '"appsResponse":')
+    if resp is None:
         raise ValueError("appsResponse not found")
-    resp, _ = _decoder.raw_decode(stream, i + len('"appsResponse":'))
     return {
         "page": resp.get("pageNumber"),
         "page_size": resp.get("pageSize"),
         "total": resp.get("totalElements"),
         "total_pages": resp.get("totalPages"),
+        "apps": resp.get("content") or [],
+    }
+
+
+def _decode_value(stream: str, key: str, start: int = 0, end: int | None = None):
+    """Значение ключа в окне потока: (значение, индекс конца) или (None, -1)."""
+    i = stream.find(key, start, len(stream) if end is None else end)
+    if i < 0:
+        return None, -1
+    j = i + len(key)
+    while j < len(stream) and stream[j] in " \t\n":
+        j += 1
+    value, value_end = _decoder.raw_decode(stream, j)
+    return value, value_end
+
+
+def parse_search_page(html: str) -> dict:
+    """Страница поиска: {query, page, page_size, total, total_pages, search_query_id, apps}.
+
+    Выдача лежит в объекте `searchResult`, а исходный запрос — в обёртке рядом с ним.
+    Пагинация — в пути (`/catalog/search/page-2?query=…`), pageNumber начинается с нуля.
+    """
+    stream = rsc_stream(html)
+    key_at = stream.find('"searchResult":')
+    if key_at < 0:
+        raise ValueError("searchResult not found")
+    resp, resp_end = _decode_value(stream, '"searchResult":', key_at)
+    window = 2000
+    query, _ = _decode_value(stream, '"query":', resp_end, min(len(stream), resp_end + window))
+    if query is None:
+        query, _ = _decode_value(stream, '"query":', max(0, key_at - window), key_at)
+    return {
+        "query": query,
+        "page": resp.get("pageNumber"),
+        "page_size": resp.get("pageSize"),
+        "total": resp.get("totalElements"),
+        "total_pages": resp.get("totalPages"),
+        "search_query_id": resp.get("searchQueryId"),
         "apps": resp.get("content") or [],
     }
 
