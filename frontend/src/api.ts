@@ -451,6 +451,8 @@ export const api = {
   tags: (category?: string) => getJSON<Tag[]>(`/api/tags${category ? `?category=${encodeURIComponent(category)}` : ""}`),
   stats: () => getJSON<Stats>("/api/stats"),
   runs: () => getJSON<RunRow[]>("/api/runs"),
+  startRun: (options: { max_pages?: number; categories?: string[] }) =>
+    sendJSON<{ id: number }>("/api/runs", "POST", options),
   finishRun: (id: number, reason: string) => sendJSON<Run>(`/api/runs/${id}:finish`, "POST", { reason }),
 };
 

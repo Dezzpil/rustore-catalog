@@ -210,10 +210,68 @@ def test_launch_argv(make_driver):
     ]
 
 
+def test_restart_argv_kills_the_process_without_touching_storage(make_driver):
+    """Перезапуск — `force-stop` + лаунчер: `pm clear` стёр бы прогресс владельца."""
+    driver, fake = make_driver()
+    driver.restart(JOB)
+    assert fake.calls == [
+        [ADB, "-s", SERIAL, "shell", "am", "force-stop", JOB],
+        [ADB, "-s", SERIAL, "shell", "monkey", "-p", JOB, "-c", "android.intent.category.LAUNCHER", "1"],
+    ]
+
+
+def test_restart_refuses_a_foreign_package(make_driver):
+    driver, fake = make_driver()
+    with pytest.raises(PackageNotAllowed):
+        driver.restart("com.other.app")
+    assert fake.calls == []
+
+
+def test_set_network_reports_the_measured_state_not_the_command(make_driver):
+    """`svc data disable` на One UI отдаёт 0 и не двигает `mobile_data`.
+
+    Поэтому ответ строится по замеру после команды: «выключили» без замера — это
+    правдоподобная ложь, на которой агент пишет офлайн-проверку живого LTE.
+    """
+    driver, fake = make_driver(
+        {
+            ("shell", "settings", "get", "global", "mobile_data"): b"1\n",
+            (
+                "shell", "dumpsys", "connectivity", "|", "grep", "-m1", "Active default network"
+            ): b"Active default network: 110\n",
+        }
+    )
+
+    measured = driver.set_network(False)
+
+    svc = [call[-3:] for call in fake.calls if "svc" in call]
+    assert svc == [["svc", "wifi", "disable"], ["svc", "data", "disable"]]
+    assert measured["effective"] is False
+    assert measured["after"] == {"wifi": True, "mobile_data": True, "active_network": "110"}
+
+
+def test_set_network_off_is_only_off_when_no_route_is_active(make_driver):
+    driver, fake = make_driver(
+        {
+            ("shell", "settings", "get", "global", "wifi_on"): b"0\n",
+            ("shell", "settings", "get", "global", "mobile_data"): b"0\n",
+            (
+                "shell", "dumpsys", "connectivity", "|", "grep", "-m1", "Active default network"
+            ): b"Active default network: none\n",
+        }
+    )
+
+    measured = driver.set_network(False)
+
+    assert measured["effective"] is True
+    assert measured["after"]["active_network"] is None
+
+
 def test_open_store_page_argv(make_driver):
     driver, fake = make_driver()
     driver.open_store_page(JOB)
     assert fake.calls == [
+        [ADB, "-s", SERIAL, "shell", "am", "force-stop", STORE],
         [
             ADB,
             "-s",
@@ -227,7 +285,7 @@ def test_open_store_page_argv(make_driver):
             f"https://apps.rustore.ru/app/{JOB}",
             "-p",
             STORE,
-        ]
+        ],
     ]
 
 
@@ -791,3 +849,39 @@ def test_cleanup_respects_setting(fast, monkeypatch):
     driver = RecordingDriver(state=make_state())
     assert store.cleanup(driver, JOB, installed_by_job=True) is False
     assert driver.calls == []
+
+
+# ---------- кнопка установки против чужих карточек (живой дамп 2026-12-07) ----------
+
+
+def test_install_taps_the_game_button_not_a_recommendation(fast, store_allowed):
+    """Плитки «Специально для вас» несут те же подписи «Скачать»/«Открыть».
+
+    Прежний поиск брал первую подходящую кнопку на странице и ставил владельцу
+    чужое приложение (`com.vg.rs.iloveftd`, 2026-12-07).
+    """
+    driver = RecordingDriver(
+        state=make_state(),
+        versions={JOB: [None, 77], STORE: [1234]},
+        dumps=[screen("store_page_with_recommendations.xml")],
+    )
+    outcome = store.install(driver, JOB, 42, 10, app_name="Arrows – Puzzle Escape")
+    assert outcome.status == "installed"
+    taps = [call for call in driver.calls if call[0] == "tap"]
+    # Кнопка самой игры: контейнер [53,572][1027,698] → центр (540, 635).
+    assert taps[0] == ("tap", 540, 635)
+    # Плитка «Открыть приложение Найди отличия» стоит в (912, 1229) — её не трогали.
+    assert ("tap", 912, 1229) not in taps
+
+
+def test_install_refuses_another_games_card(fast, store_allowed):
+    """Чужое приложение со страницы: кнопки установки нет — задача блокируется."""
+    driver = RecordingDriver(
+        state=make_state(),
+        versions={JOB: [None], STORE: [1234]},
+        dumps=[screen("store_page_with_recommendations.xml")] * store.BUTTON_LOOKUP_TRIES,
+    )
+    outcome = store.install(driver, JOB, 42, 10, app_name="Другая Игра")
+    assert outcome.status == "blocked"
+    assert outcome.blocked_reason == "no_install_button"
+    assert not [call for call in driver.calls if call[0] == "tap"]

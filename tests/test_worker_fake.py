@@ -91,7 +91,26 @@ def wired(sandbox_schema, tmp_path, monkeypatch):
     return session
 
 
-def _catalog_for(package: str) -> list[dict]:
+def _store_page_for(package: str, title: str) -> str:
+    """Страница стора своей игры: заголовок с названием и кнопка «Скачать».
+
+    Название на странице обязательно: установщик сверяет его с каталожным, чтобы
+    не тапнуть кнопку чужой карточки на той же странице.
+    """
+    return fake_catalog.hierarchy(
+        fake_catalog.node(title, bounds="[0,100][1080,200]", package="ru.vk.store"),
+        fake_catalog.node(
+            "Скачать",
+            resource_id="ru.vk.store:id/btn_install",
+            cls="android.widget.Button",
+            clickable=True,
+            bounds="[48,560][1032,680]",
+            package="ru.vk.store",
+        ),
+    )
+
+
+def _catalog_for(package: str, title: str = "Тетрис") -> list[dict]:
     """Тот же сценарий, но игровые экраны помечены чужим пакетом."""
     field = fake_catalog.hierarchy(
         fake_catalog.node("Счёт: 120", bounds="[0,0][1080,200]", package=package),
@@ -109,7 +128,7 @@ def _catalog_for(package: str) -> list[dict]:
         ),
     )
     return [
-        {"id": "001", "fixture": "store_install_page.xml", "role": "store_page", "next": "002"},
+        {"id": "001", "xml": _store_page_for(package, title), "role": "store_page", "next": "002"},
         {"id": "002", "fixture": "store_consent_dialog.xml", "role": "consent", "next": "003"},
         {"id": "003", "fixture": "store_install_page.xml", "role": "installing", "next": "004",
          "installs": 142},
@@ -435,7 +454,7 @@ def test_two_slots_take_two_devices_at_once(wired, monkeypatch):
 
     jobs = [_enqueue(), _enqueue(second)]
     fake_catalog.build_catalog(wired / str(jobs[0]["id"]) / "fake", CATALOG)
-    fake_catalog.build_catalog(wired / str(jobs[1]["id"]) / "fake", _catalog_for(second))
+    fake_catalog.build_catalog(wired / str(jobs[1]["id"]) / "fake", _catalog_for(second, "Сокобан"))
     collected: dict = {}
     lock = threading.Lock()
     # Барьер: если задачи идут по очереди, второй агент не дойдёт до него и тест упадёт по таймауту.

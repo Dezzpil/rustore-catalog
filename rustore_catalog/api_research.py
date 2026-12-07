@@ -38,9 +38,37 @@ class Shortlist(Input):
     exclusions: list[Candidate] = Field(default_factory=list)
 
 
+# Artwork embedded by the browser comes from the same public RuStore CDN as catalog cards.
+ImageUrl = Annotated[str, StringConstraints(pattern=r"^https://static\.rustore\.ru/", max_length=2048)]
+
+
+class Screenshot(Input):
+    url: ImageUrl
+
+
+class Preview(Input):
+    icon_url: ImageUrl | None = None
+    screenshots: list[Screenshot] = Field(default_factory=list, max_length=3)
+    monthly_downloads: int | None = Field(default=None, ge=0)
+    file_size: int | None = Field(default=None, ge=0)
+    age_rating: str | None = Field(default=None, max_length=20)
+    rating_avg: float | None = Field(default=None, ge=0, le=5)
+    rating_votes: int | None = Field(default=None, ge=0)
+
+
+class CardMedia(Input):
+    package: Package
+    preview: Preview
+
+
+class MediaBatch(Input):
+    items: list[CardMedia] = Field(min_length=1, max_length=500)
+
+
 class Recommendation(Input):
     package: Package
     name: Note
+    preview: Preview | None = None
 
 
 class UnresolvedRecommendation(Input):
@@ -55,6 +83,7 @@ class Observation(Input):
     source: Literal["web", "android"]
     note: Note
     asset_id: int | None = None
+    preview: Preview | None = None
     recommendations: list[Recommendation] = Field(default_factory=list, max_length=1000)
     unresolved: list[UnresolvedRecommendation] = Field(default_factory=list, max_length=1000)
 
@@ -66,8 +95,19 @@ class Relation(Input):
     note: Note
 
 
+class RelationReview(Relation):
+    previous_relation: Literal["clone", "analog", "uncertain", "unrelated"]
+    previous_note: Note
+
+
 class Selection(Input):
     package: Package
+
+
+class AnalysisScope(Input):
+    analogs: list[Package] = Field(default_factory=list, max_length=10)
+    limit: Literal[5, 10] = 5
+    packages: list[Package] | None = None
 
 
 class FinishDeep(Input):
@@ -130,6 +170,9 @@ def _asset(conn, research_id, asset_id, *, rustore):
 def _detail(conn, run):
     research_id = run["id"]
     games, cards, candidates = store.get_graph(conn, research_id)
+    by_package = {game["package"]: game["card"] for game in games}
+    for candidate in candidates:
+        candidate["ranked_analogs"] = store.ranked_analogs(candidate, by_package)
     targets = conn.execute(store.TARGETS, (research_id,)).fetchall()
     return {
         **store.summary(run, candidates, targets),
@@ -254,9 +297,13 @@ def save_card(research_id: int, body: Observation):
             raise HTTPException(422, "Список рекомендаций не соответствует статусу")
         if body.asset_id:
             _asset(conn, research_id, body.asset_id, rustore=True)
+        if body.preview:
+            store.enrich_card(conn, research_id, body.package, body.preview.model_dump(exclude_unset=True))
         for row in body.recommendations:
             if row.package in packages:
                 store.add_discovered(conn, research_id, row.package, row.name)
+                if row.preview:
+                    store.enrich_card(conn, research_id, row.package, row.preview.model_dump(exclude_unset=True))
         changed = conn.execute(
             """INSERT INTO research_cards AS c
                (research_id,package,status,source,note,asset_id,recommendations,unresolved)
@@ -271,8 +318,19 @@ def save_card(research_id: int, body: Observation):
              Jsonb([entry.model_dump() for entry in body.unresolved])),
         ).fetchone()
         if changed:
-            store.event(conn, research_id, "card", body.model_dump())
+            store.event(conn, research_id, "card", body.model_dump(exclude={"preview": True, "recommendations": {"__all__": {"preview"}}}))
         return {"saved": True}
+
+
+@router.post("/{research_id}/media")
+def save_media(research_id: int, body: MediaBatch):
+    with db.connection() as conn:
+        _run(conn, research_id, "collect", "choose", "deep", "idea", "complete")
+        count = sum(store.enrich_card(conn, research_id, item.package, item.preview.model_dump(exclude_unset=True))
+                    for item in body.items)
+        if count:
+            store.event(conn, research_id, "media", {"cards": count})
+        return {"updated": count}
 
 
 @router.post("/{research_id}/relations")
@@ -283,6 +341,13 @@ def save_relation(research_id: int, body: Relation):
         candidate = next((c for c in candidates if c["package"] == body.candidate), None)
         if not candidate or body.package not in candidate["unchecked"] + [r["package"] for r in candidate["classified"]]:
             raise HTTPException(422, "Игра не встречалась в рекомендациях кандидата")
+        hand_review = conn.execute(
+            """SELECT 1 FROM research_events WHERE research_id=%s AND kind='relation_reviewed'
+               AND detail->>'candidate'=%s AND detail->>'package'=%s LIMIT 1""",
+            (research_id, body.candidate, body.package),
+        ).fetchone()
+        if hand_review:
+            return {"saved": False, "preserved_review": True}
         changed = conn.execute(
             """INSERT INTO research_relations AS r (research_id,candidate,package,relation,note)
                VALUES (%s,%s,%s,%s,%s)
@@ -293,6 +358,53 @@ def save_relation(research_id: int, body: Relation):
         if changed:
             store.event(conn, research_id, "relation", body.model_dump())
         return {"saved": True}
+
+
+def _require_analysis_idle(conn, research_id):
+    if not store.lock_analysis_scope(conn, research_id) or conn.execute(
+        "SELECT 1 FROM analysis_jobs WHERE research_id=%s AND status='running' LIMIT 1", (research_id,),
+    ).fetchone():
+        raise HTTPException(409, "Дождитесь завершения активного разбора")
+
+
+@router.post("/{research_id}/review-relation")
+def review_relation(research_id: int, body: RelationReview):
+    with db.connection() as conn:
+        run = _run(conn, research_id, "collect", "choose", "deep")
+        if run["stage"] == "deep":
+            _require_analysis_idle(conn, research_id)
+            if run["analysis_scope_confirmed"] and any(t["job_id"] for t in conn.execute(store.TARGETS, (research_id,))):
+                raise HTTPException(409, "Правка доступна до создания задач глубокого анализа")
+        _, _, candidates = store.get_graph(conn, research_id)
+        candidate = next((c for c in candidates if c["package"] == body.candidate), None)
+        current = next((r for r in candidate["classified"] if r["package"] == body.package), None) if candidate else None
+        if not current:
+            raise HTTPException(404, "Оценка сходства не найдена")
+        if (current["relation"], current["note"]) != (body.previous_relation, body.previous_note):
+            raise HTTPException(409, "Оценка уже изменилась. Откройте её заново.")
+        if (current["relation"], current["note"]) == (body.relation, body.note):
+            return {"stage": run["stage"]}
+        conn.execute(
+            """UPDATE research_relations SET relation=%s,note=%s
+               WHERE research_id=%s AND candidate=%s AND package=%s""",
+            (body.relation, body.note, research_id, body.candidate, body.package),
+        )
+        _, _, updated = store.get_graph(conn, research_id)
+        stage = run["stage"]
+        reopened = stage != "collect" and any(c["pending"] or c["unchecked"] for c in updated)
+        if reopened:
+            stage = "collect"
+            store.replace_targets(conn, research_id, [])
+            conn.execute(
+                "UPDATE researches SET stage=%s,selected_package=NULL,analysis_scope_confirmed=false WHERE id=%s",
+                (stage, research_id),
+            )
+        elif stage == "deep" and current["relation"] != body.relation:
+            selected = next(c for c in updated if c["package"] == run["selected_package"])
+            store.replace_targets(conn, research_id, store.target_packages(selected))
+            conn.execute("UPDATE researches SET analysis_scope_confirmed=false WHERE id=%s", (research_id,))
+        store.event(conn, research_id, "relation_reviewed", {**body.model_dump(), "stage": stage})
+        return {"stage": stage}
 
 
 @router.post("/{research_id}/finish-collection")
@@ -317,32 +429,61 @@ def select(research_id: int, body: Selection):
         selected = next((c for c in candidates if c["package"] == body.package), None)
         if not selected:
             raise HTTPException(422, "Игру можно выбрать только из списка кандидатов")
-        targets = [body.package] + sorted(
-            r["package"] for r in selected["classified"] if r["relation"] in {"clone", "analog"}
-        )
-        with conn.cursor() as cur:
-            cur.executemany(
-                "INSERT INTO research_targets(research_id,package,position) VALUES (%s,%s,%s)",
-                [(research_id, pkg, position) for position, pkg in enumerate(targets)],
-            )
         conn.execute(
-            "UPDATE researches SET selected_package=%s,stage='deep' WHERE id=%s", (body.package, research_id),
+            "UPDATE researches SET selected_package=%s,stage='deep',analysis_scope_confirmed=false WHERE id=%s",
+            (body.package, research_id),
         )
-        store.event(conn, research_id, "selected", {"package": body.package, "targets": targets})
+        store.event(conn, research_id, "selected", {"package": body.package})
+        return {"saved": True}
+
+
+@router.post("/{research_id}/analysis-scope")
+def confirm_analysis_scope(research_id: int, body: AnalysisScope):
+    with db.connection() as conn:
+        run = _run(conn, research_id, "deep")
+        _require_analysis_idle(conn, research_id)
+        games, _, candidates = store.get_graph(conn, research_id)
+        selected = next(c for c in candidates if c["package"] == run["selected_package"])
+        eligible = store.ranked_analogs(selected, {game["package"]: game["card"] for game in games})
+        clones = [row["package"] for row in selected["classified"] if row["relation"] == "clone"]
+        if body.packages is not None:
+            # Явный список игр в порядке анализа: клоны в нём разбираются сканом,
+            # а не глубоким разбором, — но владелец решил, что они тоже нужны.
+            allowed = {selected["package"], *clones, *eligible}
+            unknown = [package for package in body.packages if package not in allowed]
+            if unknown:
+                raise HTTPException(
+                    422, f"В списке есть игры вне исследованного набора: {', '.join(unknown)}"
+                )
+            packages = list(dict.fromkeys(body.packages))
+        else:
+            requested = set(body.analogs)
+            if len(requested) > body.limit:
+                raise HTTPException(422, f"Можно выбрать не более {body.limit} аналогов")
+            if len(requested) != len(body.analogs) or not requested.issubset(eligible):
+                raise HTTPException(422, "Можно выбрать только близкие аналоги из исследованного списка")
+            packages = [selected["package"], *(pkg for pkg in eligible if pkg in requested)]
+        current = conn.execute(store.TARGETS, (research_id,)).fetchall()
+        if run["analysis_scope_confirmed"] and [t["package"] for t in current] == packages:
+            return {"saved": True}
+        store.replace_targets(conn, research_id, packages)
+        conn.execute("UPDATE researches SET analysis_scope_confirmed=true WHERE id=%s", (research_id,))
+        store.event(conn, research_id, "analysis_scope_confirmed", {
+            "targets": packages, "analog_limit": body.limit,
+            "excluded_analogs": sorted(set(eligible) - set(packages)),
+            "excluded_clones": sorted(set(clones) - set(packages)),
+        })
         return {"saved": True}
 
 
 @router.post("/{research_id}/finish-deep")
 def finish_deep(research_id: int, body: FinishDeep):
     with db.connection() as conn:
-        _run(conn, research_id, "deep")
-        lock = conn.execute(
-            "SELECT pg_try_advisory_xact_lock(%s,%s) AS locked",
-            (store.ADVISORY_LOCK_NAMESPACE, research_id),
-        ).fetchone()
+        run = _run(conn, research_id, "deep")
+        if not run["analysis_scope_confirmed"]:
+            raise HTTPException(409, "Подтвердите список игр для глубокого анализа")
+        _require_analysis_idle(conn, research_id)
         targets = conn.execute(store.TARGETS, (research_id,)).fetchall()
-        if not lock["locked"] or any(t["job_status"] == "running" for t in targets):
-            raise HTTPException(409, "Дождитесь завершения активного разбора")
         pending = [t["package"] for t in targets if not store.done(t)]
         if pending and not body.gaps:
             raise HTTPException(409, "Укажите причину завершения с пробелами")
@@ -432,6 +573,8 @@ def prompt(research_id: int, phase: Literal["shortlist", "collection", "deep", "
               "idea": ("idea", "complete")}
     with db.connection() as conn:
         run = _run(conn, research_id, *stages[phase])
+        if phase == "deep" and not run["analysis_scope_confirmed"]:
+            raise HTTPException(409, "Подтвердите список игр для глубокого анализа")
         targets = conn.execute(store.TARGETS, (research_id,)).fetchall() if phase == "deep" else []
     root = request.url_for("get_research", research_id=research_id)
     docs = request.url_for("swagger_ui_html")
@@ -452,7 +595,10 @@ def prompt(research_id: int, phase: Literal["shortlist", "collection", "deep", "
                       "uncertain — мало данных; unrelated — иной цикл. Обосновывай разметку по карточкам. "
                       "Продолжай обход по pending и unchecked до исчерпания, затем POST {} в /finish-collection. "
                       "Сообщи об охвате и остановись до выбора пользователя.",
-        "deep": f"Игры в порядке анализа: {', '.join(t['package'] for t in targets)}. Выбрана {run['selected_package']}. "
+        "deep": f"Игры в порядке анализа: {', '.join(t['package'] for t in targets)}. Выбрана {run['selected_package']}. Полные клоны исключены на этапе отбора.\n"
+                "Владелец разрешает самостоятельно устанавливать на подключённый телефон игры из этого списка прямо из приложения RuStore. "
+                "До запуска разбора установи недостающие игры, сверяя пакет по ссылке из исследования. "
+                "Если установка требует покупки или входа в аккаунт, зафиксируй причину.\n"
                 f"На хосте запусти ANALYSIS_ENABLED=true python -m rustore_catalog research-deep {research_id}. "
                 "Команда запускает существующего агента разбора по одной игре на подключённом телефоне. "
                 "Сверь targets и результаты: действия, ограничения, механики и вариации, визуальный стиль, "

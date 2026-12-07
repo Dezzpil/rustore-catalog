@@ -1,8 +1,9 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { analysisApi, api, type AnalysisResultDetail, type Category } from "../api";
 import { dateTime, num } from "../format";
+import { SimilarityReview, WorkDeck } from "../components/ResearchReview";
 import {
-  researchApi, type Card, type Observation, type Phase, type Relation, type Report,
+  researchApi, type Card, type Observation, type Phase, type Report,
   type ResearchDetail, type Stage, type Summary,
 } from "../researchApi";
 import "../research.css";
@@ -11,9 +12,10 @@ const stageLabels: Record<Stage, string> = {
   shortlist: "Отбор кандидатов", collect: "Сбор аналогов", choose: "Ожидает выбора игры",
   deep: "Глубокий анализ", idea: "Продуктовая идея", complete: "Завершено",
 };
-const relationLabels: Record<Relation, string> = {
-  clone: "Клон", analog: "Близкий аналог", uncertain: "Спорный случай", unrelated: "Нерелевантная игра",
-};
+const displayStage = (run: Summary) => run.stage === "deep" && !run.analysis_scope_confirmed
+  ? "Отбор для глубокого анализа"
+  : stageLabels[run.stage];
+
 const cardLabels: Record<Observation["status"], string> = {
   found: "Рекомендации сохранены", empty: "Пустой список", no_section: "Блок отсутствует",
   unavailable: "Карточка недоступна",
@@ -24,7 +26,8 @@ const jobLabels: Record<string, string> = {
 };
 const eventLabels: Record<string, string> = {
   created: "Подготовка выборки", shortlist: "Отбор кандидатов", card: "Проверка карточки",
-  relation: "Оценка сходства", collection_finished: "Обход завершён", selected: "Подтверждён выбор",
+  analysis_scope_confirmed: "Подтверждён список для анализа", analysis_scope_prepared: "Полные клоны исключены из очереди",
+  relation: "Оценка сходства", relation_reviewed: "Ручная правка оценки", media: "Добавлены обложки", collection_finished: "Обход завершён", selected: "Подтверждён выбор",
   analysis_queued: "Разбор в очереди", analysis_status: "Результат разбора",
   analysis_conflict: "Конфликт задач", deep_finished: "Глубокий анализ закрыт",
   asset: "Добавлено изображение", report: "Сохранён итоговый отчёт",
@@ -119,7 +122,7 @@ function SummaryRow({row}: {row: Summary}) {
     <td>{dateTime(row.created_at)}</td>
     <td>{row.seed_package ? <span>{row.seed_package}</span> :
       <span>{row.title}<br /><span className="dim">1 000–100 000/мес. · ≤200 МБ · младше 12+</span></span>}</td>
-    <td><span className={`research-stage ${row.stage}`}>{stageLabels[row.stage]}</span></td>
+    <td><span className={`research-stage ${row.stage}`}>{displayStage(row)}</span></td>
     <td>{num(c.candidates)}</td><td>{num(c.checked)}</td><td>{num(c.pending)}</td>
     <td>{c.clones === null ? "—" : `${num(c.clones)} / ${num(c.analogs)}`}</td>
     <td>{progress(c.done, c.total)}</td>
@@ -314,22 +317,30 @@ function ResearchPage({id}: {id: number}) {
   const c = run.counts;
   const canFinish = run.candidates.length > 0 && c.pending === 0;
   const active = run.targets.some(t => t.job_status === "running");
+  const needsScope = run.stage === "deep" && !run.analysis_scope_confirmed;
+  const targets = needsScope ? [] : run.targets;
+  const featured = run.candidates.find(candidate => candidate.package === (run.selected_package || selected)) ?? run.candidates[0];
+  const canReview = run.stage === "collect" || run.stage === "choose" ||
+    (run.stage === "deep" && !active && (needsScope || run.targets.every(target => target.job_id === null)));
   return <div className="research-page">
     <a href="#/researches">Все исследования</a>
     <header className="research-heading">
       <div><h1>{run.title}</h1><p className="dim">Исследование №{id} · {dateTime(run.created_at)}</p></div>
-      <span className={`research-stage ${run.stage}`}>{stageLabels[run.stage]}</span>
+      <span className={`research-stage ${run.stage}`}>{displayStage(run)}</span>
     </header>
     {(error || actionError) && <p className="err" role="alert">{actionError || error}</p>}
     {run.stage === "shortlist" && run.games.some(g => g.eligibility === "eligible") &&
       <Prompt key="shortlist" id={id} phase="shortlist" title="Промпт для отбора кандидатов" />}
     {run.stage === "shortlist" && !run.games.some(g => g.eligibility === "eligible") &&
       <p className="empty">В снимке каталога нет игр, подходящих под заданные фильтры.</p>}
+    {featured && (featured.classified.length > 0 || run.stage === "choose" || needsScope || targets.length > 0) &&
+      <WorkDeck key={featured.package} candidate={featured} games={games} targets={targets} ready={c.done}
+        scope={needsScope ? {busy: busy || active, confirm: (analogs, limit) => void action(() => researchApi.confirmScope(id, analogs, limit))} : undefined} />}
     <CatalogSnapshot run={run} />
     {run.candidates.length > 0 && <section className="panel research-section">
       <h2>{run.seed_package ? "Исходная игра и её окружение" : "Сравнение кандидатов"}</h2>
       <p className="dim">Карточек проверено {num(c.checked)} · в очереди {num(c.pending)}</p>
-      {run.stage === "choose" && <p>Выберите игру для глубокого анализа. Список для установки и промпт появятся после подтверждения.</p>}
+      {run.stage === "choose" && <p>Выберите исходную игру. Затем подтвердите, какие аналоги разбирать вместе с ней.</p>}
       {run.candidates.some(candidate => candidate.gaps.length > 0) &&
         <p className="dim">Для части карточек список или отдельные пакеты не удалось подтвердить. Рейтинг учитывает подтверждённые находки.</p>}
       {run.selected_package && <p>Выбрана <strong>{games.get(run.selected_package)?.name ?? run.selected_package}</strong></p>}
@@ -354,13 +365,6 @@ function ResearchPage({id}: {id: number}) {
             <ul>{[...new Set([...candidate.pending, ...candidate.unchecked])].map(pkg =>
               <li key={pkg}><StoreLink card={games.get(pkg)} pkg={pkg} /></li>)}</ul>
           </details>}
-          {candidate.classified.length > 0 && <details>
-            <summary>Оценки сходства · {candidate.classified.length}</summary>
-            <ul>{candidate.classified.map(row => <li key={row.package}>
-              <StoreLink card={games.get(row.package)} pkg={row.package} /> · {relationLabels[row.relation]}
-              <div className="dim research-text">{row.note}</div>
-            </li>)}</ul>
-          </details>}
         </article>)}
       </div>
       {run.stage === "choose" && <button className="btn research-primary" disabled={!selected || busy}
@@ -368,12 +372,17 @@ function ResearchPage({id}: {id: number}) {
       {run.stage === "collect" && canFinish && <button className="btn research-primary" disabled={busy}
         onClick={() => void action(() => researchApi.finishCollection(id))}>Завершить обход</button>}
     </section>}
+    {run.candidates.filter(candidate => candidate.classified.length > 0).map(candidate =>
+      <SimilarityReview key={candidate.package} id={id} candidate={candidate} games={games}
+        editable={canReview} onSaved={refresh} multiple={run.candidates.length > 1} />)}
     {run.stage === "collect" && <Prompt key="collection" id={id} phase="collection" title="Промпт для сбора рекомендаций RuStore" />}
     <Recommendations run={run} games={games} />
-    {run.targets.length > 0 && <section className="panel research-section">
-      <h2>Игры для установки и глубокого анализа</h2>
+    {targets.length > 0 && <section className="panel research-section">
+      <h2>Результаты глубокого анализа</h2>
       <p className="dim">Готово {progress(c.done, c.total)}</p>
-      {run.targets.map(t => <article className="research-item" key={t.package}>
+      <details>
+        <summary>Прогресс по играм · {num(run.targets.length)}</summary>
+        {run.targets.map(t => <article className="research-item" key={t.package}>
         <div className="research-heading"><h3><StoreLink card={games.get(t.package)} pkg={t.package} /></h3>
           <span className="dim">{t.result_status === "partial" ? "Частичный результат" :
             t.job_status ? jobLabels[t.job_status] || t.job_status : "Ожидает запуска"}</span></div>
@@ -381,7 +390,8 @@ function ResearchPage({id}: {id: number}) {
         {t.core_loop && <p className="research-text">{t.core_loop}</p>}
         {t.result_id && <><p className="dim">Версия {t.app_version_name || num(t.app_ver_code)} · Охват {num(t.coverage_percent)}%</p>
           <AnalysisEvidence key={t.result_id} id={t.result_id} /></>}
-      </article>)}
+        </article>)}
+      </details>
       {run.stage === "deep" && !active && <form className="research-form" onSubmit={e => {
         e.preventDefault(); void action(() => researchApi.finishDeep(id, gaps.trim() || null));
       }}>
@@ -391,7 +401,7 @@ function ResearchPage({id}: {id: number}) {
         </button>
       </form>}
     </section>}
-    {run.stage === "deep" && <Prompt key="deep" id={id} phase="deep" title="Промпт для глубокого анализа" />}
+    {run.stage === "deep" && !needsScope && <Prompt key={run.targets.map(t => t.package).join(",")} id={id} phase="deep" title="Промпт для глубокого анализа" />}
     {(run.stage === "idea" || run.stage === "complete") &&
       <Prompt key="idea" id={id} phase="idea" title="Промпт для итоговой продуктовой идеи" />}
     {!!run.reports.length && <section className="panel research-section">

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- ЖИВОЙ ДАМП. Снят с телефона владельца 2026-12-07 (клиент RuStore 5.19.0),
+     страница игры com.ecffri.arrows: `uiautomator dump` снят во время прогона,
+     который поставил на телефон чужую игру com.vg.rs.iloveftd.
+
+     Урезан до сути: шапка карточки с кнопкой установки самой игры и блок
+     «Специально для вас» с такими же кнопками «Скачать»/«Открыть» у чужих
+     приложений. Раньше подделок не было, и матчер брал первую кнопку по
+     подписи — кнопку рекомендации. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="" content-desc="" clickable="false" enabled="true" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="TOOLBAR_COMPONENT_ROOT_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,0][1080,264]">
+      <node index="0" text="" resource-id="TOOLBAR_COMPONENT_CLOSE_BUTTON_TEST_TAG" class="android.widget.ImageButton" package="ru.vk.store" content-desc="Назад" clickable="true" enabled="true" bounds="[21,109][147,235]" />
+      <node index="1" text="Arrows – Puzzle Escape" resource-id="" class="android.widget.TextView" package="ru.vk.store" content-desc="Карточка приложения Arrows – Puzzle Escape" clickable="false" enabled="true" bounds="[305,140][786,205]" />
+      <node index="2" text="" resource-id="ADD_TO_WISHLIST_BUTTON_TEST_TAG" class="android.widget.ImageButton" package="ru.vk.store" content-desc="Избранное" clickable="true" enabled="true" bounds="[807,109][933,235]" />
+    </node>
+    <node index="1" text="" resource-id="APP_DETAILS_LIST_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,264][1080,2400]">
+      <node index="0" text="" resource-id="APP_DETAILS_HEADER_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,264][1080,760]">
+        <node index="0" text="Arrows – Puzzle Escape" resource-id="" class="android.widget.TextView" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[239,425][842,485]" />
+        <node index="1" text="Lessmore UG" resource-id="" class="android.widget.TextView" package="ru.vk.store" content-desc="Разработчик приложения. Lessmore UG" clickable="false" enabled="true" bounds="[417,496][664,540]" />
+        <node index="2" text="" resource-id="APP_BUTTON_COMPONENT_TEST_TAG" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="Скачать приложение Arrows – Puzzle Escape" clickable="true" enabled="true" bounds="[53,572][1027,698]">
+          <node index="0" text="Скачать" resource-id="" class="android.widget.Button" package="ru.vk.store" content-desc="" clickable="true" enabled="true" bounds="[455,610][625,660]" />
+        </node>
+      </node>
+      <node index="1" text="" resource-id="APP_DETAILS_LIST_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,760][1080,1008]">
+        <node index="0" text="" resource-id="AVERAGE_RATING_CELL" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="Средняя оценка 4,6. Количество оценок 550" clickable="false" enabled="true" bounds="[32,825][298,950]" />
+        <node index="1" text="" resource-id="SIZE_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="Размер приложения 89,3 MB" clickable="false" enabled="true" bounds="[600,825][846,950]" />
+      </node>
+      <node index="2" text="" resource-id="RECOMMENDATION_APPS_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,1008][1080,1726]">
+        <node index="0" text="" resource-id="WITHOUT_COVER_TITLE_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="Подборка приложений Специально для вас" clickable="false" enabled="true" bounds="[0,1008][1080,1134]">
+          <node index="0" text="Специально для вас" resource-id="HEADER_TITLE" class="android.widget.TextView" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[53,1041][591,1101]" />
+        </node>
+        <node index="1" text="" resource-id="WITHOUT_COVER_LIST_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[0,1134][1080,1726]">
+          <node index="0" text="" resource-id="APP_TEASER_COMPONENT_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[53,1145][1027,1313]">
+            <node index="0" text="Найди отличия: навсегда" resource-id="APP_TEASER_DATA_TITLE" class="android.widget.TextView" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[253,1155][765,1205]" />
+            <node index="1" text="" resource-id="APP_BUTTON_COMPONENT_TEST_TAG" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="Открыть приложение Найди отличия: навсегда" clickable="true" enabled="true" bounds="[797,1166][1027,1292]">
+              <node index="0" text="Открыть" resource-id="" class="android.widget.Button" package="ru.vk.store" content-desc="" clickable="true" enabled="true" bounds="[829,1207][995,1251]" />
+            </node>
+          </node>
+          <node index="1" text="" resource-id="APP_TEASER_COMPONENT_TEST_TAG" class="android.widget.LinearLayout" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[53,1325][1027,1493]">
+            <node index="0" text="Brain Check: задачи на логику, головоломки" resource-id="APP_TEASER_DATA_TITLE" class="android.widget.TextView" package="ru.vk.store" content-desc="" clickable="false" enabled="true" bounds="[253,1335][765,1385]" />
+            <node index="1" text="" resource-id="APP_BUTTON_COMPONENT_TEST_TAG" class="android.widget.FrameLayout" package="ru.vk.store" content-desc="Скачать приложение Brain Check: задачи на логику, головоломки" clickable="true" enabled="true" bounds="[797,1346][1027,1472]">
+              <node index="0" text="Скачать" resource-id="" class="android.widget.Button" package="ru.vk.store" content-desc="" clickable="true" enabled="true" bounds="[843,1408][995,1452]" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

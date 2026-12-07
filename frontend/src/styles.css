@@ -951,6 +951,26 @@ a {
   font-size: 13px;
 }
 
+.run-launch .mini {
+  flex-wrap: wrap;
+}
+
+.run-launch input[type="text"] {
+  width: 220px;
+  max-width: 62vw;
+  margin-left: 6px;
+}
+
+.run-launch .note {
+  margin: 8px 0 0;
+}
+
+.run-launch a,
+.run-link {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
 .filters button,
 .btn {
   cursor: pointer;

@@ -29,7 +29,7 @@ from ..config import settings
 from ..device import store
 from ..device.base import DeviceDriver
 from . import budget, drafts, queue, results, runner, taxonomy
-from .paths import job_dir
+from .paths import NETWORK_INTENT_NAME, job_dir, session_root
 
 log = logging.getLogger(__name__)
 
@@ -410,6 +410,23 @@ def _return_to_pending(conn, job_id: int) -> None:
     conn.commit()
 
 
+def _fail_or_defer(conn, job_id: int, error: str) -> str:
+    """Сбой задачи с паузой: телефон вернут в руки, и очередь сама его подберёт.
+
+    Без повтора каждый обрыв сеанса превращается в ручную работу владельца: девятый
+    прогон оставил в `blocked` девять задач, которые было нечем снять с крючка.
+    """
+    queue.finish(conn, job_id, "failed", error=error)
+    deferred = queue.defer_retry(conn, job_id, error)
+    conn.commit()
+    if deferred:
+        log.warning("задача %s: сбой «%s», попытка %s вернётся в очередь к %s",
+                    job_id, error, deferred["attempts"], deferred["earliest_at"])
+        return deferred["status"]
+    log.warning("задача %s: сбой «%s», повторов не осталось", job_id, error)
+    return "failed"
+
+
 def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, stopper: _Stopper) -> None:
     job_id = job["id"]
     package_name = job["package_name"]
@@ -418,13 +435,18 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
     installed_by_this_job = False
     try:
         game = conn.execute(
-            "SELECT file_size FROM games WHERE package_name = %(pkg)s", {"pkg": package_name}
+            "SELECT file_size, name FROM games WHERE package_name = %(pkg)s", {"pkg": package_name}
         ).fetchone()
         size_mb = float(game["file_size"] or 0) / 1024 / 1024 if game else 0.0
+        app_name = (game or {}).get("name") or None
         if job.get("research_id") is None:
-            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb)
+            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb, app_name=app_name)
         else:
-            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb, installed_only=True)
+            # Исследовательская задача берёт игру с телефона; поставить её в стор
+            # можно только по явному разрешению владельца.
+            outcome = store.install(driver, package_name, job.get("target_ver_code"), size_mb,
+                                    installed_only=not settings.analysis_allow_store_navigation,
+                                    app_name=app_name)
         if outcome.status == "blocked":
             queue.finish(
                 conn, job_id, "blocked", blocked_reason=outcome.blocked_reason, error=outcome.detail or None
@@ -447,8 +469,7 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
         try:
             run = agent(conn, job, driver)
         except Exception as exc:
-            queue.finish(conn, job_id, "failed", error=f"агент не запустился: {exc}")
-            conn.commit()
+            _fail_or_defer(conn, job_id, f"агент не запустился: {exc}")
             log.exception("задача %s: агент упал", job_id)
             return
 
@@ -465,9 +486,7 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
                     error = f"агент превысил {settings.analysis_agent_timeout_sec} с"
                 elif run.returncode not in (0, None):
                     error = f"{error}; код возврата {run.returncode}"
-                queue.finish(conn, job_id, "failed", error=error)
-                conn.commit()
-                status = "failed"
+                status = _fail_or_defer(conn, job_id, error)
         log.info("задача %s закрыта со статусом %s", job_id, status)
     finally:
         try:
@@ -482,6 +501,18 @@ def _run_job(conn, driver_name: str, serial: str, job: dict, agent: AgentFn, sto
                 conn.rollback()
             except Exception:
                 pass
+        try:
+            # Сеть важнее уборки: агент мог выключить Wi-Fi для офлайн-проверки и
+            # не успеть включить обратно — а телефон личный.
+            restored = store.restore_network(driver, job_id)
+            if restored:
+                log.warning(
+                    "задача %s: сеть поднял воркер, агент её выключил и не вернул: %s",
+                    job_id,
+                    restored.get("after") if isinstance(restored, dict) else restored,
+                )
+        except Exception as exc:
+            log.warning("задача %s: сеть не вернуть (%s)", job_id, exc)
         driver.close()
 
 
@@ -551,6 +582,44 @@ def _slot(index: int, driver_name: str, agent: AgentFn, stopper: _Stopper, count
             pass
 
 
+def sweep_network_intents(conn, driver_name: str, serial: str) -> list[int]:
+    """Поднять сеть задачам, чей разбор умер вместе с воркером.
+
+    Намерение лежит на диске и переживает процесс, а телефон — нет: без зачистки
+    он остаётся без Wi-Fi до следующего прогона, и владелец узнаёт об этом по
+    факту. Делать это в тихом месте нельзя — отсюда лог на каждый поднятый Wi-Fi.
+    """
+    root = session_root()
+    if not root.is_dir():
+        return []
+    restored: list[int] = []
+    for child in sorted(root.iterdir()):
+        if not (child / NETWORK_INTENT_NAME).is_file():
+            continue
+        if not child.name.isdigit():
+            continue
+        job_id = int(child.name)
+        row = conn.execute("SELECT package_name FROM analysis_jobs WHERE id = %(id)s", {"id": job_id}).fetchone()
+        package = (row or {}).get("package_name")
+        if not package:
+            store.clear_network_intent(job_id)
+            continue
+        try:
+            driver = _make_driver(driver_name, serial, package, job_id)
+        except Exception as exc:
+            log.warning("зачистка сети: устройство для задачи %s не готово (%s)", job_id, exc)
+            continue
+        try:
+            if store.restore_network(driver, job_id) is not None:
+                log.warning("зачистка сети: задача %s оставила телефон без сети — Wi-Fi поднят", job_id)
+                restored.append(job_id)
+        except Exception as exc:
+            log.warning("зачистка сети: задачу %s не восстановить (%s)", job_id, exc)
+        finally:
+            driver.close()
+    return restored
+
+
 def run(
     driver: str | None = None,
     *,
@@ -589,6 +658,7 @@ def run(
             log.error("устройств нет: воркеру нечего делать")
             return 1
         register_devices(conn, serials)
+        sweep_network_intents(conn, driver_name, serials[0])
 
     slots = max(1, min(int(max_parallel or settings.analysis_max_parallel), len(serials)))
     stopper = _Stopper()

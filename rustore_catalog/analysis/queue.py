@@ -149,9 +149,9 @@ def enqueue(conn, package_name: str, mode: str = "scan", origin: str = "manual",
     return _insert_job(conn, package_name, mode, origin, priority, earliest_at, depends_on)
 
 
-def enqueue_research(conn, research_id: int, package: str, position: int) -> dict:
+def enqueue_research(conn, research_id: int, package: str, position: int, mode: str = "deep_dive") -> dict:
     """Deep dive reserved for an explicitly started research worker."""
-    return _insert_job(conn, package, "deep_dive", "cli", -position, None, None, research_id=research_id)
+    return _insert_job(conn, package, mode, "cli", -position, None, None, research_id=research_id)
 
 
 def halt_path() -> Path:
@@ -180,6 +180,10 @@ def claim(conn, *, research_id: int | None = None) -> dict | None:
         row = conn.execute(
             """SELECT j.id, j.package_name, j.attempts FROM analysis_jobs j
                WHERE j.status = 'pending' AND j.research_id IS NOT DISTINCT FROM %s::bigint
+                 AND (j.research_id IS NULL OR EXISTS (
+                     SELECT 1 FROM research_targets t JOIN researches r ON r.id=t.research_id
+                     WHERE t.job_id=j.id AND r.stage='deep' AND r.analysis_scope_confirmed
+                 ))
                  AND (j.earliest_at IS NULL OR j.earliest_at <= now())
                  AND (j.depends_on_job_id IS NULL
                       OR EXISTS (SELECT 1 FROM analysis_jobs d
@@ -246,16 +250,71 @@ def cancel(conn, job_id: int) -> dict | None:
     ).fetchone()
 
 
+RETRY_BACKOFF_MIN = (15, 90)  # после 1-й и 2-й попытки; дальше — максимум ниже
+
+
+def attempts_left(conn, job_id: int) -> int:
+    """Сколько прогонов ещё разрешено задачей при текущем лимите попыток."""
+    row = conn.execute("SELECT attempts FROM analysis_jobs WHERE id = %(id)s", {"id": job_id}).fetchone()
+    if row is None:
+        return 0
+    return max(0, settings.analysis_max_attempts - int(row["attempts"] or 0))
+
+
+def _retry_delay_min(conn, job_id: int) -> int:
+    """Пауза перед следующим прогоном: её выбирают по номеру попытки, которая была.
+
+    Первый повтор — через 15 минут (хозяин убрал магазин с экрана), второй — через
+    полтора часа (телефон успели перезарядить и вернуть на стол).
+    """
+    row = conn.execute("SELECT attempts FROM analysis_jobs WHERE id = %(id)s", {"id": job_id}).fetchone()
+    attempts = max(1, int((row or {}).get("attempts") or 1))
+    return RETRY_BACKOFF_MIN[min(attempts - 1, len(RETRY_BACKOFF_MIN) - 1)]
+
+
+def defer_retry(conn, job_id: int, error: str) -> dict | None:
+    """Отложить повтор вместо терминального сбоя: телефон вернут, очередь подождёт.
+
+    Разбор живёт на одном личном телефоне: хозяин взял трубку, вышел магазин,
+    пропал `adbd` — всё это чинится за минуту и не должно требовать кнопки.
+    Задача возвращается в `pending` с `earliest_at`: `claim` её до срока не берёт,
+    а очередь за это время успевает пройти остальные игры. Повтор считается новой
+    попыткой, поэтому зацикливания нет: после `ANALYSIS_MAX_ATTEMPTS` остаётся
+    терминальный сбой.
+
+    `blocked` с `blocked_reason` не откладывается: это исход установки («нет Wi-Fi»,
+    «клиент стора упал»), который ждёт решения владельца, а не минутной паузы.
+    """
+    if attempts_left(conn, job_id) <= 0:
+        return None
+    return conn.execute(
+        """UPDATE analysis_jobs
+           SET status = 'pending', error = %(error)s, finished_at = NULL, claimed_at = NULL,
+               started_at = NULL, heartbeat_at = NULL, device_serial = NULL, budget_started_at = NULL,
+               actions_used = 0,
+               earliest_at = now() + make_interval(mins => %(delay)s), updated_at = now()
+           WHERE id = %(id)s
+             AND (status = 'failed' OR (status = 'blocked' AND blocked_reason IS NULL))
+           RETURNING *""",
+        {"id": job_id, "error": error, "delay": _retry_delay_min(conn, job_id)},
+    ).fetchone()
+
+
 def retry(conn, job_id: int) -> dict | None:
     """Вернуть задачу в очередь после сбоя или после того, как человек снял блокировку."""
     row = conn.execute(
-        "SELECT id, package_name, mode, status FROM analysis_jobs WHERE id = %(id)s FOR UPDATE",
+        "SELECT id, package_name, mode, status, research_id FROM analysis_jobs WHERE id = %(id)s FOR UPDATE",
         {"id": job_id},
     ).fetchone()
     if row is None:
         return None
     if row["status"] not in RETRYABLE:
         raise JobNotRetryableError(job_id, row["status"])
+    if row["research_id"] is not None and not conn.execute(
+        """SELECT 1 FROM research_targets t JOIN researches r ON r.id=t.research_id
+           WHERE t.job_id=%s AND r.stage='deep' AND r.analysis_scope_confirmed""", (job_id,),
+    ).fetchone():
+        raise JobNotRetryableError(job_id, "вне подтверждённого списка исследования")
     opened = conn.execute(
         """SELECT id FROM analysis_jobs
            WHERE package_name = %(pkg)s AND mode = %(mode)s AND status IN ('pending','running') AND id <> %(id)s""",

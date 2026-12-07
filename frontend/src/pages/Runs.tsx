@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { api, apiErrorText, type RunRow } from "../api";
+import type { FormEvent } from "react";
+import { api, ApiError, apiErrorText, type RunRow } from "../api";
 import { dateTime, num } from "../format";
 
 /** Прогон без движения задач дольше этого считается зависшим; порог совпадает с серверным. */
@@ -8,6 +9,64 @@ const STUCK_MINUTES = 10;
 function isStuck(r: RunRow): boolean {
   if (r.status !== "running") return false;
   return !r.last_task_at || Date.now() - Date.parse(r.last_task_at) > STUCK_MINUTES * 60_000;
+}
+
+function StartRunForm({ onStarted }: { onStarted: () => void }) {
+  const [maxPages, setMaxPages] = useState("");
+  const [genres, setGenres] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [started, setStarted] = useState<number | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setBusy(true);
+    setError(null);
+    const categories = genres.split(",").map((genre) => genre.trim()).filter(Boolean);
+    try {
+      const { id } = await api.startRun({
+        max_pages: maxPages === "" ? undefined : Number(maxPages),
+        categories: categories.length ? categories : undefined,
+      });
+      setStarted(id);
+      onStarted();
+    } catch (err) {
+      if (err instanceof ApiError && typeof err.detail === "string") {
+        setError(err.detail);
+      } else {
+        setError("Не удалось запустить обход. Проверьте параметры и доступность сервера.");
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <form className="panel run-launch" onSubmit={(event) => void submit(event)} aria-label="Новый обход каталога">
+      <div className="filters">
+        <label className="mini">
+          Страниц на жанр
+          <input type="number" min={0} max={2147483647} step={1} placeholder="Авто"
+            value={maxPages} onChange={(event) => setMaxPages(event.target.value)} />
+        </label>
+        <label className="mini">
+          Коды жанров
+          <input type="text" placeholder="Например, puzzle, casual"
+            value={genres} onChange={(event) => setGenres(event.target.value)} />
+        </label>
+        <button type="submit" className="btn" disabled={busy}>
+          {busy ? "Запускаем…" : "Запустить обход"}
+        </button>
+      </div>
+      <p className="note">0 — все страницы. Для пустых полей используются настройки сервера.</p>
+      {error && <p className="note err" role="alert">{error}</p>}
+      {started !== null && (
+        <p className="note" role="status">
+          <a href={`#/monitor?run_id=${started}`}>Открыть монитор прогона №{started}</a>
+        </p>
+      )}
+    </form>
+  );
 }
 
 function FinishDialog({ run, onClose, onDone }: { run: RunRow; onClose: () => void; onDone: () => void }) {
@@ -79,7 +138,11 @@ export default function Runs() {
     let alive = true;
     api
       .runs()
-      .then((res) => alive && setRows(res))
+      .then((res) => {
+        if (!alive) return;
+        setRows(res);
+        setError(null);
+      })
       .catch((e) => alive && setError(String(e.message ?? e)));
     return () => {
       alive = false;
@@ -100,6 +163,7 @@ export default function Runs() {
           )}
         </span>
       </div>
+      <StartRunForm onStarted={() => setReload((n) => n + 1)} />
       <div className="panel table-panel">
         {error ? (
           <p className="empty">{error}</p>
@@ -127,7 +191,10 @@ export default function Runs() {
                   const stuck = isStuck(r);
                   return (
                     <tr key={r.id}>
-                      <td className="mono">{r.id}</td>
+                      <td className="mono">
+                        <a className="run-link" href={`#/monitor?run_id=${r.id}`}
+                          aria-label={`Монитор прогона №${r.id}`}>{r.id}</a>
+                      </td>
                       <td>
                         <span className={`pill s-${r.status}`}>{r.status}</span>
                         {stuck && <div className="note err">завис: нет движения задач</div>}

@@ -11,16 +11,36 @@
 
 import logging
 import signal
+from threading import Event
 
 from psycopg.types.json import Jsonb
 
 from . import db, parser
 from .config import settings
-from .fetcher import Fetcher, NotFound
+from .fetcher import FetchCancelled, Fetcher, NotFound
 
 log = logging.getLogger(__name__)
 
 PRIORITY = {"categories": 100, "list": 50, "detail": 10}
+
+
+class CrawlAlreadyRunning(Exception):
+    pass
+
+
+def connect_for_crawl():
+    conn = db.connect()
+    try:
+        # Блокировка живёт до закрытия соединения и общая для CLI и API.
+        locked = conn.execute(
+            "SELECT pg_try_advisory_lock(hashtextextended(current_schema() || ':catalog-crawl', 0)) AS locked"
+        ).fetchone()["locked"]
+        if not locked:
+            raise CrawlAlreadyRunning("Обход каталога уже идёт")
+        return conn
+    except BaseException:
+        conn.close()
+        raise
 
 
 def norm_cat(source_id: str) -> str:
@@ -28,12 +48,11 @@ def norm_cat(source_id: str) -> str:
 
 
 class Crawler:
-    def __init__(self, run_id: int, max_pages: int, only_categories: list[str] | None = None):
+    def __init__(self, conn, run_id: int, max_pages: int, only_categories: list[str] | None = None):
+        self.conn = conn
         self.run_id = run_id
         self.max_pages = max_pages
         self.only = {norm_cat(c) for c in (only_categories or [])}
-        self.fetcher = Fetcher()
-        self.conn = db.connect()
         self._stop = False
 
     # ---------- очередь ----------
@@ -110,12 +129,29 @@ class Crawler:
         save_game(self.conn, self.run_id, app)
 
     # ---------- цикл ----------
-    def run(self):
-        signal.signal(signal.SIGINT, self._on_signal)
-        signal.signal(signal.SIGTERM, self._on_signal)
+    def run(self, stop: Event | None = None):
+        if stop is None:
+            signal.signal(signal.SIGINT, self._on_signal)
+            signal.signal(signal.SIGTERM, self._on_signal)
+        try:
+            self.fetcher = Fetcher(stop=stop)
+            try:
+                self._run(stop)
+            finally:
+                self.fetcher.close()
+        except Exception:
+            self.conn.rollback()
+            self.mark_stopped("Внутренняя ошибка обхода. Подробности в журнале.")
+            raise
+
+    def _run(self, stop: Event | None):
         handlers = {"categories": self.do_categories, "list": self.do_list, "detail": self.do_detail}
+
+        def stopping():
+            return self._stop if stop is None else stop.is_set()
+
         done = 0
-        while not self._stop:
+        while not stopping():
             task = self.next_task()
             if task is None:
                 break
@@ -123,6 +159,9 @@ class Crawler:
                 handlers[task["kind"]](task["key"])
                 self.conn.commit()
                 self.finish(task["id"], "done")
+            except FetchCancelled:
+                self.conn.rollback()
+                break
             except NotFound as e:
                 self.conn.rollback()
                 self.finish(task["id"], "gone", str(e))
@@ -135,13 +174,8 @@ class Crawler:
             if done % 25 == 0:
                 log.info("progress: %s, fetcher=%s", progress(self.conn, self.run_id), self.fetcher.stats)
 
-        if self._stop:
-            # Задачу, прерванную сигналом, вернём в очередь
-            self.conn.execute(
-                "UPDATE crawl_tasks SET status='pending' WHERE run_id=%s AND status='running'", (self.run_id,)
-            )
-            self.conn.execute("UPDATE crawl_runs SET status='stopped' WHERE id=%s", (self.run_id,))
-            self.conn.commit()
+        if stopping():
+            self.mark_stopped()
             log.info("stopped; resume with: python -m rustore_catalog resume %s", self.run_id)
         else:
             self.conn.execute(
@@ -149,8 +183,17 @@ class Crawler:
             )
             self.conn.commit()
             log.info("run %s finished: %s", self.run_id, progress(self.conn, self.run_id))
-        self.fetcher.close()
-        self.conn.close()
+    def mark_stopped(self, reason: str | None = None):
+        self.conn.execute(
+            """UPDATE crawl_runs SET status='stopped', stop_reason=COALESCE(%s, stop_reason)
+               WHERE id=%s AND status='running'""",
+            (reason, self.run_id),
+        )
+        self.conn.execute(
+            "UPDATE crawl_tasks SET status='pending', updated_at=now() WHERE run_id=%s AND status='running'",
+            (self.run_id,),
+        )
+        self.conn.commit()
 
     def _on_signal(self, *_):
         log.info("stop requested, finishing current task…")
@@ -272,24 +315,30 @@ def progress(conn, run_id: int) -> dict:
     return out
 
 
-def start_run(max_pages: int | None = None, categories: list[str] | None = None) -> int:
+def prepare_run(conn, max_pages: int | None = None, categories: list[str] | None = None) -> Crawler:
     max_pages = settings.max_pages if max_pages is None else max_pages
     categories = categories if categories is not None else settings.categories
-    with db.connection() as conn:
-        run_id = conn.execute(
-            "INSERT INTO crawl_runs(max_pages, params) VALUES (%s,%s) RETURNING id",
-            (max_pages, Jsonb({"categories": categories, "delay": settings.request_delay})),
-        ).fetchone()["id"]
-        conn.execute(
-            "INSERT INTO crawl_tasks(run_id, kind, key, priority) VALUES (%s,'categories','games',%s)",
-            (run_id, PRIORITY["categories"]),
-        )
-    Crawler(run_id, max_pages, categories).run()
-    return run_id
+    run_id = conn.execute(
+        "INSERT INTO crawl_runs(max_pages, params) VALUES (%s,%s) RETURNING id",
+        (max_pages, Jsonb({"categories": categories, "delay": settings.request_delay})),
+    ).fetchone()["id"]
+    conn.execute(
+        "INSERT INTO crawl_tasks(run_id, kind, key, priority) VALUES (%s,'categories','games',%s)",
+        (run_id, PRIORITY["categories"]),
+    )
+    conn.commit()
+    return Crawler(conn, run_id, max_pages, categories)
+
+
+def start_run(max_pages: int | None = None, categories: list[str] | None = None) -> int:
+    with connect_for_crawl() as conn:
+        crawl = prepare_run(conn, max_pages, categories)
+        crawl.run()
+        return crawl.run_id
 
 
 def resume_run(run_id: int | None = None):
-    with db.connection() as conn:
+    with connect_for_crawl() as conn:
         if run_id is None:
             row = conn.execute(
                 "SELECT id FROM crawl_runs WHERE status IN ('running', 'stopped') ORDER BY id DESC LIMIT 1"
@@ -298,12 +347,15 @@ def resume_run(run_id: int | None = None):
                 raise SystemExit("no unfinished runs")
             run_id = row["id"]
         run = conn.execute("SELECT * FROM crawl_runs WHERE id=%s", (run_id,)).fetchone()
+        if run is None:
+            raise SystemExit(f"run {run_id} not found")
         conn.execute(
             "UPDATE crawl_tasks SET status='pending' WHERE run_id=%s AND status IN ('running','failed')",
             (run_id,),
         )
         conn.execute("UPDATE crawl_runs SET status='running', finished_at=NULL WHERE id=%s", (run_id,))
-    Crawler(run_id, run["max_pages"], (run["params"] or {}).get("categories")).run()
+        conn.commit()
+        Crawler(conn, run_id, run["max_pages"], (run["params"] or {}).get("categories")).run()
 
 
 

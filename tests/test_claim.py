@@ -115,6 +115,68 @@ def test_retry_refuses_skipped_but_returns_blocked_to_the_queue(conn, add_game):
     assert queue.claim(conn)["id"] == blocked["id"]
 
 
+def test_failed_job_waits_a_pause_and_returns_to_the_queue(conn, add_game):
+    """Обрыв сеанса не должен требовать кнопки: владелец убрал телефон — очередь сама."""
+    add_game("g.fail")
+    job = queue.enqueue(conn, "g.fail")
+    queue.claim(conn)
+    queue.finish(conn, job["id"], "failed", error="агент не запустился: boom")
+
+    deferred = queue.defer_retry(conn, job["id"], "агент не запустился: boom")
+
+    assert deferred["status"] == "pending"
+    assert deferred["error"] == "агент не запустился: boom"
+    assert deferred["earliest_at"] is not None
+    assert queue.claim(conn) is None  # до срока задачу не берём
+
+
+def test_deferred_job_is_claimable_after_the_pause(conn, add_game):
+    add_game("g.late")
+    job = queue.enqueue(conn, "g.late")
+    queue.claim(conn)
+    queue.finish(conn, job["id"], "failed", error="device_disconnected")
+    queue.defer_retry(conn, job["id"], "device_disconnected")
+    conn.execute("UPDATE analysis_jobs SET earliest_at = now() - interval '1 second' WHERE id = %(id)s",
+                 {"id": job["id"]})
+
+    again = queue.claim(conn)
+
+    assert again["id"] == job["id"]
+    assert again["attempts"] == 2
+
+
+def test_defer_stops_when_attempts_are_exhausted(conn, add_game, monkeypatch):
+    monkeypatch.setattr(settings, "analysis_max_attempts", 1)
+    add_game("g.once")
+    job = queue.enqueue(conn, "g.once")
+    queue.claim(conn)
+    queue.finish(conn, job["id"], "failed", error="boom")
+
+    assert queue.defer_retry(conn, job["id"], "boom") is None
+    assert _job(conn, job["id"])["status"] == "failed"
+
+
+def test_install_block_waits_for_a_human_not_for_a_pause(conn, add_game):
+    """`blocked_reason` — исход установки: его снимает владелец, а не таймер."""
+    add_game("g.cell")
+    job = queue.enqueue(conn, "g.cell")
+    queue.claim(conn)
+    queue.finish(conn, job["id"], "blocked", blocked_reason="cellular_only")
+
+    assert queue.defer_retry(conn, job["id"], "нет Wi-Fi") is None
+    row = _job(conn, job["id"])
+    assert row["status"] == "blocked" and row["blocked_reason"] == "cellular_only"
+
+
+def test_session_break_without_a_reason_is_deferred(conn, add_game):
+    add_game("g.store")
+    job = queue.enqueue(conn, "g.store")
+    queue.claim(conn)
+    queue.finish(conn, job["id"], "blocked", error="сеанс оборван: на экране ru.vk.store")
+
+    assert queue.defer_retry(conn, job["id"], "сеанс оборван: на экране ru.vk.store")["status"] == "pending"
+
+
 def test_paused_flag_stops_claim(conn, add_game):
     add_game("g.one")
     queue.enqueue(conn, "g.one")

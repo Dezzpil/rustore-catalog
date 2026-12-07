@@ -5,13 +5,16 @@ export type Relation = "clone" | "analog" | "uncertain" | "unrelated";
 export type Card = {
   package: string; name: string; url: string; monthly_downloads: number | null;
   file_size?: number | null; age_rating?: string | null; fetched_at?: string | null;
+  icon_url?: string | null; screenshots?: {url: string}[]; rating_avg?: number | null; rating_votes?: number | null;
 };
 export type ResearchGame = {
   package: string; card: Card; eligibility: string; reasons: string[]; candidate_note: string | null;
 };
+export type AnalogLimit = 5 | 10;
+export type Similarity = {package: string; relation: Relation; note: string};
 export type Candidate = ResearchGame & {
   counts: Partial<Record<Relation, number>>; checked: string[]; pending: string[]; unchecked: string[]; gaps: string[];
-  classified: { package: string; relation: Relation; note: string }[];
+  classified: Similarity[]; ranked_analogs: string[];
 };
 export type Observation = {
   package: string; status: "found" | "empty" | "no_section" | "unavailable"; source: "web" | "android";
@@ -26,7 +29,7 @@ export type Target = {
 };
 export type Summary = {
   id: number; title: string; genres: string[]; seed_package: string | null; source_name?: string | null;
-  selected_package: string | null; stage: Stage; created_at: string; updated_at: string;
+  selected_package: string | null; analysis_scope_confirmed: boolean; stage: Stage; created_at: string; updated_at: string;
   counts: Record<"candidates" | "checked" | "pending" | "clones" | "analogs" | "done" | "total", number | null>;
 };
 export type Report = {
@@ -63,6 +66,12 @@ export const researchApi = {
   create: (body: {package: string} | {genres: string[]}) => request<{id: number}>("", body),
   get: (id: number) => request<ResearchDetail>(`/${id}`),
   select: (id: number, pkg: string) => request(`/${id}/select`, {package: pkg}),
+  confirmScope: (id: number, analogs: string[], limit: AnalogLimit) => request(`/${id}/analysis-scope`, {analogs, limit}),
+  reviewRelation: (id: number, candidate: string, previous: Similarity, relation: Relation, note: string) =>
+    request<{stage: Stage}>(`/${id}/review-relation`, {
+      candidate, package: previous.package, relation, note,
+      previous_relation: previous.relation, previous_note: previous.note,
+    }),
   finishCollection: (id: number) => request(`/${id}/finish-collection`, {}),
   finishDeep: (id: number, gaps: string | null) => request(`/${id}/finish-deep`, {gaps}),
   asset: (id: number, asset: number) => `${root}/${id}/assets/${asset}`,

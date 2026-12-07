@@ -152,7 +152,30 @@ def parse_downloads(text: str | None) -> dict:
     return out
 
 
-def parse_recommendations(html: str) -> list[dict] | None:
+def card_preview(app: dict) -> dict:
+    """Artwork and compact metrics for a store card."""
+    prefix = "https://static.rustore.ru/"
+    icon = app.get("iconUrl")
+    files = sorted(app.get("fileUrls") or [], key=lambda item: item.get("ordinal") or 0)
+    shots = [
+        {"url": url} for item in files
+        if item.get("type") == "SCREENSHOT" and (url := item.get("fileUrl")) and url.startswith(prefix)
+    ]
+    rating = app.get("rating") or {}
+    fields = {
+        "icon_url": icon if icon and icon.startswith(prefix) else None,
+        "screenshots": shots[:3] or None,
+        "monthly_downloads": app.get("monthlyDownloads"),
+        "file_size": app.get("fileSize"),
+        "age_rating": (app.get("ageRestriction") or {}).get("category"),
+        "rating_avg": rating.get("average"),
+        "rating_votes": rating.get("votes"),
+    }
+    return {key: value for key, value in fields.items() if value is not None}
+
+
+
+def parse_recommendations(html: str, *, previews: bool = False) -> list[dict] | None:
     """RuStore's card carousel, in the order supplied to the page."""
     stream = rsc_stream(html)
     data, _ = _decode_value(stream, '"appsSimilar":')
@@ -161,4 +184,7 @@ def parse_recommendations(html: str) -> list[dict] | None:
     apps = data["apps"]
     if any(not isinstance(app, dict) or not app.get("packageName") or not app.get("appName") for app in apps):
         raise ValueError("Неполные данные блока рекомендаций RuStore")
-    return [{"package": app["packageName"], "name": app["appName"]} for app in apps]
+    return [
+        {"package": app["packageName"], "name": app["appName"], **({"preview": card_preview(app)} if previews else {})}
+        for app in apps
+    ]

@@ -26,7 +26,7 @@ import re
 import sys
 import threading
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import psycopg
@@ -36,7 +36,7 @@ from .analysis import budget, ocr, queue, results, vision
 from .analysis.paths import ensure_private, job_dir, job_token
 from .analysis.schema import check_evidence, parse_payload
 from .config import settings
-from .device import ui
+from .device import store, ui
 from .device.base import DeviceDriver, DeviceError, Screen
 
 log = logging.getLogger(__name__)
@@ -58,6 +58,12 @@ EVIDENCE_PREFIX = "F"
 # едет в свободном `error`, а статус остаётся машинным.
 RUN_BLOCKERS = frozenset({"device_disconnected"})
 TRANSCRIPT_NAME = "transcript.json"
+
+# Сторож рвёт сеанс, когда вместо игры на экране оказался магазин. Задача с
+#разу уходит в очередь на повтор, а разбор агента, который он успел собрать,
+# лежал в ответе `done` и пропадал: `done` отбивался статусом задачи. Метка в
+# `error` — признак оборванного сеанса, по нему `done` и `abort` принимаются.
+GUARD_ABORT_MARK = "сеанс оборван: на экране"
 
 # Окна, на которых кадр не снимается вовсе: настройки и сервисы Google
 # принадлежат владельцу, а не игре (охранка 4 плана).
@@ -199,7 +205,11 @@ def _guard_off_limits(conn, job_id: int, screen: Screen) -> None:
     package = _off_limits_package(screen)
     if package is None:
         return
-    queue.finish(conn, job_id, "blocked", error=f"сеанс оборван: на экране {package}")
+    error = f"{GUARD_ABORT_MARK} {package}"
+    queue.finish(conn, job_id, "blocked", error=error)
+    # Владелец убрал магазин с экрана — через 15 минут тот же разбор продолжится
+    # сам, без кнопки: на девятом прогоне девять задач висели именно так.
+    queue.defer_retry(conn, job_id, error)
     conn.commit()
     log.warning("задача %s: экран уехал в %s, сеанс закрыт", job_id, package)
     raise Refused(
@@ -354,14 +364,22 @@ def _password_field(screen: Screen) -> str | None:
 # ---------- задача и таксономия ----------
 
 
-def _job_row(conn, job_id: int) -> dict:
+def _job_row(conn, job_id: int, *, allow_aborted: bool = False) -> dict:
     row = conn.execute("SELECT * FROM analysis_jobs WHERE id = %(id)s", {"id": job_id}).fetchone()
     if row is None:
         raise budget.BudgetExhausted("missing", f"job {job_id}")
     if row["status"] != "running":
+        # Оборванный сторожем сеанс — не отмена: ответ агента ещё можно принять.
+        if allow_aborted and _aborted_by_guard(row):
+            return row
         # Сюда же попадает отмена из UI: тот же код выхода, что у бюджета.
         raise budget.BudgetExhausted("not_running", row["status"])
     return row
+
+
+def _aborted_by_guard(row: dict) -> bool:
+    """Задачу оборвал сторож: магазин уехал на экран, сеанс закрыт."""
+    return row["status"] in {"blocked", "pending"} and (row["error"] or "").startswith(GUARD_ABORT_MARK)
 
 
 def _taxonomy(conn, job: dict) -> dict:
@@ -402,6 +420,70 @@ def _driver_for(job: dict, job_id: int) -> DeviceDriver:
 # ---------- команды ----------
 
 
+# ---------- намерение по сети ----------
+
+
+def _cmd_restart(conn, job, job_id, driver, args) -> int:
+    """Перезапуск процесса игры: единственный способ проверить сохранение прогресса.
+
+    До этой команды у агента не было ничего, кроме `force-stop` вне канала, поэтому
+    «прогресс переживает перезапуск» уходило в `coverage.not_checked` как «нет
+    команды повторного запуска» — то есть дыра была в инструменте, а не в игре.
+    """
+    package = args.package or job["package_name"]
+    status = budget.consume_action(conn, job_id)
+    driver.restart(package)
+    evidence_id, item, screen = _capture(conn, job_id, driver, args.label or "перезапуск игры")
+    _emit(
+        {
+            "evidence_id": evidence_id,
+            "package": package,
+            "texts": list(screen.texts),
+            "foreground_pkg": screen.foreground,
+            "budget": _budget_block(status),
+            "note": "сравни уровни, валюту и счёт до и после: прогресс в текстах дампа, а не в памяти агента",
+        }
+    )
+    return EXIT_OK
+
+
+def _cmd_net(conn, job, job_id, driver, args) -> int:
+    """Сеть выключена включена с замером: «svc data disable» на Samsung ничего не делает.
+
+    Выключение списывает действие, включение — нет: возврат сети не должен стоить
+    бюджету, иначе агент экономит жест и оставляет телефон офлайн.
+    """
+    off = args.state == "off"
+    if off:
+        status = budget.consume_action(conn, job_id)
+    else:
+        budget.heartbeat(conn, job_id)
+        status = budget.status(conn, job_id)
+    measured = driver.set_network(not off)
+    store.append_network_check(job_id, measured, off=off)
+    payload = {
+        "state": args.state,
+        "network": measured,
+        "budget": _budget_block(status),
+    }
+    if off and not measured.get("effective", False):
+        payload["warning"] = (
+            "сеть осталась активной: переключатель дёрнут, а маршрут жив. "
+            "офлайн-проверкой это считать нельзя — запиши в not_checked причину «нет способа оборвать связь»"
+        )
+    if off:
+        evidence_id, item, screen = _capture(conn, job_id, driver, "сеть выключена")
+        payload.update(
+            {
+                "evidence_id": evidence_id,
+                "texts": list(screen.texts),
+                "foreground_pkg": screen.foreground,
+            }
+        )
+    _emit(payload)
+    return EXIT_OK
+
+
 def _cmd_state(conn, job, job_id, driver) -> int:
     budget.heartbeat(conn, job_id)
     status = budget.status(conn, job_id)
@@ -414,6 +496,7 @@ def _cmd_state(conn, job, job_id, driver) -> int:
             "mode": job["mode"],
             "screen": {"width": screen.width, "height": screen.height, "texts": list(screen.texts)},
             "foreground_pkg": screen.foreground,
+            "network": driver.network_state(),
             "budget": _budget_block(status),
             "taxonomy": _taxonomy(conn, job),
         }
@@ -586,6 +669,11 @@ def _cmd_action(conn, job, job_id, driver, args) -> int:
                 raise Refused("commercial_node", DIRECTIVE_COMMERCIAL, region)
         else:
             _check_on_screen(before, [(args.x1, args.y1), (args.x2, args.y2)])
+            # Жест, начатый на рекламе, уводил игру в магазин: прогон с Wiggle
+            # оборвался на drag по баннеру, а дальше телефон был уже в Google Play.
+            region = _blocked_region(before, args.x1, args.y1)
+            if region:
+                raise Refused("commercial_node", DIRECTIVE_COMMERCIAL, region)
     status = budget.consume_action(conn, job_id)
     if args.cmd == "tap":
         driver.tap(args.x, args.y)
@@ -693,6 +781,28 @@ def _run_blocker(payload) -> str | None:
     return value.strip() if isinstance(value, str) and value.strip() else None
 
 
+def _session_counters(conn, job_id: int) -> dict:
+    """Числа сеанса из бюджетного счётчика задачи, а не со слов агента.
+
+    `actions_used` считает `budget.consume_action`, `duration_sec` считается от
+    `budget_started_at`. Журнал попадает в `raw`, поэтому пересчёт колонок делает те
+    же числа без телефона.
+    """
+    row = conn.execute(
+        "SELECT actions_used, started_at, budget_started_at FROM analysis_jobs WHERE id = %(id)s",
+        {"id": job_id},
+    ).fetchone()
+    if not row:
+        return {}
+    started = row["budget_started_at"] or row["started_at"]
+    out = {"actions_used": int(row["actions_used"] or 0), "source": "budget_ledger"}
+    if isinstance(started, datetime):
+        if started.tzinfo is None:
+            started = started.replace(tzinfo=timezone.utc)
+        out["duration_sec"] = max(0, int((datetime.now(timezone.utc) - started).total_seconds()))
+    return out
+
+
 def _cmd_done(conn, job, job_id, args) -> int:
     try:
         raw = json.loads(args.json)
@@ -705,8 +815,23 @@ def _cmd_done(conn, job, job_id, args) -> int:
         _emit({"error": f"done: ответ не прошёл схему: {exc}"})
         return EXIT_ERROR
 
+    aborted = job["status"] != "running"
+    if aborted and conn.execute(
+        "SELECT 1 FROM analysis_results WHERE job_id=%s AND attempt=%s", (job_id, job["attempts"])
+    ).fetchone():
+        _emit({"error": "done: результат по этой попытке уже сохранён"})
+        return EXIT_ERROR
+
     manifest = _load_manifest(job_id)
     captured = _captured(manifest)
+    # Замер связи кладём в ответ сами: он переживает пересчёт колонок, а агенту
+    # нечем подделать то, что снято с телефона до `done`.
+    journal = store.network_journal(job_id)
+    if journal.get("checks"):
+        payload.network_check = journal
+    counters = _session_counters(conn, job_id)
+    if counters.get("actions_used") is not None:
+        payload.run_journal = counters
     # Предупреждения о краях соберёт `save_result`; здесь понижаем наблюдения
     # без кадра, чтобы в базу не попало неподтверждённое утверждение.
     warnings = check_evidence(payload, set(captured))
@@ -724,19 +849,37 @@ def _cmd_done(conn, job, job_id, args) -> int:
     # Результат сохраняется в любом случае; статус задачи говорит, надо ли повторять
     # проход. Причина сеанса едет в `error`: `blocked_reason` — перечень исходов
     # установки под CHECK, а миграции ничего не дропают.
-    status = "blocked" if blocker in RUN_BLOCKERS else "done"
-    queue.finish(
-        conn,
-        job_id,
-        status,
-        error=f"сеанс оборвался: {blocker}" if status == "blocked" else None,
-    )
+    if aborted:
+        # Сторож оборвал сеанс, задача уже ждёт повтора. Разбор агента, который он
+        # успел собрать, в базу попадает; закрывать задачу имеет смысл, только если
+        # агент сам считает разбор полным.
+        if payload.run.status == "ok":
+            queue.finish(conn, job_id, "done")
+            status = "done"
+        else:
+            status = job["status"]
+    else:
+        status = "blocked" if blocker in RUN_BLOCKERS else "done"
+        queue.finish(
+            conn,
+            job_id,
+            status,
+            error=f"сеанс оборвался: {blocker}" if status == "blocked" else None,
+        )
+        if status == "blocked":
+            # Результат уже в базе: задача возвращается в очередь сама, когда блокер
+            # (пропало устройство, уехал экран) обычно уже снят.
+            deferred = queue.defer_retry(
+                conn, job_id, f"сеанс оборвался: {blocker}"
+            )
+            if deferred:
+                status = deferred["status"]
     conn.commit()
     _emit(
         {
             "result_id": result_id,
             "status": status,
-            "blocked_reason": blocker if status == "blocked" else None,
+            "blocked_reason": blocker or (job["error"] if aborted else None),
             "evidence": sorted(captured),
             "warnings": warnings,
         }
@@ -746,6 +889,13 @@ def _cmd_done(conn, job, job_id, args) -> int:
 
 def _cmd_abort(conn, job, job_id, args) -> int:
     reason = args.reason.strip()
+    if job["status"] != "running" and _aborted_by_guard(job):
+        # Сторож уже оборвал сеанс: отмена не должна убить повтор, задача ждёт его.
+        queue.finish(conn, job_id, "blocked", error=reason)
+        deferred = queue.defer_retry(conn, job_id, reason)
+        conn.commit()
+        _emit({"status": deferred["status"] if deferred else "blocked", "reason": reason})
+        return EXIT_OK
     conn.execute("SAVEPOINT playctl_abort")
     try:
         queue.finish(conn, job_id, "blocked", blocked_reason=reason)
@@ -862,6 +1012,15 @@ def _parser() -> argparse.ArgumentParser:
     dump = sub.add_parser("dump", help="только чтение: бюджет не тратится")
     dump.add_argument("--grep", default=None, help="регулярное выражение по текстам")
 
+    restart = sub.add_parser(
+        "restart", help="перезапуск процесса игры: переживает ли прогресс закрытие"
+    )
+    restart.add_argument("--package", default="", help="по умолчанию — пакет задачи")
+    restart.add_argument("--label", default="")
+
+    net = sub.add_parser("net", help="выключить или включить сеть на телефоне")
+    net.add_argument("state", choices=("off", "on"))
+
     look = sub.add_parser("look", help="переписать кадр локальной моделью: бюджет действия не тратится")
     look.add_argument("evidence_id", nargs="?", default="", help="кадр по имени, по умолчанию — последний снятый")
     look.add_argument("--ask", default="", help="отдельный вопрос к этому кадру")
@@ -894,7 +1053,7 @@ def _parser() -> argparse.ArgumentParser:
 
 
 def _run(args, conn, job_id: int, driver: DeviceDriver | None) -> int:
-    job = _job_row(conn, job_id)
+    job = _job_row(conn, job_id, allow_aborted=args.cmd in {"done", "abort"})
 
     if args.cmd == "done":
         if args.json_file:
@@ -924,6 +1083,10 @@ def _run(args, conn, job_id: int, driver: DeviceDriver | None) -> int:
             return _cmd_dump(conn, job, job_id, active, args)
         if args.cmd == "text":
             return _cmd_text(conn, job, job_id, active, args)
+        if args.cmd == "restart":
+            return _cmd_restart(conn, job, job_id, active, args)
+        if args.cmd == "net":
+            return _cmd_net(conn, job, job_id, active, args)
         return _cmd_action(conn, job, job_id, active, args)
     finally:
         if own_driver:

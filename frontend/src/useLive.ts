@@ -11,19 +11,21 @@ export type LiveState = {
 };
 
 const POLL_MS = 5000;
+const INITIAL_STATE: LiveState = {
+  snap: null,
+  status: "connecting",
+  tick: null,
+  lastFrameAt: null,
+  lastError: null,
+};
 
 /** Кадр приходит по SSE; если поток закрылся — продолжаем опрашивать /api/live. */
 export function useLive(runId?: number): LiveState {
-  const [state, setState] = useState<LiveState>({
-    snap: null,
-    status: "connecting",
-    tick: null,
-    lastFrameAt: null,
-    lastError: null,
-  });
+  const [state, setState] = useState<LiveState>(INITIAL_STATE);
   const sourceRef = useRef<EventSource | null>(null);
 
   useEffect(() => {
+    setState(INITIAL_STATE);
     let disposed = false;
     let pollTimer: number | undefined;
     const url = runId ? `/api/live/stream?run_id=${runId}` : "/api/live/stream";
@@ -45,9 +47,9 @@ export function useLive(runId?: number): LiveState {
       const poll = async () => {
         try {
           applyFrame(await api.live(runId));
-          setState((prev) => ({ ...prev, status: "polling" }));
+          if (!disposed) setState((prev) => ({ ...prev, status: "polling" }));
         } catch (err) {
-          setState((prev) => ({ ...prev, status: "offline", lastError: String(err) }));
+          if (!disposed) setState((prev) => ({ ...prev, status: "offline", lastError: String(err) }));
         }
       };
       poll();

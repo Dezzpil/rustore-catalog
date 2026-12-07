@@ -272,3 +272,46 @@ def test_bounds_without_match():
     )
     node = ui.make_screen(b"", xml).nodes[0]
     assert node.bounds == (0, 0, 0, 0)
+
+
+# --- кнопка установки своей игры против чужих карточек (живой дамп 2026-12-07) ---
+
+INSTALL_LABELS = ("Скачать", "Установить", "Обновить", "Открыть")
+
+
+@pytest.fixture(scope="module")
+def store_page() -> Screen:
+    return screen("store_page_with_recommendations.xml", width=1080, height=2400)
+
+
+def test_install_button_belongs_to_the_game_not_to_recommendations(store_page: Screen):
+    node = ui.find_install_button(store_page, INSTALL_LABELS, "ru.vk.store", "Arrows – Puzzle Escape")
+    assert node is not None
+    assert node.desc == "Скачать приложение Arrows – Puzzle Escape"
+    assert node.bounds == (53, 572, 1027, 698)
+
+
+def test_recommendation_cards_are_not_install_buttons(store_page: Screen):
+    teasers = [
+        node for node in store_page.nodes
+        if node.desc.startswith(("Открыть приложение Найди", "Скачать приложение Brain"))
+    ]
+    assert teasers, "на странице должны быть кнопки чужих карточек"
+    node = ui.find_install_button(store_page, INSTALL_LABELS, "ru.vk.store", "Arrows – Puzzle Escape")
+    assert node not in teasers
+
+
+def test_install_button_needs_the_requested_game(store_page: Screen):
+    assert ui.find_install_button(store_page, INSTALL_LABELS, "ru.vk.store", "Другая Игра") is None
+
+
+def test_install_button_without_name_takes_the_card_header(store_page: Screen):
+    node = ui.find_install_button(store_page, INSTALL_LABELS, "ru.vk.store")
+    assert node is not None
+    assert "Arrows" in node.desc
+
+
+def test_install_button_on_the_synthetic_page(install_page: Screen):
+    node = ui.find_install_button(install_page, INSTALL_LABELS, "ru.vk.store")
+    assert node is not None
+    assert node.resource_id == "ru.vk.store:id/btn_install"

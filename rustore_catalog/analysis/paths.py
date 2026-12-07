@@ -18,6 +18,11 @@ def session_root() -> Path:
     return Path(settings.analysis_session_dir).expanduser()
 
 
+# Файл-намерение «сеть вырубали и не вернули»: пишут его `playctl net off`,
+# читает воркер — в финале задачи и при зачистке осиротевших.
+NETWORK_INTENT_NAME = "network.json"
+
+
 def job_token(job_id) -> str:
     """Имя каталога задачи: безопасный токен, а не то, что пришло из окружения."""
     return re.sub(r"[^A-Za-z0-9_.-]", "_", str(job_id).strip()) or "adhoc"
@@ -30,6 +35,15 @@ def job_dir(job_id) -> Path:
     argv обязан лечь сюда же, иначе установки задачи видно только в `adhoc`.
     """
     return session_root() / job_token(job_id)
+
+
+def network_intent_path(job_id) -> Path:
+    """Файл-намерение «сеть вырубали и не вернули» для одной задачи.
+
+    Живёт на диске рядом с описью улик: процесс воркера может умереть посреди
+    офлайн-проверки, а телефон владельца остаться без Wi-Fi.
+    """
+    return job_dir(job_id) / NETWORK_INTENT_NAME
 
 
 def ensure_private(path: Path) -> Path:

@@ -9,6 +9,7 @@ import hashlib
 import logging
 import random
 import time
+from threading import Event
 from urllib.parse import parse_qs, urljoin, urlparse
 
 import httpx
@@ -26,10 +27,15 @@ class FetchError(Exception):
     pass
 
 
+class FetchCancelled(Exception):
+    pass
+
+
 class Fetcher:
-    def __init__(self, delay: float | None = None, jitter: float | None = None):
+    def __init__(self, delay: float | None = None, jitter: float | None = None, *, stop: Event | None = None):
         self.delay = settings.request_delay if delay is None else delay
         self.jitter = settings.request_jitter if jitter is None else jitter
+        self.stop = stop
         self._last = 0.0
         self.stats = {"requests": 0, "challenges": 0, "backoffs": 0}
         self.client = httpx.Client(
@@ -47,9 +53,15 @@ class Fetcher:
 
     def _throttle(self):
         wait = self.delay + random.uniform(0, self.jitter) - (time.monotonic() - self._last)
-        if wait > 0:
-            time.sleep(wait)
+        self._wait(max(0, wait))
         self._last = time.monotonic()
+
+    def _wait(self, seconds: float):
+        if self.stop is not None:
+            if self.stop.wait(seconds):
+                raise FetchCancelled()
+        elif seconds > 0:
+            time.sleep(seconds)
 
     def _request(self, url: str) -> httpx.Response:
         self._throttle()
@@ -105,4 +117,4 @@ class Fetcher:
         self.stats["backoffs"] += 1
         pause = min(300, 15 * 2 ** min(n, 5)) + random.uniform(0, 5)
         log.warning("backoff %.0fs", pause)
-        time.sleep(pause)
+        self._wait(pause)

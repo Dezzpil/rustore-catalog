@@ -238,8 +238,17 @@ def test_predicate_matches_the_plan_on_the_real_catalog(conn):
     """
     if conn.execute("SELECT count(*) AS n FROM public.games").fetchone()["n"] == 0:
         pytest.skip("живой каталог пуст")
-    for table in ("categories", "games", "tags", "game_tags"):
-        conn.execute(f"INSERT INTO {table} SELECT * FROM public.{table}")
+    # Живой каталог пишется прямо сейчас (краул), поэтому копия обязана быть
+    # внутренне согласованной: теги берём только для уже скопированных игр,
+    # иначе `game_tags_package_name_fkey` ловит строку, вставшую между копями.
+    conn.execute("INSERT INTO categories SELECT * FROM public.categories")
+    conn.execute("INSERT INTO games SELECT * FROM public.games")
+    conn.execute("INSERT INTO tags SELECT * FROM public.tags")
+    conn.execute(
+        """INSERT INTO game_tags
+           SELECT t.* FROM public.game_tags t
+            WHERE EXISTS (SELECT 1 FROM games g WHERE g.package_name = t.package_name)"""
+    )
 
     expected = {
         row["package_name"]

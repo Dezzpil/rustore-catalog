@@ -1,17 +1,24 @@
 """Пересчёт колонок результата из сохранённого `raw`.
 
-Колонки `primary_mechanic` и `ad_formats` заполнялись только из канонических полей,
-а живые прогоны называли их иначе (`primary_tag`, `observed_formats`, `ads.rewarded`).
-Ответ агента лежит в `raw` целиком, поэтому колонки пересчитываются без повторного
-прохождения игры. Без `--apply` команда только показывает, что изменится: запись в
-живую базу остаётся за владельцем.
+Колонки заполнялись только из канонических полей, а живые прогоны называли их иначе
+(`primary_tag`, `observed_formats`, `run.actions_count`, `run.version_name_catalog`),
+поэтому `primary_mechanic`, `ad_formats`, число жестов и версия пустели при полных
+данных в `raw`. Ответ агента лежит в `raw` целиком, значит колонки пересчитываются без
+повторного прохождения игры. Без `--apply` команда только показывает, что изменится:
+запись в живую базу остаётся за владельцем.
 """
 
 from __future__ import annotations
 
 from . import schema
 
-COLUMNS = ("primary_mechanic", "mechanic_tags", "unmapped_tags", "ad_formats")
+# Только выводимые колонки: `warnings` сюда не входит — в них живут и предупреждения
+# о снятых кадрах, которых в `raw` нет, а `core_loop` и `raw` — дословный ответ.
+COLUMNS = (
+    "primary_mechanic", "mechanic_tags", "unmapped_tags", "ad_formats",
+    "duration_sec", "actions_used", "app_version_name", "app_ver_code",
+    "coverage_percent", "mvp_person_days",
+)
 
 
 def _new_values(payload: schema.AnalysisPayload, approved: set[str]) -> dict:
@@ -22,6 +29,12 @@ def _new_values(payload: schema.AnalysisPayload, approved: set[str]) -> dict:
         "mechanic_tags": known,
         "unmapped_tags": unmapped,
         "ad_formats": fields["ad_formats"],
+        "duration_sec": fields["duration_sec"],
+        "actions_used": fields["actions_used"],
+        "app_version_name": fields["app_version_name"],
+        "app_ver_code": fields["app_ver_code"],
+        "coverage_percent": fields["coverage_percent"],
+        "mvp_person_days": fields["mvp_person_days"],
     }
 
 
@@ -43,14 +56,10 @@ def plan(conn) -> list[dict]:
 
 
 def apply(conn, changes: list[dict]) -> int:
+    assignments = ", ".join(f"{column} = %({column})s" for column in COLUMNS)
     for change in changes:
         conn.execute(
-            """UPDATE analysis_results
-                  SET primary_mechanic = %(primary_mechanic)s,
-                      mechanic_tags = %(mechanic_tags)s,
-                      unmapped_tags = %(unmapped_tags)s,
-                      ad_formats = %(ad_formats)s
-                WHERE id = %(id)s""",
+            f"UPDATE analysis_results SET {assignments} WHERE id = %(id)s",
             {**change["new"], "id": change["id"]},
         )
     conn.commit()

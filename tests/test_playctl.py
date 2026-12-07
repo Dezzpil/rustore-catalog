@@ -275,6 +275,19 @@ def test_tap_inside_ad_container_is_refused_by_ancestor(conn, session, tmp_path)
     assert "NativeAd" in out["detail"]
 
 
+def test_drag_started_on_the_ad_is_refused(conn, session, tmp_path):
+    """Жест, начатый на рекламе, уводил игру в магазин и обрывал сеанс."""
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "fixture": "store_ad_webview.xml", "advance_on": []})
+
+    code, out = _run(conn, driver, job_id, ["drag", "10", "2250", "540", "1280"])
+
+    assert code == 3
+    assert out["error"] == "commercial_node"
+    assert "NativeAd" in out["detail"]
+    assert _actions_used(conn, job_id) == 0
+
+
 def test_ordinary_button_next_to_the_ad_is_allowed(conn, session, tmp_path):
     job_id = _job(conn)
     driver = _driver(tmp_path, {"id": "001", "fixture": "store_ad_webview.xml", "advance_on": []})
@@ -522,7 +535,14 @@ def _job_state(conn, job_id) -> tuple[str, str | None]:
     return row["status"], row["error"]
 
 
-def test_state_on_a_store_screen_closes_the_job_as_blocked(conn, session, tmp_path):
+def _defer_state(conn, job_id):
+    row = conn.execute(
+        "SELECT status, error, blocked_reason, earliest_at FROM analysis_jobs WHERE id=%s", (job_id,)
+    ).fetchone()
+    return row
+
+
+def test_state_on_a_store_screen_blocks_the_session_and_defers_the_job(conn, session, tmp_path):
     job_id = _job(conn)
     driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
 
@@ -532,9 +552,12 @@ def test_state_on_a_store_screen_closes_the_job_as_blocked(conn, session, tmp_pa
     assert out["error"] == "left_the_game"
     assert "ru.vk.store" in out["detail"]
     assert "ничего не нажимай" in out["directive"]
-    status, error = _job_state(conn, job_id)
-    assert status == "blocked"
-    assert "ru.vk.store" in error
+    row = _defer_state(conn, job_id)
+    # Магазин убрали с экрана через минуту: кнопка «повторить» не должна быть работой владельца.
+    assert row["status"] == "pending"
+    assert row["blocked_reason"] is None
+    assert "ru.vk.store" in row["error"]
+    assert row["earliest_at"] is not None
 
 
 def test_tap_on_a_store_screen_spends_nothing_and_writes_no_frame(conn, session, tmp_path):
@@ -549,7 +572,7 @@ def test_tap_on_a_store_screen_spends_nothing_and_writes_no_frame(conn, session,
     assert not (session / str(job_id) / "evidence").exists()
 
 
-def test_dump_on_a_store_screen_closes_the_job_too(conn, session, tmp_path):
+def test_dump_on_a_store_screen_defers_the_job_too(conn, session, tmp_path):
     job_id = _job(conn)
     driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
 
@@ -557,7 +580,7 @@ def test_dump_on_a_store_screen_closes_the_job_too(conn, session, tmp_path):
 
     assert code == 3
     assert out["error"] == "left_the_game"
-    assert _job_state(conn, job_id)[0] == "blocked"
+    assert _job_state(conn, job_id)[0] == "pending"
 
 
 def test_store_opened_by_the_game_itself_aborts_after_the_tap(conn, session, tmp_path):
@@ -567,16 +590,33 @@ def test_store_opened_by_the_game_itself_aborts_after_the_tap(conn, session, tmp
         tmp_path,
         {"id": "001", "xml": GAME_SCREEN, "advance_on": ["tap"], "next": "002"},
         {"id": "002", "xml": STORE_SCREEN, "advance_on": []},
+        job_id=job_id,
     )
 
     code, out = _run(conn, driver, job_id, ["tap", "540", "1280"])
 
     assert code == 3
     assert out["error"] == "left_the_game"
-    assert _job_state(conn, job_id)[0] == "blocked"
-    assert _actions_used(conn, job_id) == 1
+    assert _job_state(conn, job_id)[0] == "pending"
+    # тап реально ушёл на устройство — в этом смысл теста, а не в списанном действии:
+    # отложенный повтор стартует с чистым бюджетом
+    assert ["input", "tap", "540", "1280"] in [call[-4:] for call in _adb_argv(session, job_id)]
+    assert _actions_used(conn, job_id) == 0
     # кадр чужой страницы с ценами на диск не попадает
     assert not (session / str(job_id) / "evidence").exists()
+
+
+def test_store_screen_stays_blocked_once_attempts_run_out(conn, session, tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, "analysis_max_attempts", 1)
+    job_id = _job(conn)
+    # `claim()` поднял попытки до лимита: новая не откладывается, а остаётся на человеке
+    conn.execute("UPDATE analysis_jobs SET attempts = 1 WHERE id = %s", (job_id,))
+    driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
+
+    code, out = _run(conn, driver, job_id, ["state"])
+
+    assert code == 3
+    assert _job_state(conn, job_id)[0] == "blocked"
 
 
 def test_no_command_works_after_the_stop_screen(conn, session, tmp_path):
@@ -807,8 +847,8 @@ def test_done_writes_result_and_evidence(conn, session, tmp_path):
 def test_done_with_a_lost_device_returns_the_job_to_the_queue(conn, session, tmp_path):
     """Обрыв USB посреди сеанса — не успех разбора.
 
-    Результат сохраняется (кадры запуска есть), а задача становится `blocked`,
-    иначе очередь показала бы «готово» и игра осталась бы непройденной.
+    Результат сохраняется (кадры запуска есть), а задача идёт обратно в очередь с
+    паузой: кабель вернут через пять минут, и кнопка для этого не нужна.
     """
     job_id = _job(conn, taxonomy_version="2026.12")
     results.ensure_release(conn, "2026.12")
@@ -821,14 +861,18 @@ def test_done_with_a_lost_device_returns_the_job_to_the_queue(conn, session, tmp
     code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(raw, ensure_ascii=False)])
 
     assert code == 0
-    assert out["status"] == "blocked"
-    job = conn.execute("SELECT status, blocked_reason, error FROM analysis_jobs WHERE id=%s", (job_id,)).fetchone()
-    assert job["status"] == "blocked"
+    assert out["status"] == "pending"
+    job = conn.execute(
+        "SELECT status, blocked_reason, error, earliest_at, actions_used FROM analysis_jobs WHERE id=%s",
+        (job_id,),
+    ).fetchone()
+    assert job["status"] == "pending"
     # причина сеанса — в свободном `error`: `blocked_reason` занял перечень установки
     assert job["blocked_reason"] is None
     assert "device_disconnected" in job["error"]
+    assert job["earliest_at"] is not None
+    assert job["actions_used"] == 0  # повтор стартует с чистым бюджетом
     assert conn.execute("SELECT count(*) AS n FROM analysis_results WHERE job_id=%s", (job_id,)).fetchone()["n"] == 1
-    assert queue.retry(conn, job_id)["status"] == "pending"
 
 
 def test_done_keeps_an_unlisted_blocker_visible_but_not_a_block(conn, session, tmp_path):
@@ -880,6 +924,105 @@ def test_done_rejects_payload_that_fails_the_schema(conn, session, tmp_path):
     assert code == 1
     assert "схему" in out["error"]
     assert conn.execute("SELECT status FROM analysis_jobs WHERE id=%s", (job_id,)).fetchone()["status"] == "running"
+
+
+def test_done_after_the_store_guard_keeps_the_result(conn, session, tmp_path):
+    """Магазин уехал на экран: разбор, который агент успел собрать, не пропадает.
+
+    Сторож закрывает сеанс и возвращает задачу в очередь, а ответ агента приходит
+    после: без этого разбор снимался с рук игр и уходил в пустоту.
+    """
+    job_id = _job(conn, taxonomy_version="2026.12")
+    results.ensure_release(conn, "2026.12")
+    driver = _driver(
+        tmp_path,
+        {"id": "001", "xml": GAME_SCREEN, "advance_on": ["tap"], "next": "002"},
+        {"id": "002", "xml": STORE_SCREEN, "advance_on": []},
+        job_id=job_id,
+    )
+    _run(conn, driver, job_id, ["shot", "--label", "игра"])
+    code, out = _run(conn, driver, job_id, ["tap", "540", "1280"])
+    assert code == 3 and out["error"] == "left_the_game"
+
+    raw = copy.deepcopy(SCAN)
+    raw["run"]["status"] = "partial"
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(raw, ensure_ascii=False)])
+
+    assert code == 0
+    assert out["status"] == "pending"
+    row = conn.execute("SELECT status, error FROM analysis_jobs WHERE id=%s", (job_id,)).fetchone()
+    assert row["status"] == "pending"  # повтор остался в силе
+    result = conn.execute("SELECT * FROM analysis_results WHERE job_id=%s", (job_id,)).fetchone()
+    assert result["status"] == "partial"
+    assert result["core_loop"].startswith("Перекладывает")
+    assert conn.execute("SELECT count(*) AS n FROM analysis_evidence WHERE result_id=%s",
+                        (result["id"],)).fetchone()["n"] == 1
+
+
+def test_done_after_the_store_guard_closes_a_full_result(conn, session, tmp_path):
+    """Агент успел закрыть разбор как полный — задача закрывается, повтор не нужен."""
+    job_id = _job(conn, taxonomy_version="2026.12")
+    results.ensure_release(conn, "2026.12")
+    driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
+    code, out = _run(conn, driver, job_id, ["state"])
+    assert code == 3 and out["error"] == "left_the_game"
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(SCAN, ensure_ascii=False)])
+
+    assert code == 0
+    assert out["status"] == "done"
+    row = conn.execute("SELECT status FROM analysis_jobs WHERE id=%s", (job_id,)).fetchone()
+    assert row["status"] == "done"
+    assert conn.execute("SELECT status FROM analysis_results WHERE job_id=%s", (job_id,)).fetchone()["status"] == "ok"
+
+
+def test_done_after_the_store_guard_is_accepted_once(conn, session, tmp_path):
+    """Второй `done` того же сеанса результат не дублирует."""
+    job_id = _job(conn, taxonomy_version="2026.12")
+    results.ensure_release(conn, "2026.12")
+    driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
+    _run(conn, driver, job_id, ["state"])
+    raw = copy.deepcopy(SCAN)
+    raw["run"]["status"] = "partial"
+    _run(conn, driver, job_id, ["done", "--json", json.dumps(raw, ensure_ascii=False)])
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(raw, ensure_ascii=False)])
+
+    assert code == 1
+    assert "уже сохранён" in out["error"]
+    assert conn.execute("SELECT count(*) AS n FROM analysis_results WHERE job_id=%s", (job_id,)).fetchone()["n"] == 1
+
+
+def test_abort_after_the_store_guard_keeps_the_retry(conn, session, tmp_path):
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": STORE_SCREEN, "advance_on": []})
+    _run(conn, driver, job_id, ["state"])
+
+    code, out = _run(conn, driver, job_id, ["abort", "--reason", "игра ушла в магазин"])
+
+    assert code == 0
+    assert out["status"] == "pending"
+    row = conn.execute("SELECT status, error FROM analysis_jobs WHERE id=%s", (job_id,)).fetchone()
+    assert row["status"] == "pending"
+    assert "магазин" in row["error"]
+
+
+def test_done_on_a_cancelled_job_is_refused(conn, session, tmp_path):
+    """Отмена человека — не оборванный сеанс: её не переигрывает сторож."""
+    job_id = _job(conn, taxonomy_version="2026.12")
+    results.ensure_release(conn, "2026.12")
+    conn.execute(
+        "UPDATE analysis_jobs SET status = 'cancelled', error = %s WHERE id = %s",
+        (f"{playctl.GUARD_ABORT_MARK} ru.vk.store", job_id),
+    )
+    conn.commit()
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []})
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(SCAN, ensure_ascii=False)])
+
+    assert code == 3
+    assert out["error"] == "budget_exhausted:not_running"
+    assert conn.execute("SELECT count(*) AS n FROM analysis_results WHERE job_id=%s", (job_id,)).fetchone()["n"] == 0
 
 
 def test_abort_with_a_known_reason_blocks_the_job(conn, session, tmp_path):
@@ -951,6 +1094,183 @@ def test_module_entry_point_without_job_id_exits_with_usage(monkeypatch):
     )
     assert proc.returncode == 2
     assert "PLAYCTL_JOB_ID" in proc.stdout
+
+
+# ---------- перезапуск и сеть ----------
+
+
+def test_restart_spends_an_action_and_writes_the_process_kill(conn, session, tmp_path):
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+
+    code, out = _run(conn, driver, job_id, ["restart"])
+
+    assert code == 0
+    assert out["package"] == GAME
+    assert _actions_used(conn, job_id) == 1
+    argv = [
+        json.loads(line)["argv"]
+        for line in (session / str(job_id) / "adb.log").read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    tail = [call[-3:] for call in argv]
+    assert ["am", "force-stop", GAME] in tail
+    assert not any("pm" in call and "clear" in call for call in argv)
+
+
+def test_net_off_journals_the_measured_state_and_spends_an_action(conn, session, tmp_path):
+    from rustore_catalog.device import store
+
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+
+    code, out = _run(conn, driver, job_id, ["state"])
+    assert code == 0
+    assert out["network"] == {"wifi": True, "mobile_data": True, "active_network": "100"}
+
+    code, out = _run(conn, driver, job_id, ["net", "off"])
+
+    assert code == 0
+    assert out["network"]["effective"] is True
+    assert out["network"]["after"]["active_network"] is None
+    assert "warning" not in out
+    assert _actions_used(conn, job_id) == 1
+    journal = store.network_journal(job_id)
+    assert journal["restored_at"] is None
+    assert journal["checks"][0]["off"] is True
+
+
+def test_net_on_costs_nothing_and_marks_the_journal_restored(conn, session, tmp_path):
+    from rustore_catalog.device import store
+
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    _run(conn, driver, job_id, ["net", "off"])
+    used = _actions_used(conn, job_id)
+
+    code, out = _run(conn, driver, job_id, ["net", "on"])
+
+    assert code == 0
+    assert _actions_used(conn, job_id) == used
+    assert store.network_journal(job_id)["restored_at"]
+    assert driver.network_state()["active_network"] == "100"
+
+
+def test_net_off_that_left_the_route_alive_refuses_to_be_an_offline_check(conn, session, tmp_path):
+    """Так ведёт себя Samsung: команда прошла, а маршрут остался — агент обязан услышать."""
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    driver.set_network = lambda on: {
+        "before": {"wifi": True, "mobile_data": True, "active_network": "100"},
+        "after": {"wifi": False, "mobile_data": True, "active_network": "110"},
+        "effective": False,
+    }
+
+    code, out = _run(conn, driver, job_id, ["net", "off"])
+
+    assert code == 0
+    assert out["network"]["effective"] is False
+    assert "нельзя" in out["warning"] or "не считать" in out["warning"]
+
+
+def test_worker_restores_the_network_the_agent_left_off(conn, session, tmp_path):
+    from rustore_catalog.device import store
+
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    store.append_network_check(job_id, {"before": {}, "after": {"active_network": None}, "effective": True}, off=True)
+
+    measured = store.restore_network(driver, job_id)
+
+    assert measured["after"]["active_network"] == "100"
+    assert store.restore_network(driver, job_id) is None  # второй раз возвращать нечего
+
+
+def test_done_fills_run_numbers_from_the_budget_ledger(conn, session, tmp_path):
+    """Агент молчит о жестях и времени — колонки всё равно заполнены: их считает канал."""
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": ["tap"], "next": "002"},
+                     {"id": "002", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    _run(conn, driver, job_id, ["tap", "540", "1280"])
+    _run(conn, driver, job_id, ["tap", "540", "900"])
+    payload = copy.deepcopy(SCAN)
+    payload["run"].pop("actions_used")
+    payload["run"].pop("duration_sec")
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(payload)])
+
+    assert code == 0
+    row = conn.execute(
+        "SELECT actions_used, duration_sec, raw->'run_journal' AS journal FROM analysis_results WHERE id=%s",
+        (out["result_id"],),
+    ).fetchone()
+    assert row["actions_used"] == 2
+    assert row["duration_sec"] is not None and row["duration_sec"] >= 0
+    assert row["journal"]["source"] == "budget_ledger"
+
+
+def test_an_invented_action_count_loses_to_the_ledger_and_says_so(conn, session, tmp_path):
+    """62 действия при бюджете 60: в колонку идёт счётчик, расхождение видно в предупреждениях."""
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": ["tap"], "next": "002"},
+                     {"id": "002", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    _run(conn, driver, job_id, ["tap", "540", "1280"])
+    payload = copy.deepcopy(SCAN)
+    payload["run"]["actions_used"] = 62
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(payload)])
+
+    assert code == 0
+    row = conn.execute(
+        "SELECT actions_used, warnings FROM analysis_results WHERE id=%s", (out["result_id"],)
+    ).fetchone()
+    assert row["actions_used"] == 1
+    assert any("бюджетный счётчик — 1" in warning for warning in row["warnings"])
+
+
+def test_offline_claim_survives_done_only_when_the_meter_agrees(conn, session, tmp_path):
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    _run(conn, driver, job_id, ["tap", "540", "1280"])
+    payload = copy.deepcopy(SCAN)
+    payload["offline_playable"] = True
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(payload)])
+
+    assert code == 0
+    row = conn.execute(
+        "SELECT offline_playable, warnings, raw->'network_check' AS check FROM analysis_results WHERE id=%s",
+        (out["result_id"],),
+    ).fetchone()
+    # Замера связи не было: утверждение остаётся в колонке, но помечено предупреждением.
+    assert row["offline_playable"] is True
+    assert row["check"] is None
+    assert any("без замера связи" in warning for warning in row["warnings"])
+
+
+def test_offline_claim_is_dropped_when_the_meter_said_the_phone_was_online(conn, session, tmp_path):
+    job_id = _job(conn)
+    driver = _driver(tmp_path, {"id": "001", "xml": GAME_SCREEN, "advance_on": []}, job_id=job_id)
+    driver.set_network = lambda on: {
+        "before": {"wifi": True, "mobile_data": True, "active_network": "100"},
+        "after": {"wifi": False, "mobile_data": True, "active_network": "110"},
+        "effective": False,
+    }
+    _run(conn, driver, job_id, ["tap", "540", "1280"])
+    _run(conn, driver, job_id, ["net", "off"])
+    payload = copy.deepcopy(SCAN)
+    payload["run"]["network"] = "offline"
+
+    code, out = _run(conn, driver, job_id, ["done", "--json", json.dumps(payload)])
+
+    assert code == 0
+    row = conn.execute(
+        "SELECT offline_playable, warnings, raw->'network_check' AS check FROM analysis_results WHERE id=%s",
+        (out["result_id"],),
+    ).fetchone()
+    assert row["offline_playable"] is None
+    assert row["check"]["checks"][0]["effective"] is False
+    assert any("замер связи показал активную сеть" in warning for warning in row["warnings"])
 
 
 # ---------- аудит ----------

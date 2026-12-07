@@ -1,23 +1,25 @@
+import asyncio
 import csv
 import io
 import logging
 import os
 import time
+from contextlib import asynccontextmanager
 from pathlib import Path
+from threading import Event, Thread
 from typing import Literal
 
-from fastapi import Depends, FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from psycopg.errors import UndefinedTable
 from pydantic import BaseModel, ConfigDict, Field
 
-from . import db, live
+from . import crawler, db, live
 from .analysis import gate
 from .api_analysis import router as analysis_router
 from .api_gap import router as gap_router
 from .api_research import router as research_router
-from .crawler import progress
 from .origin import same_origin
 from .sse import sse_frame
 
@@ -33,7 +35,19 @@ STUCK_MINUTES = 10
 
 log = logging.getLogger(__name__)
 
-app = FastAPI(title="RuStore Games Catalog", version="0.1.0")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    try:
+        yield
+    finally:
+        worker = getattr(app.state, "catalog_worker", None)
+        if worker is not None:
+            thread, stop = worker
+            stop.set()
+            await asyncio.to_thread(thread.join)
+
+
+app = FastAPI(title="RuStore Games Catalog", version="0.1.0", lifespan=lifespan)
 
 
 @app.exception_handler(UndefinedTable)
@@ -290,8 +304,47 @@ def runs():
                FROM crawl_runs r ORDER BY r.id DESC LIMIT 50"""
         ).fetchall()
         for r in rows:
-            r["progress"] = progress(conn, r["id"])
+            r["progress"] = crawler.progress(conn, r["id"])
         return rows
+
+
+class StartRunInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    max_pages: int | None = Field(default=None, ge=0, le=2_147_483_647, strict=True)
+    categories: list[str] | None = None
+
+
+def _run_catalog(crawl: crawler.Crawler, stop: Event):
+    try:
+        with crawl.conn:
+            crawl.run(stop)
+    except Exception:
+        log.exception("Ошибка прогона каталога %s", crawl.run_id)
+
+
+@app.post("/api/runs", status_code=202, dependencies=[Depends(same_origin)])
+def start_catalog_run(payload: StartRunInput, request: Request):
+    try:
+        conn = crawler.connect_for_crawl()
+    except crawler.CrawlAlreadyRunning as exc:
+        raise HTTPException(409, str(exc)) from exc
+
+    try:
+        crawl = crawler.prepare_run(conn, payload.max_pages, payload.categories)
+        stop = Event()
+        thread = Thread(target=_run_catalog, args=(crawl, stop), name=f"catalog-crawl-{crawl.run_id}", daemon=True)
+        request.app.state.catalog_worker = thread, stop
+        try:
+            thread.start()
+        except RuntimeError as exc:
+            request.app.state.catalog_worker = None
+            crawl.mark_stopped("Не удалось запустить обход.")
+            raise HTTPException(503, "Не удалось запустить обход.") from exc
+    except BaseException:
+        conn.close()
+        raise
+    return {"id": crawl.run_id}
 
 
 class FinishInput(BaseModel):

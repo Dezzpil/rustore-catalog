@@ -361,7 +361,8 @@ def build_snapshot(run_id: int | None = None, now: datetime | None = None) -> di
     window_start = minute_floor(now) - timedelta(minutes=RATE_WINDOW_MIN - 1)
     with db.connection() as conn:
         run_id = run_id or latest_run(conn)
-        if run_id is None:
+        run = conn.execute("SELECT * FROM crawl_runs WHERE id=%s", (run_id,)).fetchone() if run_id else None
+        if run is None:
             return {
                 "server_time": now.isoformat(),
                 "max_attempts": settings.max_attempts,
@@ -378,7 +379,6 @@ def build_snapshot(run_id: int | None = None, now: datetime | None = None) -> di
                 "totals": totals(conn),
                 "analysis": analysis_live.badge(conn),
             }
-        run = conn.execute("SELECT * FROM crawl_runs WHERE id=%s", (run_id,)).fetchone()
         queue = queue_counts(conn, run_id)
         kinds = list(queue["by_kind"].values()) + list(queue["other_kinds"].values())
         pending = sum(k.get("pending", 0) for k in kinds)

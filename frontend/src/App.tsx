@@ -89,10 +89,12 @@ export function LiveBadge({ live }: { live: LiveState }) {
 
 export default function App() {
   const route = useHashRoute();
-  const live = useLive();
+  const path = route.path;
+  const runId = path === "/monitor" ? Number(route.params.get("run_id")) : 0;
+  const monitoredRun = Number.isSafeInteger(runId) && runId > 0 ? runId : undefined;
+  const live = useLive(monitoredRun);
   const snap = live.snap;
   const news = useNewResults(snap?.analysis?.latest_result_id ?? null);
-  const path = route.path;
   const researchId = /^\/researches\/(\d+)$/.exec(path)?.[1];
   const gapView = path.startsWith("/stats") && route.params.get("view") === "gap";
 
@@ -153,7 +155,7 @@ export default function App() {
         ) : path.startsWith("/analysis") ? (
           <Analysis params={route.params} news={news} />
         ) : (
-          <Monitor live={live} />
+          <Monitor key={monitoredRun} live={live} runId={monitoredRun} />
         )}
       </main>
     </div>

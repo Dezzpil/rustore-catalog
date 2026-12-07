@@ -20,7 +20,7 @@ function outcomeOf(event: { kind: string; status: string; name: string | null; e
   return "жанры обновлены";
 }
 
-export default function Monitor({ live }: { live: LiveState }) {
+export default function Monitor({ live, runId }: { live: LiveState; runId?: number }) {
   const snap = live.snap;
   const [paused, setPaused] = useState(false);
   const [frozen, setFrozen] = useState<LiveState["snap"] | null>(null);
@@ -43,11 +43,12 @@ export default function Monitor({ live }: { live: LiveState }) {
     return acc;
   }, [view]);
 
-  if (!view) {
+  if (!view || (runId && !view.run)) {
     return (
       <section className="monitor">
         <p className="empty">
-          {live.status === "offline" ? "База недоступна: нет ни потока, ни опроса." : "Первый кадр…"}
+          {view ? `Прогон №${runId} не найден.` :
+            live.status === "offline" ? "База недоступна: нет ни потока, ни опроса." : "Первый кадр…"}
         </p>
       </section>
     );

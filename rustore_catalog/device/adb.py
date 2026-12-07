@@ -60,6 +60,7 @@ _OVERRIDE_DENSITY_RE = re.compile(r"Override density:\s*(\d+)")
 _PHYSICAL_DENSITY_RE = re.compile(r"Physical density:\s*(\d+)")
 _BATTERY_LEVEL_RE = re.compile(r"^\s*level:\s*(\d+)", re.MULTILINE)
 _LOCKSCREEN_RE = re.compile(r"m(?:Showing|Dreaming)Lockscreen=true")
+_ACTIVE_NETWORK_RE = re.compile(r"Active default network:\s*(.*)$", re.MULTILINE)
 _FOCUS_RE = re.compile(r"mCurrentFocus=Window\{[^}]*\s([A-Za-z0-9_.]+)/")
 _DF_ROW_RE = re.compile(r"^\s*(\S+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)%\s+(\S+)\s*$", re.MULTILINE)
 
@@ -347,6 +348,56 @@ class AdbDriver:
         self._check_package(package)
         self._exec(["shell", "monkey", "-p", package, "-c", LAUNCHER_CATEGORY, "1"])
 
+    def restart(self, package: str) -> None:
+        """Перезапуск процесса игры: проверка сохранения прогресса без потери данных.
+
+        `force-stop` убивает процесс, но не трогает хранилище приложения — в отличие
+        от `pm clear`, который стёр бы прогресс владельца.
+        """
+        self._check_package(package)
+        self._exec(["shell", "am", "force-stop", package])
+        self._exec(["shell", "monkey", "-p", package, "-c", LAUNCHER_CATEGORY, "1"])
+
+    def set_network(self, on: bool) -> dict:
+        """Wi-Fi и мобильные данные вместе: «играем без сети» и обратно.
+
+        Значение не в том, что показала команда, а в том, что осталось на экране
+        телефона после неё: на One UI `svc data disable` отдаёт 0 и не двигает
+        `mobile_data`, поэтому «сеть выключена» без замера — это правдоподобная
+        ложь, на которой агент пишет офлайн-проверку там, где игра была онлайн.
+        Возвращает замеры до и после; воркер по ним же восстанавливает сеть.
+        """
+        before = self.network_state()
+        for group, value in (("wifi", on), ("data", on)):
+            self._exec(["shell", "svc", group, "enable" if on else "disable"], check=False)
+        after = self.network_state()
+        down = after["active_network"] is None
+        return {"before": before, "after": after, "effective": down == (not on)}
+
+    def network_state(self) -> dict:
+        wifi = self._wifi_on()
+        mobile = self._exec(
+            ["shell", "settings", "get", "global", "mobile_data"], check=False
+        ).strip() == "1"
+        return {"wifi": wifi, "mobile_data": mobile, "active_network": self._active_network()}
+
+    def _active_network(self) -> str | None:
+        """Идентификатор активного транспорта; `None` — связи реально нет.
+
+        `dumpsys connectivity` отвечает `Active default network: none`, когда ни один
+        интерфейс не несёт трафик. Это единственный честный ответ на вопрос «офлайн
+        или нет»: переключатели могут быть выключены, а маршрут — остаться.
+        """
+        out = self._exec(
+            ["shell", "dumpsys", "connectivity", "|", "grep", "-m1", "Active default network"],
+            check=False,
+        )
+        match = _ACTIVE_NETWORK_RE.search(out)
+        if not match:
+            return None
+        value = match.group(1).strip()
+        return None if value in ("", "none") else value
+
     def open_store_page(self, package: str) -> None:
         self._check_package(package)
         url = STORE_PAGE_URL.format(package=package)
@@ -354,6 +405,14 @@ class AdbDriver:
         if host not in settings.analysis_allowed_hosts:
             raise AdbError(f"хост {host} вне ANALYSIS_ALLOWED_HOSTS")
         self._check_package(settings.analysis_store_package)
+        # Живой клиент стора глотает ссылку: `am start` отдаёт её текущему окну
+        # («intent has been delivered to currently running top-most instance»), и
+        # страница игры не открывается — остаётся домашняя. Остановленный клиент
+        # обрабатывает ссылку с нуля и открывает нужную страницу.
+        self._exec(
+            ["shell", "am", "force-stop", settings.analysis_store_package],
+            check=False,
+        )
         self._exec(["shell", "am", "start", "-a", VIEW_ACTION, "-d", url, "-p", settings.analysis_store_package])
 
     def package_version_code(self, package: str) -> int | None:

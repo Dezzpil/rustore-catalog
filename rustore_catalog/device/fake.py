@@ -100,6 +100,7 @@ class FakeDriver:
         self._by_id: dict[str, dict] = {}
         self._current: str = ""
         self._installed: dict[str, int] = {}
+        self._network: dict[str, bool] = {}
         self._fh = None
         self._closed = False
         self._load()
@@ -211,10 +212,31 @@ class FakeDriver:
             height=int(device.get("height", 2400)),
             density=int(device.get("density", 420)),
             battery_pct=int(device.get("battery_pct", 90)),
-            wifi=bool(device.get("wifi", True)),
+            wifi=self.network_state()["wifi"],
             free_mb=int(device.get("free_mb", 32_000)),
             locked=bool(device.get("locked", False)),
         )
+
+    def network_state(self) -> dict:
+        if not self._network:
+            device = self._device or {}
+            self._network = {
+                "wifi": bool(device.get("wifi", True)),
+                "mobile_data": bool(device.get("mobile_data", True)),
+                "active_network": None,
+            }
+            if self._network["wifi"] or self._network["mobile_data"]:
+                self._network["active_network"] = str(device.get("active_network", "100"))
+        return dict(self._network)
+
+    def set_network(self, on: bool) -> dict:
+        before = self.network_state()
+        self._log(["shell", "svc", "wifi", "enable" if on else "disable"])
+        self._log(["shell", "svc", "data", "enable" if on else "disable"])
+        after = {"wifi": on, "mobile_data": on, "active_network": "100" if on else None}
+        self._network = after
+        down = after["active_network"] is None
+        return {"before": before, "after": dict(after), "effective": down == (not on)}
 
     def dump(self) -> Screen:
         self._log(["exec-out", "uiautomator", "dump", "/dev/tty"])
@@ -268,8 +290,13 @@ class FakeDriver:
         if target is not None:
             self._enter(target)
 
+    def restart(self, package: str) -> None:
+        self._log(["shell", "am", "force-stop", package])
+        self.launch(package)
+
     def open_store_page(self, package: str) -> None:
         url = STORE_PAGE_URL.format(package=package)
+        self._log(["shell", "am", "force-stop", self.store_package])
         self._log(["shell", "am", "start", "-a", VIEW_ACTION, "-d", url, "-p", self.store_package])
         target = self._role("store_page")
         if target is not None:

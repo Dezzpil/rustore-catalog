@@ -13,7 +13,8 @@ EXPAND = {"clone", "analog", "uncertain"}
 
 CATALOG = """
 SELECT g.package_name AS package, g.name, g.url, g.short_description, g.company_name,
-       g.monthly_downloads, g.file_size, g.age_rating, g.screenshots, g.version_name,
+       g.monthly_downloads, g.file_size, g.age_rating, g.screenshots, g.icon_url, g.version_name,
+       g.rating_avg::float AS rating_avg, g.rating_votes,
        g.raw->'aggregatorInfo' AS aggregator, g.raw->>'appType' AS app_type,
        g.detail_fetched_at::text AS fetched_at
 FROM games g
@@ -67,6 +68,80 @@ def add_discovered(conn, research_id, package, name):
            VALUES (%s,%s,%s,'discovered') ON CONFLICT DO NOTHING""",
         (research_id, package, Jsonb(card)),
     )
+
+
+def enrich_card(conn, research_id, package, preview):
+    row = conn.execute(
+        "SELECT card FROM research_games WHERE research_id=%s AND package=%s", (research_id, package),
+    ).fetchone()
+    if row is None:
+        return False
+    additions = {key: value for key, value in preview.items() if (row["card"].get(key) is None or row["card"].get(key) == []) and value is not None}
+    if not additions:
+        return False
+    conn.execute(
+        "UPDATE research_games SET card=card||%s WHERE research_id=%s AND package=%s",
+        (Jsonb(additions), research_id, package),
+    )
+    return True
+
+
+def target_packages(candidate):
+    return [candidate["package"], *sorted(
+        row["package"] for row in candidate["classified"] if row["relation"] == "analog"
+    )]
+
+
+def ranked_analogs(candidate, cards):
+    def rank(package):
+        card = cards.get(package, {})
+        rating = card.get("rating_avg")
+        return (rating is None, -(rating or 0), -(card.get("rating_votes") or 0),
+                -(card.get("monthly_downloads") or 0), package)
+
+    return sorted(
+        (row["package"] for row in candidate["classified"] if row["relation"] == "analog"),
+        key=rank,
+    )
+
+
+def relations_of(conn, research_id: int, candidate: str) -> dict[str, str]:
+    """Связь каждой игры с выбранной: `clone` — один в один, `analog` — похожа."""
+    rows = conn.execute(
+        "SELECT package, relation FROM research_relations WHERE research_id=%s AND candidate=%s",
+        (research_id, candidate),
+    ).fetchall()
+    return {row["package"]: row["relation"] for row in rows}
+
+
+def lock_analysis_scope(conn, research_id):
+    return conn.execute(
+        "SELECT pg_try_advisory_xact_lock(%s,%s) AS locked", (ADVISORY_LOCK_NAMESPACE, research_id),
+    ).fetchone()["locked"]
+
+
+def replace_targets(conn, research_id, packages):
+    """Update the queue selection while keeping jobs and their evidence for the audit."""
+    current = {
+        row["package"]: row["job_id"] for row in conn.execute(
+            """SELECT t.package,j.id AS job_id FROM research_targets t
+                LEFT JOIN analysis_jobs j ON j.id=t.job_id AND j.mode='deep_dive'
+                WHERE t.research_id=%s""", (research_id,),
+        )
+    }
+    conn.execute(
+        """UPDATE analysis_jobs SET status='cancelled',finished_at=now(),updated_at=now(),
+               error='Игра исключена при отборе для глубокого анализа'
+           WHERE research_id=%s AND status='pending'
+             AND (mode<>'deep_dive' OR NOT (package_name=ANY(%s::text[])))""",
+        (research_id, packages),
+    )
+    conn.execute("DELETE FROM research_targets WHERE research_id=%s", (research_id,))
+    with conn.cursor() as cur:
+        cur.executemany(
+            "INSERT INTO research_targets(research_id,package,position,job_id) VALUES (%s,%s,%s,%s)",
+            [(research_id, pkg, position, current.get(pkg)) for position, pkg in enumerate(packages)],
+        )
 
 
 def event(conn, research_id, kind, detail):
@@ -140,6 +215,7 @@ def done(target):
 def summary(run, candidates, targets):
     selected = next((row for row in candidates if row["package"] == run["selected_package"]), None)
     collection = run["stage"] != "shortlist"
+    scope_pending = run["stage"] == "deep" and not run["analysis_scope_confirmed"]
     timestamps = [t["updated_at"] for t in targets if t["updated_at"]]
     return {
         **run, "updated_at": max([run["updated_at"], *timestamps]),
@@ -149,7 +225,7 @@ def summary(run, candidates, targets):
             "pending": len({pkg for row in candidates for pkg in row["pending"] + row["unchecked"]}) if collection else None,
             "clones": selected["counts"].get("clone", 0) if selected else None,
             "analogs": selected["counts"].get("analog", 0) if selected else None,
-            "done": sum(map(done, targets)) if targets else None,
-            "total": len(targets) if targets else None,
+            "done": sum(map(done, targets)) if targets and not scope_pending else None,
+            "total": len(targets) if targets and not scope_pending else None,
         },
     }

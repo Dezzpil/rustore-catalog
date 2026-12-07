@@ -110,10 +110,16 @@ def main():
     elif args.cmd == "crawl":
         db.migrate()
         cats = [x.strip() for x in args.categories.split(",")] if args.categories else None
-        crawler.start_run(args.max_pages, cats)
+        try:
+            crawler.start_run(args.max_pages, cats)
+        except crawler.CrawlAlreadyRunning as exc:
+            ap.exit(1, f"{exc}\n")
     elif args.cmd == "resume":
         db.migrate()
-        crawler.resume_run(args.run_id)
+        try:
+            crawler.resume_run(args.run_id)
+        except crawler.CrawlAlreadyRunning as exc:
+            ap.exit(1, f"{exc}\n")
     elif args.cmd == "reparse":
         db.migrate()
         print("reparsed:", crawler.reparse_all())

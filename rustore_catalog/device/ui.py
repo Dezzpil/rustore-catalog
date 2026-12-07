@@ -174,6 +174,167 @@ def find_button(screen: Screen, labels: Iterable[str], package: str | None = Non
     return matches[0]
 
 
+# Контейнеры чужих карточек на странице игры: блок рекомендаций, его заголовок и
+# тизеры отдельных приложений. Живой дамп RuStore от 2026-12-07: у кнопок в
+# «Специально для вас» ровно те же подписи «Скачать» и «Открыть», что у кнопки
+# самой игры, и в обходе дампа они идут раньше неё.
+OFF_CARD_ID_MARKERS = ("recommendation", "teaser", "without_cover")
+
+# Блок с данными самой игры: её кнопка установки лежит внутри этого контейнера.
+# Живой дамп RuStore от 2026-12-07: `APP_DETAILS_HEADER_TEST_TAG` — шапка карточки
+# с названием, разработчиком и кнопкой; «Специально для вас» лежит уровнем ниже.
+APP_DETAILS_ID_MARKERS = ("app_details_header",)
+
+# «Скачать приложение Arrows – Puzzle Escape» — подпись, которая называет игру.
+_DESC_APP_RE = re.compile(
+    r"^\s*(скачать|установить|обновить|открыть)\s+приложение\s+(.+?)\s*$", re.IGNORECASE
+)
+
+_CANON_RE = re.compile(r"[^0-9a-zа-яё]+", re.IGNORECASE)
+
+
+def _norm(value: str) -> str:
+    return " ".join((value or "").casefold().split())
+
+
+def _canon(value: str) -> str:
+    """Название без пунктуации и регистра: «Arrows – Puzzle» → «arrowspuzzle»."""
+    return _CANON_RE.sub("", (value or "").casefold())
+
+
+def _same_app(left: str, right: str) -> bool:
+    """Одно ли это приложение: каталог хранит название короче, чем стор."""
+    first, second = _canon(left), _canon(right)
+    if not first or not second:
+        return False
+    if first == second:
+        return True
+    shorter, longer = sorted((first, second), key=len)
+    return len(shorter) >= 5 and longer.startswith(shorter)
+
+
+def find_install_button(
+    screen: Screen,
+    labels: Iterable[str],
+    package: str,
+    app_name: str | None = None,
+) -> Node | None:
+    """Кнопка установки самой игры, а не первой подходящей кнопки на странице.
+
+    Отсекает узлы внутри чужих карточек (`OFF_CARD_ID_MARKERS`), сверяет название
+    из подписи кнопки с `app_name` и, если подпись игры не называет, требует,
+    чтобы игра вообще была на странице. `None` — значит надёжной кнопки нет и
+    тапать не по чему: вызывающий код обязан заблокировать задачу, а не искать
+    кнопку «просто по подписи».
+    """
+    if not screen.xml:
+        return None
+    try:
+        root = ET.fromstring(screen.xml)
+    except ET.ParseError:
+        return None
+    wanted = {_norm(label) for label in labels if label and label.strip()}
+    if not wanted:
+        return None
+    want = app_name or ""
+    page = [_canon(value) for value in screen.texts]
+    matches: list[tuple[int, Node]] = []
+
+    def score(named: re.Match[str] | None, in_details: bool) -> int:
+        """0 — кнопка не наша; чем выше, тем надёжнее кандидат."""
+        if named:
+            if want and not _same_app(named.group(2), want):
+                return 0
+            return 3 if in_details else 2
+        if want and not any(_canon(want) in value for value in page):
+            return 0
+        return 2 if in_details else 1
+
+    def walk(
+        element: ET.Element,
+        ancestors: tuple[str, ...],
+        off_card: bool,
+        in_details: bool,
+    ) -> None:
+        for child in element:
+            class_name = child.get("class", "") or ""
+            resource_id = _norm(child.get("resource-id", ""))
+            child_off = off_card or any(marker in resource_id for marker in OFF_CARD_ID_MARKERS)
+            child_details = in_details or any(
+                marker in resource_id for marker in APP_DETAILS_ID_MARKERS
+            )
+            text = (child.get("text", "") or "").strip()
+            desc = (child.get("content-desc", "") or "").strip()
+            named = _DESC_APP_RE.match(desc)
+            labelled = _norm(text) in wanted or bool(named and _norm(named.group(1)) in wanted)
+            if labelled and not child_off and (child.get("package", "") or "") == package:
+                left, top, right, bottom = _bounds(child.get("bounds", ""))
+                if right > left and bottom > top:
+                    rank = score(named, child_details)
+                    if rank:
+                        matches.append((rank, _node(child, class_name, ancestors)))
+            walk(child, ancestors + (class_name,) if class_name else ancestors, child_off, child_details)
+
+    walk(root, (), False, False)
+    if not matches:
+        return None
+    best = max(rank for rank, _ in matches)
+    candidates = [node for rank, node in matches if rank == best]
+    for node in candidates:
+        if node.clickable:
+            return node
+    return candidates[0]
+
+
+# Диалог системного установщика: APK скачивает клиент стора, а ставит его система.
+# Живёт в чужом пакете, поэтому кнопка «Установить» в нём — не кнопка клиента
+# стора, и заголовок диалога называет устанавливаемую игру: по нему и сверяем,
+# что диалог наш, а не чужой.
+SYSTEM_INSTALLER_PACKAGE = "com.google.android.packageinstaller"
+_SYSTEM_CONFIRM_QUESTION_ID = "install_confirm_question"
+_SYSTEM_TITLE_ID = "alerttitle"
+_SYSTEM_CONFIRM_BUTTONS = ("Установить", "Установить приложение")
+
+
+def find_system_install_button(
+    screen: Screen,
+    package: str = SYSTEM_INSTALLER_PACKAGE,
+    app_name: str | None = None,
+) -> Node | None:
+    """Кнопка подтверждения в системном диалоге установки.
+
+    Диалог «Установить приложение?» с заголовком-именем игры приходит от
+    системы, а не от клиента стора: клиент только скачивает APK. Диалог наш
+    только тогда, когда его заголовок называет ту же игру, — иначе это
+    подтверждение чужой установки, и тапать его нельзя.
+    """
+    if not screen.nodes:
+        return None
+    title = ""
+    for node in screen.nodes:
+        if node.package != package:
+            continue
+        if node.resource_id.endswith(_SYSTEM_TITLE_ID) and node.text.strip():
+            title = node.text.strip()
+            break
+    if app_name and not _same_app(title, app_name):
+        return None
+    if not any(node.resource_id.endswith(_SYSTEM_CONFIRM_QUESTION_ID) for node in screen.nodes):
+        return None
+    wanted = {_norm(label) for label in _SYSTEM_CONFIRM_BUTTONS}
+    for node in screen.nodes:
+        if node.package != package:
+            continue
+        values = {node.text.strip(), node.desc.strip()} - {""}
+        if not values or not {_norm(value) for value in values} & wanted:
+            continue
+        left, top, right, bottom = node.bounds
+        if right <= left or bottom <= top:
+            continue
+        return node
+    return None
+
+
 def is_commercial(node: Node) -> bool:
     """Узел внутри рекламного контейнера: предок или сам узел с классом рекламы."""
     for class_name in (*node.ancestors, node.class_name):

@@ -328,3 +328,196 @@ def test_ad_formats_from_named_block_and_confirmed_text():
     payload, _ = parse_payload(raw, "scan")
 
     assert summary_fields(payload)["ad_formats"] == ["banner", "interstitial", "native"]
+
+
+def test_run_columns_from_names_the_runner_actually_used():
+    """Четыре глубоких разбора принесли жесты и версию под другими именами — колонки пустели."""
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {
+        "status": "partial",
+        "actions_count": "42",
+        "duration_sec_approx": "~10 мин",
+        "version_name_catalog": "1.5",
+        "ver_code_catalog": 6,
+    }
+    payload, warnings = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["actions_used"] == 42
+    assert fields["duration_sec"] == 600
+    assert fields["app_version_name"] == "1.5"
+    assert fields["app_ver_code"] == 6
+    assert not [w for w in warnings if w.startswith("run:")]
+
+
+def test_version_with_code_in_one_field_splits_into_two_columns():
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {"status": "ok", "game_version": "RuStore 2.5.9 (174)"}
+    payload, _ = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["app_version_name"] == "2.5.9"
+    assert fields["app_ver_code"] == 174
+
+
+def test_version_read_from_nested_catalog_snapshot():
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {"status": "ok"}
+    raw["catalog_ref"] = {
+        "package_name": "com.example.tetris",
+        "snapshot_fields": {"ver_code": 60, "app_version_name": "2.8.0"},
+    }
+    payload, _ = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["app_version_name"] == "2.8.0"
+    assert fields["app_ver_code"] == 60
+
+
+def test_junk_in_run_scalars_does_not_drop_the_whole_block():
+    """Строгое `int` роняло блок `run` вместе со статусом — теперь мусор остаётся `null`."""
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {"status": "partial", "ver_code": "не проверяли", "duration_sec": "около получаса",
+                  "actions_used": None, "actions_executed": 61}
+    payload, _ = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["status"] == "partial"
+    assert fields["app_ver_code"] is None
+    assert fields["duration_sec"] is None
+    assert fields["actions_used"] == 61
+
+
+def test_portability_words_and_ranges_stay_out_of_the_days_column():
+    raw = copy.deepcopy(SCAN)
+    raw["portability"] = {"mvp_size_class": "M", "mvp_effort": "3–4 недели", "confidence": "средняя"}
+    payload, _ = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["mvp_size_class"] == "m"
+    assert fields["mvp_confidence"] == "medium"
+    assert fields["mvp_person_days"] is None
+
+
+def test_offline_playable_from_offline_network_run():
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {"status": "ok", "network": "offline"}
+    payload, _ = parse_payload(raw, "scan")
+
+    assert summary_fields(payload)["offline_playable"] is True
+
+
+def test_deep_dive_offline_claim_without_a_measurement_leaves_the_column_empty():
+    """На телефоне офлайн — это замер, а не мнение: без `playctl net off` колонка пуста."""
+    raw = copy.deepcopy(DEEP_DIVE)
+    raw["offline_playable"] = True
+    payload, warnings = parse_payload(raw, "deep_dive")
+
+    assert summary_fields(payload)["offline_playable"] is None
+    assert any("в колонку утверждение не пошло" in w for w in warnings)
+
+
+def test_deep_dive_offline_claim_survives_an_effective_measurement():
+    raw = copy.deepcopy(DEEP_DIVE)
+    raw["offline_playable"] = True
+    raw["network_check"] = {"job_id": "1", "checks": [{"off": True, "effective": True,
+                                                       "after": {"active_network": None}}]}
+    payload, warnings = parse_payload(raw, "deep_dive")
+
+    assert summary_fields(payload)["offline_playable"] is True
+    assert not any("офлайн" in w for w in warnings)
+
+
+def test_ad_format_flag_as_text_counts_but_absence_does_not():
+    raw = copy.deepcopy(SCAN)
+    raw["ads"] = {"rewarded": "observed", "banner": False, "interstitial": "не встретилась"}
+    payload, _ = parse_payload(raw, "scan")
+
+    assert summary_fields(payload)["ad_formats"] == ["rewarded"]
+
+
+def test_prose_version_leaves_only_the_number():
+    raw = copy.deepcopy(SCAN)
+    raw["run"] = {"status": "partial",
+                  "game_version": "2.5.9 ver_code 174 по карточке каталога, внутри игры не проверено"}
+    payload, _ = parse_payload(raw, "scan")
+    fields = summary_fields(payload)
+
+    assert fields["app_version_name"] == "2.5.9"
+    assert fields["app_ver_code"] == 174
+
+
+def test_columnless_blocks_stop_spamming_warnings():
+    """Ключи без колонок живут в `raw` и не теряются: 155 из 406 предупреждений были о них."""
+    raw = copy.deepcopy(SCAN)
+    raw["visuals"] = dict(raw.get("visuals") or {}, style="мультяшный", palette=["#123456"])
+    raw["evidence"] = list(raw.get("evidence") or []) + [
+        {"evidence_id": "F-001", "event": "start", "ts": "20:31:02"}
+    ]
+    payload, warnings = parse_payload(raw, "scan")
+
+    assert [w for w in warnings if "неизвестные ключи" in w] == []
+
+
+def test_column_block_warnings_stay_and_get_capped():
+    raw = copy.deepcopy(SCAN)
+    raw["run"].update({f"notes_{i}": f"заметка {i}" for i in range(9)})
+
+    payload, warnings = parse_payload(raw, "scan")
+
+    listed = [w for w in warnings if w.startswith("run:")]
+    assert len(listed) == 1
+    assert "и ещё 3" in listed[0]
+
+
+def test_unread_key_stays_in_warnings():
+    raw = copy.deepcopy(SCAN)
+    raw["run"]["cohort_notes"] = "играл пять минут"
+    payload, warnings = parse_payload(raw, "scan")
+
+    assert any("cohort_notes" in w for w in warnings)
+
+
+
+def test_claim_accepts_plain_text_without_losing_the_description():
+    """Агент описал поле строкой: описание сохраняется как утверждение с основой."""
+    raw = copy.deepcopy(SCAN)
+    raw["mechanics"]["controls"] = "свайп по полю и тап по стрелкам"
+
+    payload, warnings = parse_payload(raw, "scan")
+
+    controls = payload.mechanics.controls
+    assert controls.status == "inferred"
+    assert controls.value == "свайп по полю и тап по стрелкам"
+    assert controls.basis
+    assert not [w for w in warnings if "controls" in w]
+
+
+def test_empty_claim_string_becomes_unknown():
+    raw = copy.deepcopy(SCAN)
+    raw["mechanics"]["controls"] = "   "
+
+    payload, _ = parse_payload(raw, "scan")
+
+    assert payload.mechanics.controls.status == "unknown"
+
+
+def test_screen_accepts_plain_text_and_title_alias():
+    raw = copy.deepcopy(SCAN)
+    raw["visuals"] = {"screens": ["главное меню", {"title": "экран результата"}]}
+
+    payload, _ = parse_payload(raw, "scan")
+
+    assert [screen.name for screen in payload.visuals.screens] == [
+        "главное меню",
+        "экран результата",
+    ]
+
+
+def test_level_accepts_plain_text_and_name_alias():
+    raw = copy.deepcopy(SCAN)
+    raw["progression"] = {"levels": ["уровень 1", {"name": "уровень 2"}]}
+
+    payload, _ = parse_payload(raw, "scan")
+
+    assert [level.label for level in payload.progression.levels] == ["уровень 1", "уровень 2"]
