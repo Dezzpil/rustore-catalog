@@ -332,6 +332,20 @@ def test_worker_removes_the_game_and_keeps_only_referenced_frames(wired):
     assert {path.stem for path in directory.iterdir()} == kept
 
 
+def test_frames_of_an_attempt_without_a_result_are_kept(wired):
+    """Попытка без результата не удаляет кадры: на них сошлётся результат следующего прохода."""
+    job = _enqueue()
+    directory = wired / str(job["id"]) / "evidence"
+    directory.mkdir(parents=True, exist_ok=True)
+    frame = directory / "F-001.png"
+    frame.write_bytes(b"png")
+
+    with db.connection() as conn:
+        worker.prune_evidence(conn, job["id"])
+
+    assert frame.is_file()
+
+
 def test_audit_of_the_fake_run_matches_the_budget(wired):
     job = _enqueue()
 

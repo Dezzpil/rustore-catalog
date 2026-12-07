@@ -195,6 +195,11 @@ def prune_evidence(conn, job_id: int) -> list[str]:
 
     Дамп `.xml` остаётся рядом с сохранённым кадром: у них общее имя без
     расширения, и по нему же идёт отбор.
+
+    Попытка, не оставившая результата, свои кадры не теряет: нумерация кадров у
+    задачи сквозная, поэтому следующий проход сошлётся ровно на них — иначе
+    результат повисает на файлах, которых уже нет (в прогоне с
+    `arrow.brain.guide` так пропали 49 кадров из 105).
     """
     directory = Path(settings.analysis_session_dir) / str(int(job_id)) / "evidence"
     if not directory.is_dir():
@@ -208,6 +213,8 @@ def prune_evidence(conn, job_id: int) -> list[str]:
             {"job": job_id},
         ).fetchall()
     }
+    if not keep:
+        return []
     removed = []
     for path in sorted(directory.iterdir()):
         if not path.is_file() or path.stem in keep:
