@@ -347,6 +347,39 @@ def start_catalog_run(payload: StartRunInput, request: Request):
     return {"id": crawl.run_id}
 
 
+@app.post("/api/runs/{run_id}:resume", status_code=202, dependencies=[Depends(same_origin)])
+def resume_catalog_run(run_id: int, request: Request):
+    """Продолжить остановленный обход тем же прогоном: его задачи возвращаются в очередь.
+
+    Новая запись не создаётся — собранные страницы и карточки остаются на месте.
+    """
+    try:
+        conn = crawler.connect_for_crawl()
+    except crawler.CrawlAlreadyRunning as exc:
+        raise HTTPException(409, str(exc)) from exc
+
+    try:
+        crawl = crawler.prepare_resume(conn, run_id)
+        if crawl is None:
+            raise HTTPException(404, "Прогон не найден")
+        stop = Event()
+        thread = Thread(target=_run_catalog, args=(crawl, stop), name=f"catalog-crawl-{crawl.run_id}", daemon=True)
+        request.app.state.catalog_worker = thread, stop
+        try:
+            thread.start()
+        except RuntimeError as exc:
+            request.app.state.catalog_worker = None
+            crawl.mark_stopped("Не удалось возобновить обход.")
+            raise HTTPException(503, "Не удалось возобновить обход.") from exc
+    except crawler.ResumeRefused as exc:
+        conn.close()
+        raise HTTPException(409, str(exc)) from exc
+    except BaseException:
+        conn.close()
+        raise
+    return {"id": crawl.run_id}
+
+
 class FinishInput(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 

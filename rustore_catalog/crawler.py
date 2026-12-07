@@ -28,6 +28,10 @@ class CrawlAlreadyRunning(Exception):
     pass
 
 
+class ResumeRefused(Exception):
+    """Возобновлять нечего; причина в тексте."""
+
+
 def connect_for_crawl():
     conn = db.connect()
     try:
@@ -337,6 +341,26 @@ def start_run(max_pages: int | None = None, categories: list[str] | None = None)
         return crawl.run_id
 
 
+def prepare_resume(conn, run_id: int) -> Crawler | None:
+    """Подготовить продолжение существующего прогона: прерванные и ошибочные задачи снова в очереди.
+
+    Возвращает None, если прогона нет. Завершённый прогон возобновлять некуда — ResumeRefused.
+    Блокировку на обход берёт вызывающий: живого краулера при этом уже быть не должно.
+    """
+    run = conn.execute("SELECT * FROM crawl_runs WHERE id=%s", (run_id,)).fetchone()
+    if run is None:
+        return None
+    if run["status"] == "finished":
+        raise ResumeRefused("Прогон завершён: возобновлять нечего, запустите новый обход")
+    conn.execute(
+        "UPDATE crawl_tasks SET status='pending' WHERE run_id=%s AND status IN ('running','failed')",
+        (run_id,),
+    )
+    conn.execute("UPDATE crawl_runs SET status='running', finished_at=NULL WHERE id=%s", (run_id,))
+    conn.commit()
+    return Crawler(conn, run_id, run["max_pages"], (run["params"] or {}).get("categories"))
+
+
 def resume_run(run_id: int | None = None):
     with connect_for_crawl() as conn:
         if run_id is None:
@@ -346,17 +370,10 @@ def resume_run(run_id: int | None = None):
             if not row:
                 raise SystemExit("no unfinished runs")
             run_id = row["id"]
-        run = conn.execute("SELECT * FROM crawl_runs WHERE id=%s", (run_id,)).fetchone()
-        if run is None:
+        crawl = prepare_resume(conn, run_id)
+        if crawl is None:
             raise SystemExit(f"run {run_id} not found")
-        conn.execute(
-            "UPDATE crawl_tasks SET status='pending' WHERE run_id=%s AND status IN ('running','failed')",
-            (run_id,),
-        )
-        conn.execute("UPDATE crawl_runs SET status='running', finished_at=NULL WHERE id=%s", (run_id,))
-        conn.commit()
-        Crawler(conn, run_id, run["max_pages"], (run["params"] or {}).get("categories")).run()
-
+        crawl.run()
 
 
 def reparse_all() -> int:

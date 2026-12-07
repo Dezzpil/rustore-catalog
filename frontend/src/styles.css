@@ -845,6 +845,26 @@ a {
   margin-bottom: 19px;
 }
 
+.resume-run {
+  margin-left: auto;
+  align-self: center;
+  font: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 3px 12px;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.resume-run:hover {
+  border-color: var(--slate);
+}
+
 .tasks .panel-title {
   margin-bottom: 6px;
 }
@@ -1755,6 +1775,15 @@ td.icon img {
 .note.err,
 .err-text {
   color: var(--red);
+}
+
+.note.ok {
+  color: var(--green);
+}
+
+.resume-run:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 
 .acts {

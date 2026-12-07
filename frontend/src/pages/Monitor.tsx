@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { LiveState } from "../useLive";
+import { api, ApiError } from "../api";
 import { StackedBar, Sparkline } from "../components/Charts";
 import { clock, decimal, duration, num } from "../format";
 
@@ -24,10 +25,17 @@ export default function Monitor({ live, runId }: { live: LiveState; runId?: numb
   const snap = live.snap;
   const [paused, setPaused] = useState(false);
   const [frozen, setFrozen] = useState<LiveState["snap"] | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState<{ text: string; kind: "ok" | "err" } | null>(null);
 
   useEffect(() => {
     if (!paused) setFrozen(null);
   }, [paused]);
+
+  // Как только обход снова в работе, сообщение о запуске не нужно: его заменяет живая очередь.
+  useEffect(() => {
+    if (snap?.run?.status === "running") setNotice(null);
+  }, [snap?.run?.status]);
 
   const view = paused ? frozen ?? snap : snap;
   useEffect(() => {
@@ -70,6 +78,26 @@ export default function Monitor({ live, runId }: { live: LiveState; runId?: numb
   const cards = view.feed.slice(0, 4);
   const tasks = view.events.slice(0, 6);
 
+  const liveRun = snap?.run ?? null;
+  // Возобновляем по живому статусу, а не по замороженной паузе ленте: обход может уже идти.
+  const resumable = !!liveRun && liveRun.status !== "running" && left > 0;
+  const startNew = !resumable && (!liveRun || liveRun.status === "finished");
+
+  async function resume() {
+    if (!liveRun) return;
+    setBusy(true);
+    setNotice(null);
+    try {
+      await api.resumeRun(liveRun.id);
+      setNotice({ text: `Прогон №${liveRun.id} возобновлён: задачи снова в очереди`, kind: "ok" });
+    } catch (err) {
+      const detail = err instanceof ApiError && typeof err.detail === "string" ? err.detail : null;
+      setNotice({ text: detail ?? "Не удалось возобновить сбор. Проверьте доступность сервера.", kind: "err" });
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <section className="monitor">
       <div className="metrics" role="group" aria-label="Показатели обхода">
@@ -105,7 +133,22 @@ export default function Monitor({ live, runId }: { live: LiveState; runId?: numb
       </div>
 
       <section className="panel genres" aria-label="Очередь по жанрам">
-        <h2 className="panel-title">Очередь по жанрам</h2>
+        <h2 className="panel-title">
+          Очередь по жанрам
+          {resumable && (
+            <button type="button" className="resume-run" onClick={() => void resume()} disabled={busy}>
+              {busy ? "Возобновляем…" : `Возобновить сбор №${liveRun?.id}`}
+            </button>
+          )}
+          {startNew && (
+            <a className="resume-run" href="#/runs" title="Очередь пуста: новый прогон запускается на странице «Запуски»">
+              Новый обход
+            </a>
+          )}
+        </h2>
+        {notice && (
+          <p className={`note ${notice.kind}`} role={notice.kind === "err" ? "alert" : "status"}>{notice.text}</p>
+        )}
         <div className="row-head">
           <span>Жанр</span>
           <span>Прогресс</span>

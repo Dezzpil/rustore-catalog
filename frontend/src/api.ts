@@ -453,6 +453,7 @@ export const api = {
   runs: () => getJSON<RunRow[]>("/api/runs"),
   startRun: (options: { max_pages?: number; categories?: string[] }) =>
     sendJSON<{ id: number }>("/api/runs", "POST", options),
+  resumeRun: (id: number) => sendJSON<{ id: number }>(`/api/runs/${id}:resume`, "POST", {}),
   finishRun: (id: number, reason: string) => sendJSON<Run>(`/api/runs/${id}:finish`, "POST", { reason }),
 };
 

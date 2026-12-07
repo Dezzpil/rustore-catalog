@@ -120,6 +120,8 @@ def main():
             crawler.resume_run(args.run_id)
         except crawler.CrawlAlreadyRunning as exc:
             ap.exit(1, f"{exc}\n")
+        except crawler.ResumeRefused as exc:
+            ap.exit(1, f"{exc}\n")
     elif args.cmd == "reparse":
         db.migrate()
         print("reparsed:", crawler.reparse_all())
