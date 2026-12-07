@@ -150,7 +150,7 @@ def _install(
     installed_only: bool = False,
     app_name: str | None = None,
 ) -> InstallOutcome:
-    # Шаг 1: охранки — до любого обращения к стору.
+    # Шаг 1: охранки устройства — до любого обращения к стору.
     state = driver.state()
     if state.locked:
         return _blocked("device_locked", "экран заблокирован")
@@ -159,18 +159,12 @@ def _install(
             "battery_low",
             f"заряд {state.battery_pct}% ниже {settings.analysis_min_battery}%",
         )
-    if not state.wifi and not settings.analysis_allow_cellular:
-        return _blocked("cellular_only", "Wi-Fi выключен, сотовую сеть не разрешили")
-    need_mb = int(float(file_size_mb or 0) * SIZE_HEADROOM) + settings.analysis_min_free_mb
-    if state.free_mb < need_mb:
-        return _blocked(
-            "not_enough_storage",
-            f"свободно {state.free_mb} МБ, нужно {need_mb} МБ",
-        )
 
     # Шаг 2: игра уже стоит — разбираем то, что на телефоне. Обновлением через
     # стор не занимаемся: каталог отстаёт, а страница стора на личном телефоне
     # это чужой интерфейс с реальными ценами.
+    # Проверка идёт до сетевых охранок: сеть и место нужны только для скачивания,
+    # а игра, которая уже на телефоне, разбирается и без Wi-Fi.
     have = driver.package_version_code(package)
     if have is not None:
         _launch_with_priming(driver, package, state)
@@ -191,6 +185,16 @@ def _install(
             None,
             f"{package} не установлен на телефоне: поставь игру сам, в стор мы не ходим "
             "(ANALYSIS_ALLOW_STORE_NAVIGATION=false)",
+        )
+
+    # Шаг 2c: сеть и свободное место нужны только для скачивания.
+    if not state.wifi and not settings.analysis_allow_cellular:
+        return _blocked("cellular_only", "Wi-Fi выключен, сотовую сеть не разрешили")
+    need_mb = int(float(file_size_mb or 0) * SIZE_HEADROOM) + settings.analysis_min_free_mb
+    if state.free_mb < need_mb:
+        return _blocked(
+            "not_enough_storage",
+            f"свободно {state.free_mb} МБ, нужно {need_mb} МБ",
         )
 
     # Шаг 3: клиент стора на устройстве.

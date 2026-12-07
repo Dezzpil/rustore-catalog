@@ -575,19 +575,50 @@ def store_allowed(monkeypatch):
     [
         ({"locked": True}, "device_locked"),
         ({"battery_pct": 10}, "battery_low"),
-        ({"wifi": False}, "cellular_only"),
-        ({"free_mb": 100}, "not_enough_storage"),
     ],
 )
-def test_guards_run_before_any_store_call(fast, over, reason):
+def test_device_guards_run_before_any_store_call(fast, over, reason):
     driver = RecordingDriver(state=make_state(**over))
     outcome = store.install(driver, JOB, 42, 10)
     assert outcome.status == "blocked"
     assert outcome.blocked_reason == reason
-    assert driver.calls == [("state",)]
+    assert "open_store_page" not in [call[0] for call in driver.calls]
 
 
-def test_guard_precedence(fast):
+@pytest.mark.parametrize(
+    "over, reason",
+    [
+        ({"wifi": False}, "cellular_only"),
+        ({"free_mb": 100}, "not_enough_storage"),
+    ],
+)
+def test_download_guards_run_before_store_page(fast, store_allowed, over, reason):
+    # Сеть и место нужны только скачиванию, поэтому проверяются на пути к стору.
+    driver = RecordingDriver(state=make_state(**over))
+    outcome = store.install(driver, JOB, 42, 10)
+    assert outcome.status == "blocked"
+    assert outcome.blocked_reason == reason
+    assert "open_store_page" not in [call[0] for call in driver.calls]
+
+
+def test_missing_game_is_not_reported_as_network_problem(fast):
+    # Игра не стоит и стор закрыт: причина — «поставь сам», а не «Wi-Fi выключен».
+    driver = RecordingDriver(state=make_state(wifi=False, free_mb=1))
+    outcome = store.install(driver, JOB, 42, 10)
+    assert outcome.status == "blocked"
+    assert outcome.blocked_reason is None
+    assert "не установлен на телефоне" in outcome.detail
+
+
+def test_installed_game_is_played_without_wifi(fast):
+    # Сеть нужна только скачиванию: игра, которая уже стоит, разбирается и без неё.
+    driver = RecordingDriver(state=make_state(wifi=False), versions={JOB: [42]})
+    outcome = store.install(driver, JOB, 42, 10)
+    assert outcome.status == "already_installed"
+    assert "open_store_page" not in [call[0] for call in driver.calls]
+
+
+def test_guard_precedence(fast, store_allowed):
     driver = RecordingDriver(state=make_state(locked=True, battery_pct=1, wifi=False, free_mb=1))
     assert store.install(driver, JOB, 42, 10).blocked_reason == "device_locked"
     driver = RecordingDriver(state=make_state(battery_pct=1, wifi=False, free_mb=1))

@@ -24,14 +24,45 @@ const jobLabels: Record<string, string> = {
   pending: "В очереди", running: "Идёт анализ", done: "Готово", failed: "Сбой", blocked: "Заблокирован",
   skipped: "Пропущен", cancelled: "Отменён",
 };
+const closedJobStatuses = ["done", "failed", "blocked", "skipped", "cancelled"];
 const eventLabels: Record<string, string> = {
   created: "Подготовка выборки", shortlist: "Отбор кандидатов", card: "Проверка карточки",
   analysis_scope_confirmed: "Подтверждён список для анализа", analysis_scope_prepared: "Полные клоны исключены из очереди",
   relation: "Оценка сходства", relation_reviewed: "Ручная правка оценки", media: "Добавлены обложки", collection_finished: "Обход завершён", selected: "Подтверждён выбор",
   analysis_queued: "Разбор в очереди", analysis_status: "Результат разбора",
   analysis_conflict: "Конфликт задач", deep_finished: "Глубокий анализ закрыт",
+  frame_review: "Разбор кадров",
   asset: "Добавлено изображение", report: "Сохранён итоговый отчёт",
 };
+
+const frameStateLabels: Record<string, string> = {
+  closed: "закрыто кадрами", confirmed: "подтверждено кадрами",
+  caveat: "частично, правило ненаблюдённое", open: "не закрыто",
+};
+
+type FrameCheck = {state?: string; frames?: string[]; note?: string};
+
+function FrameReview({detail}: {detail: Record<string, unknown>}) {
+  const games = (detail.games ?? {}) as Record<string, Record<string, FrameCheck>>;
+  return (
+    <div>
+      {Object.entries(games).map(([pkg, checks]) => (
+        <div key={pkg}>
+          <p><strong>{pkg}</strong></p>
+          <ul>
+            {Object.entries(checks).map(([name, check]) => (
+              <li key={name}>
+                {name}: {frameStateLabels[check.state ?? ""] ?? check.state}
+                {check.frames?.length ? ` — кадры ${check.frames.join(", ")}` : ""}
+                {check.note ? ` — ${check.note}` : ""}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 function progress(done: number | null, total: number | null) {
   return total === null ? "—" : `${num(done)} / ${num(total)}`;
@@ -319,6 +350,7 @@ function ResearchPage({id}: {id: number}) {
   const active = run.targets.some(t => t.job_status === "running");
   const needsScope = run.stage === "deep" && !run.analysis_scope_confirmed;
   const targets = needsScope ? [] : run.targets;
+  const closedTargets = run.targets.filter(t => closedJobStatuses.includes(t.job_status ?? "")).length;
   const featured = run.candidates.find(candidate => candidate.package === (run.selected_package || selected)) ?? run.candidates[0];
   const canReview = run.stage === "collect" || run.stage === "choose" ||
     (run.stage === "deep" && !active && (needsScope || run.targets.every(target => target.job_id === null)));
@@ -379,7 +411,7 @@ function ResearchPage({id}: {id: number}) {
     <Recommendations run={run} games={games} />
     {targets.length > 0 && <section className="panel research-section">
       <h2>Результаты глубокого анализа</h2>
-      <p className="dim">Готово {progress(c.done, c.total)}</p>
+      <p className="dim">Готово {progress(c.done, c.total)} · задач закрыто {progress(closedTargets, run.targets.length)}</p>
       <details>
         <summary>Прогресс по играм · {num(run.targets.length)}</summary>
         {run.targets.map(t => <article className="research-item" key={t.package}>
@@ -416,7 +448,9 @@ function ResearchPage({id}: {id: number}) {
       {[...run.events].reverse().map(e => <details className="research-item" key={e.id}>
         <summary>{dateTime(e.created_at)} · {eventLabels[e.kind] || e.kind}
           {typeof e.detail.package === "string" && ` · ${games.get(e.detail.package)?.name ?? e.detail.package}`}</summary>
-        <pre className="research-pre">{JSON.stringify(e.detail, null, 2)}</pre>
+        {e.kind === "frame_review"
+          ? <FrameReview detail={e.detail} />
+          : <pre className="research-pre">{JSON.stringify(e.detail, null, 2)}</pre>}
       </details>)}
     </details>
   </div>;
