@@ -1,0 +1,307 @@
+/* Дашборд страницы «Жанры»: доли жанров, профиль жанра, тематики внутри жанра.
+   Токены — из DESIGN.md, новых цветов нет. Синяя нота на странице одна — выбранный жанр
+   (сегмент кольца и паутинка); полосы тематик и подсветка строки остаются нейтральными. */
+
+.genres-dash {
+  display: grid;
+  grid-template-columns: minmax(0, 30fr) minmax(0, 26fr) minmax(0, 44fr);
+  gap: 15px;
+}
+
+.genres-dash .panel-sub {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.dash-pick {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tags-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tags-head .btn {
+  flex: none;
+  font-size: 13px;
+  padding: 4px 10px;
+}
+
+/* ── кольцо долей ───────────────────────────────────────────── */
+
+.donut {
+  width: 200px;
+  height: 200px;
+  flex: none;
+  align-self: center;
+}
+
+.donut .seg {
+  fill: var(--muted);
+  fill-opacity: var(--a, 0.5);
+  cursor: pointer;
+}
+
+.donut .seg.on {
+  fill: var(--blue);
+  fill-opacity: 1;
+}
+
+.donut-value {
+  fill: var(--text);
+  font-size: 24px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.donut-sub {
+  fill: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.donut-legend {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.donut-legend button,
+.donut-legend .tail {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  padding: 3px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.donut-legend .tail {
+  color: var(--muted);
+  cursor: default;
+}
+
+.donut-legend button:hover {
+  background: var(--panel-2);
+}
+
+.donut-legend button:focus-visible,
+.tags-head .btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.donut-legend .sw {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--muted);
+  opacity: var(--a, 0.5);
+}
+
+.donut-legend button.on .sw {
+  background: var(--blue);
+  opacity: 1;
+}
+
+.donut-legend .nm {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.donut-legend button.on .nm {
+  font-weight: 600;
+}
+
+.donut-legend .vl {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── паутинка профиля ───────────────────────────────────────── */
+
+.radar {
+  width: 100%;
+  max-width: 340px;
+  flex: none;
+  align-self: center;
+}
+
+.radar .grid,
+.radar .axis {
+  fill: none;
+  stroke: var(--hairline);
+}
+
+.radar .axis-label {
+  fill: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.radar .median {
+  fill: var(--slate);
+  fill-opacity: 0.14;
+  stroke: var(--slate);
+}
+
+.radar .value {
+  fill: var(--blue);
+  fill-opacity: 0.18;
+  stroke: var(--blue);
+  stroke-width: 1.5;
+}
+
+.radar .dot {
+  fill: var(--blue);
+}
+
+.radar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 8px 0 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.radar-legend .key {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.radar-legend .key i {
+  width: 14px;
+  height: 2px;
+  flex: none;
+  background: var(--slate);
+}
+
+.radar-legend .key.sel {
+  color: var(--text);
+}
+
+.radar-legend .key.sel i {
+  background: var(--blue);
+}
+
+table.data.radar-table th,
+table.data.radar-table td {
+  padding: 4px 0;
+}
+
+table.data.radar-table th.num,
+table.data.radar-table td.num {
+  padding-right: 0;
+}
+
+table.data.radar-table th.num {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── тематики внутри жанра ──────────────────────────────────── */
+
+.tag-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tag-row {
+  display: grid;
+  grid-template-columns: minmax(0, 200px) minmax(0, 1fr) 62px 70px;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 0;
+}
+
+.tag-row.click {
+  cursor: pointer;
+}
+
+.tag-row.click:hover .tag-label {
+  color: var(--blue);
+}
+
+.tag-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.tag-row .bar-fill {
+  background: var(--slate);
+}
+
+.tag-row .bar-fill.dim {
+  background: var(--slate);
+  opacity: 0.45;
+}
+
+.tag-share,
+.tag-count {
+  text-align: right;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dash-note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+table.data tbody tr.selected td {
+  background: #1b2229;
+}
+
+table.data tbody tr.selected td:first-child {
+  box-shadow: inset 2px 0 0 var(--muted);
+}
+
+@media (max-width: 1280px) {
+  .genres-dash {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .tag-row {
+    grid-template-columns: minmax(0, 1fr) 58px 64px;
+  }
+
+  .tag-row .tag-label {
+    grid-column: 1 / -1;
+  }
+}
